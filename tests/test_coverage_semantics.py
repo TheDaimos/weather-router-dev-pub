@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,6 +31,7 @@ class CoverageSemanticsContractTest(unittest.TestCase):
         self.assertEqual(self.payload, self.contract)
 
     def test_every_internal_capability_has_coverage_semantics(self) -> None:
+        assert_catalog_delta(self)
         providers = self.payload["providers"]
         contract = self.payload["capability_coverage_semantics"]
         assignments = contract["providers"]
@@ -50,7 +52,7 @@ class CoverageSemanticsContractTest(unittest.TestCase):
                 self.assertIn(item["coordinate_space"], contract["coordinate_spaces"])
                 self.assertIs(item["endpoint_reachability_is_coverage"], False)
                 count += 1
-        self.assertEqual(count, 280)
+        self.assertEqual(count, expected_count(280, "internal"))
 
     def test_hard_coverage_is_machine_readable_only(self) -> None:
         assignments = self.payload["capability_coverage_semantics"]["providers"]

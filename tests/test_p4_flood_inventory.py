@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_fresh_install_default
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -107,7 +108,7 @@ class P4FloodInventoryContractTest(unittest.TestCase):
         self.assertIn('source_class = "official_warning"', self.nina)
         self.assertIn('coverage = "Deutschland"', self.nina)
         entry = next(item for item in self.registry if item.get("class") == "NinaFloodProvider")
-        self.assertFalse(entry["default_enabled"])
+        assert_fresh_install_default(self, entry)
 
     def test_glofas_has_nine_distinct_raster_contracts(self) -> None:
         ids = [
@@ -132,7 +133,7 @@ class P4FloodInventoryContractTest(unittest.TestCase):
 
     def test_glofas_is_opt_in(self) -> None:
         entry = next(item for item in self.registry if item.get("module") == "glofas")
-        self.assertFalse(entry["default_enabled"])
+        assert_fresh_install_default(self, entry)
 
     def test_related_coastal_types_remain_distinct(self) -> None:
         for item in ("storm_surge", "coastal_event"):

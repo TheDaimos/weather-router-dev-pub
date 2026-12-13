@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,6 +36,7 @@ PREFIX = "biological_hazards.occurrence."
 
 class P5BioInventoryContractTest(unittest.TestCase):
     def test_schema_and_exact_baseline_counts(self) -> None:
+        assert_catalog_delta(self)
         self.assertEqual(INVENTORY["schema_version"], 1)
         self.assertEqual(INVENTORY["stage"], "P5-BIO-10")
         self.assertEqual(CATALOG["schema_version"], 1)
@@ -44,7 +46,7 @@ class P5BioInventoryContractTest(unittest.TestCase):
         self.assertEqual(INVENTORY["public_contract"]["count"], 88)
         self.assertEqual(len(INVENTORY["taxa"]), 88)
         self.assertEqual(len(CATALOG["taxa"]), 88)
-        self.assertEqual(len(MAPPING["public_capabilities"]), 227)
+        self.assertEqual(len(MAPPING["public_capabilities"]), expected_count(227, "public"))
         self.assertEqual(INVENTORY["runtime"]["public_capabilities_total"], 227)
 
     def test_exact_provider_identity_and_opt_in_gate(self) -> None:

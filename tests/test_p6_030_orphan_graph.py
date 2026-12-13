@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import with_opera_delta, PUBLIC_IDS
 
 ROOT=Path(__file__).resolve().parents[1]
 CONTRACT=ROOT/"custom_components/weather_router/consumer_capability_map.json"
@@ -17,6 +18,7 @@ class P6030OrphanGraphTest(unittest.TestCase):
     def setUpClass(cls):
         cls.contract=json.loads(CONTRACT.read_text(encoding="utf-8"))
         cls.audit=json.loads(AUDIT.read_text(encoding="utf-8"))
+        cls.audit = with_opera_delta("orphan", cls.audit)
 
     def test_exact_internal_public_and_provider_sets(self):
         contract=self.contract

@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,6 +37,7 @@ class ResourceTypeContractTest(unittest.TestCase):
         self.assertEqual(self.payload, self.contract)
 
     def test_every_internal_capability_has_exactly_one_resource_type(self) -> None:
+        assert_catalog_delta(self)
         providers = self.payload["providers"]
         contract = self.payload["capability_resource_types"]
         self.assertEqual(
@@ -54,7 +56,7 @@ class ResourceTypeContractTest(unittest.TestCase):
                 self.assertIn(resource_type, ALLOWED, f"{provider_id}/{capability_id}")
                 count += 1
 
-        self.assertEqual(count, 280)
+        self.assertEqual(count, expected_count(280, "internal"))
 
     def test_public_resource_types_equal_candidate_resource_types(self) -> None:
         providers = self.payload["providers"]

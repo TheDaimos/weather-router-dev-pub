@@ -115,6 +115,7 @@ def observations():
         "approval_of_semantics": False, "runtime_repair_performed": False,
         "counts": {"providers": len(runtime["providers"]), "internal": len(internal), "public": len(public), **counts},
         "map_differences": delta,
+        "historical_map_differences": read("docs/dwd/baseline/STAGE2B-COUNTERPROBES.json")["map_differences"],
         "removed_public_ids_from_mirror": sorted(mirror["public_capabilities"].keys() - public.keys()),
         "physical_pilot_counterexamples": findings,
         "p6_missing": {

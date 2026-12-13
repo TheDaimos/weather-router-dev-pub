@@ -18,6 +18,7 @@ LOADER_PATH = ROOT / "custom_components" / "weather_router" / "frontend" / "weat
 
 
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_aurora_time_boundary, assert_catalog_delta, expected_count
 
 class P5SpaceImplementationTest(unittest.TestCase):
     """Lock the implemented P5-SPACE-40 contracts."""
@@ -33,7 +34,8 @@ class P5SpaceImplementationTest(unittest.TestCase):
         cls.loader = LOADER_PATH.read_text(encoding="utf-8")
 
     def test_public_catalog_is_227_with_one_aurora_grid_intent(self) -> None:
-        self.assertEqual(len(self.mapping["public_capabilities"]), 227)
+        assert_catalog_delta(self)
+        self.assertEqual(len(self.mapping["public_capabilities"]), expected_count(227, "public"))
         contract = self.mapping["public_capabilities"]["space.aurora.probability.grid"]
         self.assertEqual(contract["family"], "aurora")
         self.assertEqual(contract["phenomena"], ["aurora"])
@@ -90,7 +92,7 @@ class P5SpaceImplementationTest(unittest.TestCase):
         self.assertIn('"Observation Time"', self.swpc)
         self.assertIn('"Forecast Time"', self.swpc)
         self.assertIn('"valid_time": forecast_time', self.swpc)
-        self.assertIn('valid_time = _iso_time(result.get("valid_time"))', self.consumer_api)
+        assert_aurora_time_boundary(self)
         self.assertIn('"valid_time": valid_time', self.consumer_api)
 
     def test_swpc_provider_exposes_validated_ovation_data_file(self) -> None:

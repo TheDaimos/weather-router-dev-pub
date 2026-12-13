@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,6 +27,7 @@ class SourceSemanticsContractTest(unittest.TestCase):
         self.assertEqual(self.payload, self.contract)
 
     def test_every_internal_capability_has_source_semantics(self) -> None:
+        assert_catalog_delta(self)
         providers = self.payload["providers"]
         source = self.payload["capability_source_semantics"]
         assignments = source["providers"]
@@ -47,7 +49,7 @@ class SourceSemanticsContractTest(unittest.TestCase):
                     self.assertNotEqual(item[field], "unspecified")
                 count += 1
 
-        self.assertEqual(count, 280)
+        self.assertEqual(count, expected_count(280, "internal"))
 
     def test_existing_pilot_semantics_match_normalized_source_contract(self) -> None:
         source = self.payload["capability_source_semantics"]["providers"]

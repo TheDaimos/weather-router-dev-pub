@@ -1,0 +1,110 @@
+{
+  "creator": "Christian Köhler",
+  "synthetic": true,
+  "real_export": false,
+  "runtime_repair_performed": false,
+  "cases": [
+    {
+      "capability": "weather.radar.precipitation",
+      "discovery": [
+        "weather.radar.precipitation"
+      ],
+      "prior": null,
+      "displayed": "206",
+      "unregistered": false,
+      "calls": 1,
+      "field_present": true,
+      "archived": "206",
+      "raw_trace_unchanged": true,
+      "other_test_metadata_preserved": null
+    },
+    {
+      "capability": "weather.synthetic.unregistered",
+      "discovery": [],
+      "prior": null,
+      "displayed": null,
+      "unregistered": false,
+      "calls": 1,
+      "field_present": false,
+      "archived": null,
+      "raw_trace_unchanged": true,
+      "other_test_metadata_preserved": null
+    },
+    {
+      "capability": "weather.synthetic.unregistered",
+      "discovery": [
+        "weather.synthetic.unregistered"
+      ],
+      "prior": null,
+      "displayed": "NEU",
+      "unregistered": true,
+      "calls": 1,
+      "field_present": true,
+      "archived": "NEU",
+      "raw_trace_unchanged": true,
+      "other_test_metadata_preserved": null
+    },
+    {
+      "capability": "weather.synthetic.unregistered",
+      "discovery": [],
+      "prior": "206",
+      "displayed": null,
+      "unregistered": false,
+      "calls": 1,
+      "field_present": true,
+      "archived": "206",
+      "raw_trace_unchanged": true,
+      "other_test_metadata_preserved": true
+    },
+    {
+      "capability": "weather.synthetic.unregistered",
+      "discovery": [],
+      "prior": "NEU",
+      "displayed": null,
+      "unregistered": false,
+      "calls": 1,
+      "field_present": true,
+      "archived": "NEU",
+      "raw_trace_unchanged": true,
+      "other_test_metadata_preserved": true
+    },
+    {
+      "capability": "weather.synthetic.unregistered",
+      "discovery": [
+        "weather.synthetic.unregistered"
+      ],
+      "prior": "206",
+      "displayed": "NEU",
+      "unregistered": true,
+      "calls": 1,
+      "field_present": true,
+      "archived": "NEU",
+      "raw_trace_unchanged": true,
+      "other_test_metadata_preserved": true
+    },
+    {
+      "capability": "weather.radar.precipitation",
+      "discovery": [],
+      "prior": "NEU",
+      "displayed": "206",
+      "unregistered": false,
+      "calls": 1,
+      "field_present": true,
+      "archived": "206",
+      "raw_trace_unchanged": true,
+      "other_test_metadata_preserved": true
+    },
+    {
+      "capability": "weather.radar.precipitation",
+      "discovery": [],
+      "prior": null,
+      "displayed": "206",
+      "unregistered": false,
+      "calls": 0,
+      "field_present": false,
+      "archived": null,
+      "raw_trace_unchanged": true,
+      "other_test_metadata_preserved": null
+    }
+  ]
+}

@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,6 +27,7 @@ class PhysicalSemanticsContractTest(unittest.TestCase):
         self.assertEqual(self.payload, self.contract)
 
     def test_every_internal_capability_has_physical_semantics(self) -> None:
+        assert_catalog_delta(self)
         providers = self.payload["providers"]
         physical = self.payload["capability_physical_semantics"]
         assignments = physical["providers"]
@@ -58,8 +60,8 @@ class PhysicalSemanticsContractTest(unittest.TestCase):
                     self.assertEqual(item["unit_source"], "not_applicable")
 
         self.assertEqual(numeric, 199)
-        self.assertEqual(non_numeric, 81)
-        self.assertEqual(numeric + non_numeric, 280)
+        self.assertEqual(non_numeric, expected_count(81, "non_numeric"))
+        self.assertEqual(numeric + non_numeric, expected_count(280, "internal"))
 
     def test_explicit_pilot_quantities_match_normalized_contract(self) -> None:
         physical = self.payload["capability_physical_semantics"]["providers"]
@@ -67,7 +69,14 @@ class PhysicalSemanticsContractTest(unittest.TestCase):
         for key, item in explicit.items():
             provider_id, capability_id = key.split("/", 1)
             normalized = physical[provider_id][capability_id]
-            self.assertTrue(normalized["numeric"], key)
+            if key in {"opera/opera_rate_discovery", "opera/opera_dbzh_discovery", "opera/opera_rate_history"}:
+                self.assertIs(normalized["numeric"], False, key)
+                self.assertIsNone(normalized["quantity"], key)
+                self.assertIsNone(item["quantity"], key)
+                self.assertIsNone(item["unit"], key)
+                self.assertEqual(item["measurement_method"], "metadata_discovery_only")
+            else:
+                self.assertTrue(normalized["numeric"], key)
             self.assertEqual(item["quantity"], normalized["quantity"], key)
 
     def test_reference_quantities_are_distinct_where_physics_differs(self) -> None:

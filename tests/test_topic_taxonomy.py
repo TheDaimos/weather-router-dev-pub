@@ -6,6 +6,7 @@ import ast
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -117,6 +118,7 @@ class TopicTaxonomyContractTest(unittest.TestCase):
 
 
     def test_every_internal_capability_has_valid_topic_assignment(self) -> None:
+        assert_catalog_delta(self)
         payload = json.loads(CAPABILITY_MAP_PATH.read_text(encoding="utf-8"))
         providers = payload["providers"]
         assignment_contract = payload["capability_topic_assignments"]
@@ -150,7 +152,7 @@ class TopicTaxonomyContractTest(unittest.TestCase):
                     self.assertTrue(assignment.get("reason"))
                     exceptions += 1
 
-        self.assertEqual(mapped, 280)
+        self.assertEqual(mapped, expected_count(280, "internal"))
         self.assertEqual(exceptions, 0)
 
     def test_reference_capability_topic_assignments_are_semantically_explicit(self) -> None:

@@ -1,0 +1,693 @@
+{
+  "creator": "Christian Köhler",
+  "handoff_commit": "1fc00b07519b9a50975f55141d0e159dbd380d7b",
+  "runtime_exception": "R4 GVP User-Agent URL only",
+  "contract_exception": "R1 exact 14 metadata-only paths",
+  "r8b_runtime_authorized": false,
+  "r3_gbif_deferred": true,
+  "exceptions": [
+    {
+      "path": "contracts/consumer_v1/capability-map.draft.json",
+      "original_git_blob": "1c38373d382609e5a32aa5386bf4c05ab54369c3",
+      "handoff_git_blob": "1c38373d382609e5a32aa5386bf4c05ab54369c3",
+      "handoff_sha256": "1d4f60d918e937322e624edab08b30449c0d4d5cfb3d248d77895c96f58f1081",
+      "approved_git_blob": "0d2aa420ffc3648a28ef48c4810022142dcf365a",
+      "approved_sha256": "eb2817fa75ed6c2950dd7a376174abaf37ede5e77abf89cea90c9d0d153824e1",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R1",
+      "reason": "Exactly 14 previously missing OPERA metadata-only paths, verified historical semantics; no other JSON value changes.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter"
+    },
+    {
+      "path": "custom_components/weather_router/providers/smithsonian_volcanoes.py",
+      "original_git_blob": "cfeba075e348a03422ee463a8ada0f742d668019",
+      "handoff_git_blob": "cfeba075e348a03422ee463a8ada0f742d668019",
+      "handoff_sha256": "6d936c136111f63059fa5fe6d8e828ae58d7389d4a5169d9474605b9d131da3a",
+      "approved_git_blob": "34c30bc3e8b9d89960c61b35c750156afbf594e6",
+      "approved_sha256": "83f27a2be73f3f8157af9ebef4eee67e760722f3e1184cfde638489c37ed292b",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R4",
+      "reason": "Only the GVP User-Agent project URL changes to the official public WeatherRouter repository; all other source bytes reconstruct the protected baseline.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter"
+    },
+    {
+      "path": "scripts/dwd_baseline/investigate.py",
+      "original_git_blob": "a1edf887f6d7f6d45b9aa12fd7cb32a4532766d5",
+      "handoff_git_blob": "a1edf887f6d7f6d45b9aa12fd7cb32a4532766d5",
+      "handoff_sha256": "654d41370cc585d1c445d32ef769be55996b6bf81e1c2dc258c0e2abe6f59b73",
+      "approved_git_blob": "63ab93c5a123cc02342c097b649cffd218f92c4a",
+      "approved_sha256": "5c0150806a8cbda8f7d805db30c434586a09db5ed2ed63fa74a6218c8ca49606",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2/R3/R5/R6/R7/R8a / preservation",
+      "reason": "Only individually reviewed assertions or current inventory views change, with dated evidence and historical counts preserved; unresolved GBIF and R8b runtime remain unchanged.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter"
+    },
+    {
+      "path": "tests/test_coverage_semantics.py",
+      "original_git_blob": "d7cb72462a386e011cfe3a791561cbf44af67096",
+      "handoff_git_blob": "d7cb72462a386e011cfe3a791561cbf44af67096",
+      "handoff_sha256": "64d5f87be2a3d21303456919416bc1216b91441237499794303ccdbc98f6bc07",
+      "approved_git_blob": "b4f6dc0f451d2ececf89a106b87c1f1d7267d793",
+      "approved_sha256": "989481ba9b6d52bd2adef4a247ebada86f31b1852d2900a84b8b60951a16afcd",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_coverage_semantics.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_every_internal_capability_has_coverage_semantics"
+      ],
+      "non_authorized_ast_sha256": "0e0ae67cf81b4128ab7481bb3eaba75ca5b8c39e2bec0387b15310917cf7140d"
+    },
+    {
+      "path": "tests/test_dwd_baseline_investigation.py",
+      "original_git_blob": "ca756a6d016c7b81756941a650a6188da61889e5",
+      "handoff_git_blob": "ca756a6d016c7b81756941a650a6188da61889e5",
+      "handoff_sha256": "41cbd5a0ed64c34ea601e1a85e2f13676ef457fc91e53623566d983f9f3ac3ef",
+      "approved_git_blob": "74f38d056dc314b043660666359e3aca356e4506",
+      "approved_sha256": "ef968c7b3d7e5276b48096e10b4c624c9517ce47119f3245d2d9ef6695683a0f",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "preserve-all-95-identities-and-authorized-scope",
+      "reason": "tests/test_dwd_baseline_investigation.py: preserve-all-95-identities-and-authorized-scope. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_map_drift_is_exactly_metadata_opera_not_general_contract_rewrite"
+      ],
+      "non_authorized_ast_sha256": "df7406e9743cc4ea093bef58b7af4a1a16870ee60b346c4cf2c855313ae6b93f"
+    },
+    {
+      "path": "tests/test_dwd_baseline_versions.py",
+      "original_git_blob": "cc330e77683d3f541c6b40f6f4cff368ef0e6e9c",
+      "handoff_git_blob": "cc330e77683d3f541c6b40f6f4cff368ef0e6e9c",
+      "handoff_sha256": "aa247eeb1d99300c04273aa46942558a812eb7888e64c1f397e8c4dad5cbc1e3",
+      "approved_git_blob": "431ba8801ff64890e1127197b7bf380af408d365",
+      "approved_sha256": "a91eeb969190dc31f752f167c609e6fc161e6c48dc2d634284df388797f64e6a",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "preserve-all-95-identities-and-authorized-scope",
+      "reason": "tests/test_dwd_baseline_versions.py: preserve-all-95-identities-and-authorized-scope. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "setUp",
+        "test_approved_registry_original_snapshot_stays_frozen",
+        "test_exact_21_approved_files_and_anchor_rejects_tampering",
+        "test_old_nonversion_test_bodies_and_test_inventory_unchanged"
+      ],
+      "non_authorized_ast_sha256": "378abdeb4357f7f1da915c337db9cf13131d136f90fe04c1f4901991e952787a"
+    },
+    {
+      "path": "tests/test_git_export_frontend.cjs",
+      "original_git_blob": "03af12c9143aed52bb67eb4f954ff0376bc39e4c",
+      "handoff_git_blob": "03af12c9143aed52bb67eb4f954ff0376bc39e4c",
+      "handoff_sha256": "af9b1e6789e01afbc6d9b2d5b18c33d2e553f6b154c23ffba309b17fb792bd7d",
+      "approved_git_blob": "066a3fd5090db2fc346fc1d3587d5a033efa22b6",
+      "approved_sha256": "4c48a8aadc43af6312346f5e6e646df638a67408c87b4e13d352bee09fbfecb0",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R8a-stable-catalog-number",
+      "reason": "tests/test_git_export_frontend.cjs: R8a-stable-catalog-number. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter"
+    },
+    {
+      "path": "tests/test_observation_semantics.py",
+      "original_git_blob": "813875510d5a08157430803dae4b8dfd141d77ce",
+      "handoff_git_blob": "813875510d5a08157430803dae4b8dfd141d77ce",
+      "handoff_sha256": "74053181d9a512d4a7a9d4a605dccecba327ba3929b046eba13ccd5c5a3d606d",
+      "approved_git_blob": "fba6af7f6e5296b90d75d72742250ef9a6fcadfc",
+      "approved_sha256": "b9fff358ddf25d917eeaebd5dfa203f1a0a11722991f52f672425572868a18b5",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_observation_semantics.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_every_internal_capability_has_observation_kind"
+      ],
+      "non_authorized_ast_sha256": "1ae1ea3b5e5d34cc56c80dac807bedbf54739f899f2f47deac3c7b84641c3da5"
+    },
+    {
+      "path": "tests/test_p4_flood_inventory.py",
+      "original_git_blob": "db4baa8d13770da70708fea9d43393efe47367d6",
+      "handoff_git_blob": "db4baa8d13770da70708fea9d43393efe47367d6",
+      "handoff_sha256": "490813bd2e5df06193a90d05acfc21a18905c2eaac071849f559f95c2ea652dc",
+      "approved_git_blob": "6f1f69be7086e4fc8f1ce12082c57de0eb219044",
+      "approved_sha256": "d11833cfa2125b044c0a5be8f68c6fd05948525d00d3028bfd21fd1c8422a84d",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R3-PROVIDER-DEFAULTS",
+      "reason": "tests/test_p4_flood_inventory.py: R3-PROVIDER-DEFAULTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_glofas_is_opt_in",
+        "test_nina_is_official_warning_and_opt_in"
+      ],
+      "non_authorized_ast_sha256": "0ebc3229c3b311545c59b20e1077e26fc02a621fa058549abcc2fa92a70ca096"
+    },
+    {
+      "path": "tests/test_p4_quake_inventory.py",
+      "original_git_blob": "82dac2d73441aa45b2f05058a2a543cda26e05e8",
+      "handoff_git_blob": "82dac2d73441aa45b2f05058a2a543cda26e05e8",
+      "handoff_sha256": "da70fb2cea5151bf2163b737a38903bffffaa256f3b884557d38a880a7fcd104",
+      "approved_git_blob": "040b28d4dd9bf4e063ab6ec80729da01a422fc8b",
+      "approved_sha256": "3060369f5de1ece9f856b1fcc50f04882b2541eefd190766d61f25004c3f1f02",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R3-PROVIDER-DEFAULTS",
+      "reason": "tests/test_p4_quake_inventory.py: R3-PROVIDER-DEFAULTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_provider_defaults_are_inventory_truth"
+      ],
+      "non_authorized_ast_sha256": "4833a9b05a8f0e6858cb4b650cce8ad4b029a41bf92a329d891ab522f0843085"
+    },
+    {
+      "path": "tests/test_p4_tropical_inventory.py",
+      "original_git_blob": "ec847db36b9af59aef6a64230932dac64db8ea32",
+      "handoff_git_blob": "ec847db36b9af59aef6a64230932dac64db8ea32",
+      "handoff_sha256": "b94127f9885a127d16066c12e46413362152913f967fdf15de2e4d1028e648b6",
+      "approved_git_blob": "a99adb17bcc85d0279395bb71da15694679a0d93",
+      "approved_sha256": "0c602aa94c077f4668334edae4b6b1b0de04db0a0322c70c804fbef0115dd3a4",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R3-PROVIDER-DEFAULTS",
+      "reason": "tests/test_p4_tropical_inventory.py: R3-PROVIDER-DEFAULTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_gdacs_tc_is_disaster_awareness_not_primary_authority"
+      ],
+      "non_authorized_ast_sha256": "c3207a58b74c8be26031cf00ee0570a1d5696feb110260709e23104eaf82e819"
+    },
+    {
+      "path": "tests/test_p4_volcano_implementation.py",
+      "original_git_blob": "9083c41768099c42b39c069407fdfec434f01c20",
+      "handoff_git_blob": "a41345bf0b235631120729c271fb3ec95f45d628",
+      "handoff_sha256": "881f99122b9600ed491076620daebea08f73667e76f6f3948b191a8709581630",
+      "approved_git_blob": "132ec67bb3eef6d32d328be1cbc6e65ba9345bd7",
+      "approved_sha256": "6f925756e33967fa1e2d85804c311d730cba3e08b3d41ea105cb41a1e79550af",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R4-GVP-USER-AGENT,S2-02",
+      "reason": "tests/test_p4_volcano_implementation.py: R4-GVP-USER-AGENT,S2-02. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_provider_roles",
+        "test_versions"
+      ],
+      "non_authorized_ast_sha256": "b6a2c85b58c6708a841dc030cf1071c4a757c7c4f4d27b5798970cf5fa3f438a"
+    },
+    {
+      "path": "tests/test_p4_volcano_static_acceptance.py",
+      "original_git_blob": "5eafa680bdfbbc0b6fbdeb8bac7af841aced6613",
+      "handoff_git_blob": "87e7271dab22bf90f967e9457dfc2aeb7216959c",
+      "handoff_sha256": "467b95d00bc7d266c6ac1fded8fd7ca2c50181259b10fd8fe5bede73ed8fcbbd",
+      "approved_git_blob": "04657da952812b3e41fc6989b8eee3328519fb11",
+      "approved_sha256": "06777133a107726ba6daf9e6e423d5fcc415494bf09ed07da903f941fb602caa",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R4-GVP-USER-AGENT,S2-02",
+      "reason": "tests/test_p4_volcano_static_acceptance.py: R4-GVP-USER-AGENT,S2-02. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_gvp_is_weekly_report_role_only",
+        "test_versions_are_exactly_synchronized"
+      ],
+      "non_authorized_ast_sha256": "0a8ec47e3652e022d5c342debe633e11df1ba3114cf7f3241afc5d10c9b6e68a"
+    },
+    {
+      "path": "tests/test_p5_aviation_implementation.py",
+      "original_git_blob": "37ffd35c7392b33c30a2cb730fe40c0f642154da",
+      "handoff_git_blob": "37ffd35c7392b33c30a2cb730fe40c0f642154da",
+      "handoff_sha256": "3e8ffdd602f35435727600aeda47f2d86fc21752d3fb14043ad798b47a4a8ca7",
+      "approved_git_blob": "e4443d548adb418eb035b9744a6667d69ef2178a",
+      "approved_sha256": "48a11628e1a95353624aedc500d01fc0945961862efe036c0c39591661f77b67",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_p5_aviation_implementation.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_public_catalog_remains_227_with_three_aviation_ids"
+      ],
+      "non_authorized_ast_sha256": "e7ce8eff3c47319741053b257e46e9267c5441e57a6fd8b6677b80a100e38774"
+    },
+    {
+      "path": "tests/test_p5_aviation_inventory.py",
+      "original_git_blob": "7e36b9f5cdb254e9e662729baf279f765bcf1e2c",
+      "handoff_git_blob": "7e36b9f5cdb254e9e662729baf279f765bcf1e2c",
+      "handoff_sha256": "e6d55f951f0e2db5dc191205e7f34c3f8595ee84f61f2b7210c026db7ba64125",
+      "approved_git_blob": "523d2a49ffb20336374998216072c0429cdca400",
+      "approved_sha256": "acdfd8ab24b4729ba7852fb61e706ba477352628af81fe325c4bd415bca0bdce",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R3-PROVIDER-DEFAULTS",
+      "reason": "tests/test_p5_aviation_inventory.py: R3-PROVIDER-DEFAULTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_single_aviation_provider_is_default_disabled"
+      ],
+      "non_authorized_ast_sha256": "447d8c7c3aa1eae651304ae7f70ac62f4ceed1819f0141923d301bfce33c468e"
+    },
+    {
+      "path": "tests/test_p5_aviation_static_acceptance.py",
+      "original_git_blob": "a7457defea68a37eafe29107d3f2315c2c021db0",
+      "handoff_git_blob": "a7457defea68a37eafe29107d3f2315c2c021db0",
+      "handoff_sha256": "b7524c5748e455eb6e0a7ef81ecf9194c0cb63f478ba6796e646d1da6a597b9e",
+      "approved_git_blob": "afb43781e259f9b290f9b67133db1888e133afc2",
+      "approved_sha256": "0cbbb4c1552dc132b8aa3901db3bcfd381ab44c1de0ec9d96709ef2207b1e7b1",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_p5_aviation_static_acceptance.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_01_catalog_remains_227_with_exact_three_aviation_ids"
+      ],
+      "non_authorized_ast_sha256": "80646f3653a60873d3cd399964ea276f1b536f495b5bc355e6c061b907e53226"
+    },
+    {
+      "path": "tests/test_p5_bio_implementation.py",
+      "original_git_blob": "5dc10096b886a269112a0817dbf8b1113a8d2bf8",
+      "handoff_git_blob": "5dc10096b886a269112a0817dbf8b1113a8d2bf8",
+      "handoff_sha256": "43637d10a5d493e1b938ee7db2bb30b0948430c7c45b0423564a2463099979ee",
+      "approved_git_blob": "ed2a2a734bd096360fd3b0ecb1fa30a805c65ffd",
+      "approved_sha256": "ce69f9194855e12c0b399cfa38ae2cfcd00885d6d63626304217b0239e5ad046",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_p5_bio_implementation.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_specialized_provider_and_catalog_are_unchanged"
+      ],
+      "non_authorized_ast_sha256": "2ad65960e54d9108010a47b0c732a336e72b3f9c99411bcf6617f4cd58d0bae7"
+    },
+    {
+      "path": "tests/test_p5_bio_intent_design.py",
+      "original_git_blob": "1addf3a155fd019eec60fc61490a01b90b05d2a2",
+      "handoff_git_blob": "1addf3a155fd019eec60fc61490a01b90b05d2a2",
+      "handoff_sha256": "1f509cae6edf0df9ca6f2a7c0ad09e162f038befcd3cab5ef15f607deccb3c75",
+      "approved_git_blob": "7b8326a7d7e31f78c1df914c5259c6305bf4ba68",
+      "approved_sha256": "46860b04a6ddc191899628944ffcfe1c043306e76bd83ee2152e2cc0e3d4abff",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_p5_bio_intent_design.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_scope_preserves_88_existing_single_rasters"
+      ],
+      "non_authorized_ast_sha256": "9bf1f5b17bb023e2a51484b17588ee84a95f2f8066cb3a78b3469ab61121095a"
+    },
+    {
+      "path": "tests/test_p5_bio_inventory.py",
+      "original_git_blob": "73a39e57b27eb605bb8ddeec7f883de9cc971696",
+      "handoff_git_blob": "73a39e57b27eb605bb8ddeec7f883de9cc971696",
+      "handoff_sha256": "b6e9ea8384f9ea82af40262a409be3929ef4235ad58c41ce39eecda3562b2c0e",
+      "approved_git_blob": "a32620ed243764652bd3603307d1606e33169254",
+      "approved_sha256": "718e7e793a4f856b8cabcd0a42d3cce102a770206a8ebd67ef1945d29446e94d",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_p5_bio_inventory.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_schema_and_exact_baseline_counts"
+      ],
+      "non_authorized_ast_sha256": "e38c6401b5208cea91796d93d29b8ea7c964fe4cad92dce34571d4e77cfdc0e4"
+    },
+    {
+      "path": "tests/test_p5_bio_static_acceptance.py",
+      "original_git_blob": "b4ed26708c75f999e30137e538db703804254d4d",
+      "handoff_git_blob": "b4ed26708c75f999e30137e538db703804254d4d",
+      "handoff_sha256": "e9bcf76d4233ec20a2919a5ad2eafb1326099a7a0dd82abc6b45c0ca24d984e6",
+      "approved_git_blob": "88bbc26a688802619ccd3f9b211170bf973ea76e",
+      "approved_sha256": "21187969d16bd06ca65b5f3068bee0109e991c7527744eb978a87d1a52c7d1f5",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_p5_bio_static_acceptance.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_01_public_count_stays_227_and_biological_88"
+      ],
+      "non_authorized_ast_sha256": "57892fe08a7898e5b0d4195cf1e2adf2b01c284fb13c24559624bf8bea73595d"
+    },
+    {
+      "path": "tests/test_p5_civil_implementation.py",
+      "original_git_blob": "469a8536b5b11bea2f451941c5e25ccba23d0d8a",
+      "handoff_git_blob": "469a8536b5b11bea2f451941c5e25ccba23d0d8a",
+      "handoff_sha256": "4ff54d8ffc82a8a6d3e7d3eb8c4628ff1b83f5f9b191b803e0fe49b92d384820",
+      "approved_git_blob": "d6ce8fe6a070c120188e5804ed2ec8b181f28d4c",
+      "approved_sha256": "0db4685947ae72a05b7fcce84ce548fab4c5ac559c4d9adc4b37a0ea6ceb0b5c",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_p5_civil_implementation.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_public_catalog_remains_227_and_aggregate"
+      ],
+      "non_authorized_ast_sha256": "25d9f52b97daedcc203483532574f2294a0a50e6cd128d8f9ff480fa085ba264"
+    },
+    {
+      "path": "tests/test_p5_civil_inventory.py",
+      "original_git_blob": "c5f4e6b3ae586700f41edb1d140b77f1b4ae7512",
+      "handoff_git_blob": "c5f4e6b3ae586700f41edb1d140b77f1b4ae7512",
+      "handoff_sha256": "7c8db346dff007891652d769f5e4fdd450cee65b7feeb676515cdf64d4abbd26",
+      "approved_git_blob": "4b8c64f202c3fe0ba054372bfa1e7cad7ceb311c",
+      "approved_sha256": "c12652d5ccf4db7cb7e183a6557f403b5d05eadf5a0315c46a5e406634b30c96",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R3-PROVIDER-DEFAULTS",
+      "reason": "tests/test_p5_civil_inventory.py: R3-PROVIDER-DEFAULTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_all_four_candidates_are_default_disabled"
+      ],
+      "non_authorized_ast_sha256": "d235fb079c310661b725a06c9ba6a7a679aa60338924467c3631e1491874dfef"
+    },
+    {
+      "path": "tests/test_p5_civil_static_acceptance.py",
+      "original_git_blob": "cd8b7090df4b89b02d24c51df61da8493c337d99",
+      "handoff_git_blob": "cd8b7090df4b89b02d24c51df61da8493c337d99",
+      "handoff_sha256": "769990e1a6edb323a65fc66a9af70573686258b84755061512008f96d470ecdb",
+      "approved_git_blob": "97eda21cc56f56c24cfb41524f3c6829215c1458",
+      "approved_sha256": "2b4076fc2949f3ad2fc1fdd48e4ad63ee71ae95e7bf9b5e2c89a89e688e26b34",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS,R3-PROVIDER-DEFAULTS",
+      "reason": "tests/test_p5_civil_static_acceptance.py: R2-CATALOG-COUNTS,R3-PROVIDER-DEFAULTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_01_exact_public_catalog_shape",
+        "test_03_all_civil_sources_remain_default_disabled"
+      ],
+      "non_authorized_ast_sha256": "fdae09d1064570ff493c16b6f1c3e88a83423a03f2b99fb2a2a5c8ba73173aad"
+    },
+    {
+      "path": "tests/test_p5_pollen_static_acceptance.py",
+      "original_git_blob": "2a85672fd5ae79b061f52302a920bbc3cc6f0633",
+      "handoff_git_blob": "52342ec8ee6411ded104b362844cdda466451878",
+      "handoff_sha256": "aea45771b5947da4669b5bb83c9cebf5a3d09de46c57830331b0c99c837ff8ae",
+      "approved_git_blob": "dd2c71a2556430122871c5bcad55e341a4116b5b",
+      "approved_sha256": "63cd43c7cf170dcb55914ca1919c69b1268922c5ed6e00f4849f650023f7c926",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R3-PROVIDER-DEFAULTS,S2-02",
+      "reason": "tests/test_p5_pollen_static_acceptance.py: R3-PROVIDER-DEFAULTS,S2-02. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_11_provider_remains_opt_in_pollen_domain",
+        "test_12_versions_are_exactly_synchronized"
+      ],
+      "non_authorized_ast_sha256": "34a12fdf97f771057e272c14e88413280fa38864ec01194ada6d037a63f41ff2"
+    },
+    {
+      "path": "tests/test_p5_security_implementation.py",
+      "original_git_blob": "64322e1f17dcac928a7ffb8b26a7f5759b581906",
+      "handoff_git_blob": "64322e1f17dcac928a7ffb8b26a7f5759b581906",
+      "handoff_sha256": "c00ddb1736caec3a7d800fb18dacbb636c9479f5833e576743860b080f88c0c6",
+      "approved_git_blob": "7f05ded1745a2d176e76bbc99fb22ce72ff75690",
+      "approved_sha256": "f439244d1d5c1c85d2badbfac3bc5401a6bec64fb7a58bc313c6aaf7f3de33c1",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS,R3-PROVIDER-DEFAULTS",
+      "reason": "tests/test_p5_security_implementation.py: R2-CATALOG-COUNTS,R3-PROVIDER-DEFAULTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_police_provider_remains_opt_in",
+        "test_public_contract_and_candidate_stay_stable"
+      ],
+      "non_authorized_ast_sha256": "c80fa7269fd8278481506019291138958eb090efbe2c75f47fde6c9729820a5b"
+    },
+    {
+      "path": "tests/test_p5_security_static_acceptance.py",
+      "original_git_blob": "593cd3cdc2b323d56315eae5dd33d010917bd1e4",
+      "handoff_git_blob": "593cd3cdc2b323d56315eae5dd33d010917bd1e4",
+      "handoff_sha256": "00790d222c0bb464705796af6c452cd0a83fdfce1d59f578498c61f95fb5ccf0",
+      "approved_git_blob": "6847f03ed312394f8f5237c8503b696cb0e17fcc",
+      "approved_sha256": "d0fe4911727f928b71967b3d3885f0ddcdd28736e94d8f612e6f6d2d40182541",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS,R3-PROVIDER-DEFAULTS",
+      "reason": "tests/test_p5_security_static_acceptance.py: R2-CATALOG-COUNTS,R3-PROVIDER-DEFAULTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_01_catalog_227",
+        "test_04_opt_in_only"
+      ],
+      "non_authorized_ast_sha256": "3f81d9e9f4e86ec634456bc53b15126c980d023ac70e9ebf30d1ddbab67ff254"
+    },
+    {
+      "path": "tests/test_p5_space_implementation.py",
+      "original_git_blob": "9f4859e1b2a6da5c8ee9b311ccbc4466586e7e66",
+      "handoff_git_blob": "9f4859e1b2a6da5c8ee9b311ccbc4466586e7e66",
+      "handoff_sha256": "bf9996f2b41bc9feb6129bf3e25038cb10d3466b3c6a21a459a4d79d0a41eb63",
+      "approved_git_blob": "f9927dbbc0f64bd3fedbd38fe14245063a557c84",
+      "approved_sha256": "d00a482ee359aa8ea5a9a6ab857ee25311ffba2453c207692ffe96d7a8e3f32c",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS,R5-AURORA-TIME",
+      "reason": "tests/test_p5_space_implementation.py: R2-CATALOG-COUNTS,R5-AURORA-TIME. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_aurora_time_semantics_preserve_observation_and_forecast_time",
+        "test_public_catalog_is_227_with_one_aurora_grid_intent"
+      ],
+      "non_authorized_ast_sha256": "2dcd178b55b91327394abc593115ba39c787a07952c98a26b57d5d8d0f5fc663"
+    },
+    {
+      "path": "tests/test_p5_space_inventory.py",
+      "original_git_blob": "6174c03f69a2070de549f13d1015cd475717e6fe",
+      "handoff_git_blob": "6174c03f69a2070de549f13d1015cd475717e6fe",
+      "handoff_sha256": "c433dc023ec092e192c6cd39b9f6a77eb2e4e4f38af7f0c532d97a3f003a077f",
+      "approved_git_blob": "ef1a0e039bcd9ea7c494640c2fad14f6a3c7525b",
+      "approved_sha256": "bfd5c0a53fe2ab75f83f74eedf2d473e7185515431568b319644d560f54cd933",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R3-PROVIDER-DEFAULTS",
+      "reason": "tests/test_p5_space_inventory.py: R3-PROVIDER-DEFAULTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_current_space_provider_set_and_defaults"
+      ],
+      "non_authorized_ast_sha256": "255fd78aaa01a54c6f7458228783fca0f6a68ffdc27018718353dcd159f14b41"
+    },
+    {
+      "path": "tests/test_p5_space_static_acceptance.py",
+      "original_git_blob": "0cf7059dc995ea5b014803e0092920627853bfe6",
+      "handoff_git_blob": "0cf7059dc995ea5b014803e0092920627853bfe6",
+      "handoff_sha256": "31c4e296e965f3b624b698659bac1eb5c9a99e459eb8c1d2edb35ff72e432705",
+      "approved_git_blob": "0d09b83fe28ceb949330c2c74c770684e1f20e2f",
+      "approved_sha256": "f64007e862595280ce981288d429f0540976f9229ef707f7e922d1aea7a5e9b3",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS,R5-AURORA-TIME",
+      "reason": "tests/test_p5_space_static_acceptance.py: R2-CATALOG-COUNTS,R5-AURORA-TIME. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_01_catalog_is_227_and_existing_space_contracts_are_preserved",
+        "test_06_observation_and_forecast_time_remain_separate"
+      ],
+      "non_authorized_ast_sha256": "d0a9d85ffd6548a7fdb4aa649508850a5dd4a7c09cb89b4f819a61526602c7a4"
+    },
+    {
+      "path": "tests/test_p6_010_island_classification.py",
+      "original_git_blob": "eb2fc72e9894d86d9e8829fa238e397051827e83",
+      "handoff_git_blob": "eb2fc72e9894d86d9e8829fa238e397051827e83",
+      "handoff_sha256": "b7d3da6bf0f0a5dbb1d8da7df9a744e795afef50efd2f1fe14901555d14958e2",
+      "approved_git_blob": "4717ba3bcf349ed305650d4dd1160b1aa138c088",
+      "approved_sha256": "278a83361e9a2146eb8abd79ec5ec2713904b9324cf9ff696a7cc47b423a18ef",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-append-only-P6-current-views",
+      "reason": "tests/test_p6_010_island_classification.py: R2-append-only-P6-current-views. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "setUpClass",
+        "test_decision_class_and_preserved_specialized_islands",
+        "test_private_evidence_references_are_covered"
+      ],
+      "non_authorized_ast_sha256": "7cbccb157460290399ec06ba9a362dddf93dd4314f4b7f51051c727c4af6609b"
+    },
+    {
+      "path": "tests/test_p6_010_island_inventory.py",
+      "original_git_blob": "8f6b6715eef23fe0384b285ed75c5dc57a9f7f84",
+      "handoff_git_blob": "8f6b6715eef23fe0384b285ed75c5dc57a9f7f84",
+      "handoff_sha256": "bc0b17aac3c7865a5d736e4020501b964048e37c3e79418e040d98b9160f7db0",
+      "approved_git_blob": "203929b1a3959059fd7c567a3dd4359b4dae76cd",
+      "approved_sha256": "b0203910490f8cd22db6902a26e7b631380d4e05fbff1bbd03381bdc5e203b3a",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-append-only-P6-current-views",
+      "reason": "tests/test_p6_010_island_inventory.py: R2-append-only-P6-current-views. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "setUpClass",
+        "test_classification_does_not_overclaim_unreviewed_paths"
+      ],
+      "non_authorized_ast_sha256": "0daee0874e99fa8751f050e8b1353e7d916b0c121457250f64b23efcb489fcd4"
+    },
+    {
+      "path": "tests/test_p6_020_provider_utility.py",
+      "original_git_blob": "5773a6549bd19d53a575c3cb1bfc7b33c4703669",
+      "handoff_git_blob": "5773a6549bd19d53a575c3cb1bfc7b33c4703669",
+      "handoff_sha256": "f89fd054e533513ba3d35a6339179a3af751ed03102c00bd83c426cfca2e22a5",
+      "approved_git_blob": "061bf0ab524c3fd6b38d8471996ddb60a050a1a8",
+      "approved_sha256": "efd63bbf0633dac56d9935587a2a5d9a954c6a601e33b13567e274d4a2ee7d07",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-append-only-P6-current-views",
+      "reason": "tests/test_p6_020_provider_utility.py: R2-append-only-P6-current-views. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "setUpClass",
+        "test_all_private_evidence_references_are_indexed"
+      ],
+      "non_authorized_ast_sha256": "abe724282fbc8291ee5370e7b8d9b5b579fcf748c3f6b7f109851b5590fcd622"
+    },
+    {
+      "path": "tests/test_p6_030_orphan_graph.py",
+      "original_git_blob": "1e90219598e312351177c027a5c03dcba1620e31",
+      "handoff_git_blob": "1e90219598e312351177c027a5c03dcba1620e31",
+      "handoff_sha256": "0eda932773297864d92d99fffc0ed87ea70a787a6f127fcdfae6e2a833d405b7",
+      "approved_git_blob": "4b35fc2789c626902abd882ad34125044ed79ccd",
+      "approved_sha256": "b4a9ef5d0edc3bb493853d005e6a37f24b3b863f713f7281b3a29046acdae8f4",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-append-only-P6-current-views",
+      "reason": "tests/test_p6_030_orphan_graph.py: R2-append-only-P6-current-views. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "setUpClass"
+      ],
+      "non_authorized_ast_sha256": "6638eef13c49f1d3f6203241dcc18c8a736231b165f25fd73af76fb9e5a08096"
+    },
+    {
+      "path": "tests/test_physical_semantics.py",
+      "original_git_blob": "3fe64abe4008a5788a1882bfe7ce9d05649d4961",
+      "handoff_git_blob": "3fe64abe4008a5788a1882bfe7ce9d05649d4961",
+      "handoff_sha256": "3e66e2837026b530a4811e4ecf3957a86ea0d81c4d52224b96612770fbfcae06",
+      "approved_git_blob": "5c67a28bfdf99abf23d8be477d50035644ec1168",
+      "approved_sha256": "cc405d159415b72dde8bd4205ceca578fe050f88006801213e94b61e6f0e7090",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS,R6-PHYSICAL-PILOT",
+      "reason": "tests/test_physical_semantics.py: R2-CATALOG-COUNTS,R6-PHYSICAL-PILOT. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_every_internal_capability_has_physical_semantics",
+        "test_explicit_pilot_quantities_match_normalized_contract"
+      ],
+      "non_authorized_ast_sha256": "15df75cfcf0cf4782c57fbf8f7e639afbf59dd812a68bf863a85d98a05a924dc"
+    },
+    {
+      "path": "tests/test_resource_types.py",
+      "original_git_blob": "1b656e8522014f3cd8de3296933364117657ae30",
+      "handoff_git_blob": "1b656e8522014f3cd8de3296933364117657ae30",
+      "handoff_sha256": "81b2dd1759ab3101a5a673d41664fa330a12827379be65ae0462e521e486508f",
+      "approved_git_blob": "6567b5342096cdc190cb36c9f4d96f7910fbc37a",
+      "approved_sha256": "7a4ba43bcac203a061838cac7c9c6a6a3e2d7136e038cd21208c187990c1f346",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_resource_types.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_every_internal_capability_has_exactly_one_resource_type"
+      ],
+      "non_authorized_ast_sha256": "bdbdaaf37445b7232e9f7a09c914803882b6d5db2ebd7b294c9695d4c37ac2a4"
+    },
+    {
+      "path": "tests/test_routing_diagnostics_responsive.py",
+      "original_git_blob": "a8984a0239c8efa9c18dbc4c79eb76287ea51480",
+      "handoff_git_blob": "a8984a0239c8efa9c18dbc4c79eb76287ea51480",
+      "handoff_sha256": "3f486006d96cbcf870d06b2f39edd74ae8484125f6a77e15cae1e686c90bf82c",
+      "approved_git_blob": "4a7e4e57e0e302e5bf2845ba07c0f1e05cf0327e",
+      "approved_sha256": "d85f218be55e1939180271b8fdbd89ea4de2fc8de7468d5f5f06b4d684ccaf41",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R7-EXPORT-BUTTON",
+      "reason": "tests/test_routing_diagnostics_responsive.py: R7-EXPORT-BUTTON. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_git_export_is_first_quick_action_and_marks_current_trace"
+      ],
+      "non_authorized_ast_sha256": "b25c070093b0802291ad8d8f1c34870f9662e9a07fa2a26f7d1f5020e766d4c2"
+    },
+    {
+      "path": "tests/test_routing_invariants.py",
+      "original_git_blob": "32a1c311c279b80906e7ef6c7d2cf50b51d8c882",
+      "handoff_git_blob": "32a1c311c279b80906e7ef6c7d2cf50b51d8c882",
+      "handoff_sha256": "e9da4c347022f8e842e8f08f875d69a21d2574e60940c10257d070f395ede161",
+      "approved_git_blob": "cfe91e656022bd6bb0b1c88e514355dc818b31c4",
+      "approved_sha256": "84ac8a65e8565ffefe95b28c5845c9ec225c2bea869e3349d643a7929743e947",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_routing_invariants.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_every_candidate_has_topic_and_resource_compatible_public_mapping",
+        "test_machine_audit_and_runtime_mapping_are_structurally_synchronized"
+      ],
+      "non_authorized_ast_sha256": "44c712382a2f56e1a51ad5f22cd8596c4f3a96d0a47a3efbf498128b982dac9f"
+    },
+    {
+      "path": "tests/test_source_semantics.py",
+      "original_git_blob": "4f5ef32d2d59610f3c5070d5c54d69d787316b8b",
+      "handoff_git_blob": "4f5ef32d2d59610f3c5070d5c54d69d787316b8b",
+      "handoff_sha256": "09742604aea431749e3dec4c327e4f4cc41dd7ada570d787a8c28cdd6c034bb2",
+      "approved_git_blob": "6a1d918dbd884dfbc6b479e27c9d599bb7a91453",
+      "approved_sha256": "0acfbb7ef523f8aaf724de7e1e4f6e36aa13fe54d938f889b324473e9a6ee653",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_source_semantics.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_every_internal_capability_has_source_semantics"
+      ],
+      "non_authorized_ast_sha256": "0b3a74e6cb71a6260b2a5eedf78cb2018b320bec1094f9c4a2fd568e19cc0f4c"
+    },
+    {
+      "path": "tests/test_time_semantics.py",
+      "original_git_blob": "c7bbdcb9b3debbf544caa737341a1abe170a6461",
+      "handoff_git_blob": "c7bbdcb9b3debbf544caa737341a1abe170a6461",
+      "handoff_sha256": "c090b4b8e9aad030a64c2eee590d5711d891fe45d631b13e30b4baff874b0afc",
+      "approved_git_blob": "fa5638b9caac8cb3f8b1903acddfd1af54ab32fa",
+      "approved_sha256": "670a2e8a1e9403c9821a0d9feb40c2669633a58cf8e2931958e5215a6cdf5ea6",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_time_semantics.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_every_internal_capability_has_time_semantics"
+      ],
+      "non_authorized_ast_sha256": "fa767802d2121cea030e619ddf0d5195f190a03324bd23fe4bbdd689682b5b8f"
+    },
+    {
+      "path": "tests/test_topic_taxonomy.py",
+      "original_git_blob": "eb9cae56d31890bdb1222d065355acf22a0ac21e",
+      "handoff_git_blob": "eb9cae56d31890bdb1222d065355acf22a0ac21e",
+      "handoff_sha256": "4534f8111cacd6fe049e2d64790c1f8178f2ac3cad8435b97e0d5eecb4e2616b",
+      "approved_git_blob": "8cc797514ad6db09fd45042be71bcdba6d12cf80",
+      "approved_sha256": "39588128c61816da5a0b5e5fdf9dcbf228e85797c52f0c38658fcf38a9315118",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, controlled R1–R8 authorization 13.12.2026",
+      "scope": "R2-CATALOG-COUNTS",
+      "reason": "tests/test_topic_taxonomy.py: R2-CATALOG-COUNTS. Only the separately listed methods/required helper imports change; other original AST sections stay identical. Historical baseline evidence, strict semantic checks, trace identity and saved options remain protected.",
+      "countertests": "tests/test_dwd_baseline_repairs.py + all 95 preserved identities + complete regression + Node exporter",
+      "authorized_methods": [
+        "test_every_internal_capability_has_valid_topic_assignment"
+      ],
+      "non_authorized_ast_sha256": "57df6e29c36d281a2d17018a38714d417d2d9d660afcead53164bea32d3d9001"
+    }
+  ],
+  "control_change": "scripts/dwd_baseline/preservation.py is reviewed as gate control code in the source commit; not self-signed through a circular hash."
+}

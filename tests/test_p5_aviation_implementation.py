@@ -26,6 +26,7 @@ MAPPING = json.loads(
 
 
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 class P5AviationImplementationTest(unittest.TestCase):
     def test_exact_aviation_public_id_set_is_declared(self) -> None:
@@ -57,7 +58,8 @@ class P5AviationImplementationTest(unittest.TestCase):
         self.assertIn('if mode == "hazard_feed":', CONSUMER)
 
     def test_public_catalog_remains_227_with_three_aviation_ids(self) -> None:
-        self.assertEqual(len(MAPPING["public_capabilities"]), 227)
+        assert_catalog_delta(self)
+        self.assertEqual(len(MAPPING["public_capabilities"]), expected_count(227, "public"))
         ids = sorted(
             item for item in MAPPING["public_capabilities"]
             if item.startswith("aviation.")

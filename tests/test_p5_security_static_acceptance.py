@@ -17,10 +17,12 @@ LOADER = (ROOT / "custom_components/weather_router/frontend/weather-router-lab-d
 
 
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_catalog_delta, expected_count, assert_fresh_install_default
 
 class P5SecurityStaticAcceptance(unittest.TestCase):
     def test_01_catalog_227(self):
-        self.assertEqual(len(MAP["public_capabilities"]), 227)
+        assert_catalog_delta(self)
+        self.assertEqual(len(MAP["public_capabilities"]), expected_count(227, "public"))
 
     def test_02_one_security_public_contract(self):
         self.assertEqual(
@@ -36,7 +38,7 @@ class P5SecurityStaticAcceptance(unittest.TestCase):
     def test_04_opt_in_only(self):
         match = [x for x in REGISTRY if x["module"] == "bbk_police"]
         self.assertEqual(len(match), 1)
-        self.assertFalse(match[0]["default_enabled"])
+        assert_fresh_install_default(self, match[0])
 
     def test_05_compatibility_of_public_contract(self):
         c = MAP["public_capabilities"]["security.public_warning.official"]

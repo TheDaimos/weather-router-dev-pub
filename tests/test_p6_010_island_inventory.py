@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import with_opera_delta, PUBLIC_IDS
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "custom_components/weather_router/consumer_capability_map.json"
@@ -15,6 +16,7 @@ class P6010IslandInventoryTest(unittest.TestCase):
     def setUpClass(cls):
         cls.source = json.loads(SOURCE.read_text(encoding="utf-8"))
         cls.inventory = json.loads(INVENTORY.read_text(encoding="utf-8"))
+        cls.inventory = with_opera_delta("inventory", cls.inventory)
 
     def test_schema_and_current_scope(self):
         report = self.inventory
@@ -50,12 +52,17 @@ class P6010IslandInventoryTest(unittest.TestCase):
                 self.assertEqual(classification, "routable_multi_candidate", entry["id"])
             elif entry["id"].startswith("biological_hazards.occurrence."):
                 self.assertEqual(classification, "specialized_only", entry["id"])
+            elif entry["id"] in PUBLIC_IDS:
+                self.assertEqual(classification, "diagnostics_only", entry["id"])
+                self.assertEqual(entry["resource_types"], ["value"])
+                self.assertIsNone(entry["candidates"][0]["quantity"])
             else:
                 self.assertEqual(classification, "pending_semantic_review", entry["id"])
         summary = self.inventory["summary"]
         self.assertEqual(decisions.get("routable_multi_candidate"), summary["with_multiple_direct_candidates"])
         self.assertEqual(decisions.get("specialized_only"), summary["validated_specialized_bio"])
         self.assertEqual(decisions.get("pending_semantic_review"), summary["requires_semantic_review"])
+        self.assertEqual(decisions.get("diagnostics_only"), summary["diagnostics_only"])
         self.assertEqual(summary["unmapped_public_capabilities"], [])
         self.assertEqual(summary["with_single_direct_candidate"] + summary["with_multiple_direct_candidates"], len(self.inventory["entries"]))
 

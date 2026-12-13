@@ -1,0 +1,27 @@
+{
+  "creator": "Christian Köhler",
+  "reference_commit": "c88b95aae186fd518deeb87d7d3dd90a97b218d9",
+  "private_source_copied": false,
+  "r1_historical_semantics_confirmed": true,
+  "r1_operator_authorization": "13.12.2026 conditional R1 authorization; condition confirmed using protected development documents",
+  "r3_general_fresh_install_policy_confirmed": true,
+  "r3_deferred_provider": "gbif_biodiversity",
+  "r3_deferred_reason": "docs/p5_bio_semantics.v1.json explicitly requires domain_opt_in_hard_gate; docs/p5_bio_intent_design.v1.json keep_existing_domain_opt_in. General initial defaults do not resolve this specific requirement. Three test identities retained unchanged.",
+  "references": [
+    {
+      "path": "docs/p7-010-coordination/WR_GR_R05_CONTRACT_MAPPING_INVALID_OPERA_DIAG_FIX_2026-10-22.md",
+      "git_blob": "fde81707099218b91a50c3a83566e4036f698283",
+      "use": "Read-only historical semantic comparison; document text not copied."
+    },
+    {
+      "path": "docs/p7-010-coordination/WR_D2_P0_CONTRACT_MAPPING_INVALID_OPERA_RATE_HISTORY_HOTFIX_V010201_2026-10-24.md",
+      "git_blob": "f1f7168b211f8006ff155508da434d9fccaca012",
+      "use": "Read-only historical semantic comparison; document text not copied."
+    },
+    {
+      "path": "docs/WR_100_FINAL_RELEASE_FREEZE_2026-11-19.md",
+      "git_blob": "99a075682058e0c5953a0031ae008a9e481fcdb7",
+      "use": "Read-only historical semantic comparison; document text not copied."
+    }
+  ]
+}

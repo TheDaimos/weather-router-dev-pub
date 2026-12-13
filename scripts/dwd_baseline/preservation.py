@@ -14,10 +14,17 @@ SNAPSHOT = ROOT / "docs/dwd/baseline/PRE-CHANGE.json"
 SNAPSHOT_SHA256 = "1ee431fd11464fcdcacb84d517b00b69639373a97388a0620574aa4c10580f63"
 EXCEPTIONS = ROOT / "docs/dwd/baseline/STAGE2A-EXCEPTIONS.json"
 EXCEPTIONS_SHA256 = "5023da8ffd57051a8ed7a042c8f6756cc8502574c5084696a55fb5d9f0e00715"
+EXTRA = ROOT / "docs/dwd/baseline/R1-R8-ADDITIONAL-PROTECTED.json"
+EXTRA_SHA256 = "fc5130bbe0d39902cbe4ea4e2b2ff6966a67ed56a9551e9dd76b164d0f02eb71"
+REPAIRS = ROOT / "docs/dwd/baseline/R1-R8-EXCEPTIONS.json"
+REPAIRS_SHA256 = "b1b33896995cfd7a50ddab5b676f2b90bac871fc22f3ab6a1360786dc63fec00"
+REPAIR_PATHS = ('contracts/consumer_v1/capability-map.draft.json', 'custom_components/weather_router/providers/smithsonian_volcanoes.py', 'scripts/dwd_baseline/investigate.py', 'tests/test_coverage_semantics.py', 'tests/test_dwd_baseline_investigation.py', 'tests/test_dwd_baseline_versions.py', 'tests/test_git_export_frontend.cjs', 'tests/test_observation_semantics.py', 'tests/test_p4_flood_inventory.py', 'tests/test_p4_quake_inventory.py', 'tests/test_p4_tropical_inventory.py', 'tests/test_p4_volcano_implementation.py', 'tests/test_p4_volcano_static_acceptance.py', 'tests/test_p5_aviation_implementation.py', 'tests/test_p5_aviation_inventory.py', 'tests/test_p5_aviation_static_acceptance.py', 'tests/test_p5_bio_implementation.py', 'tests/test_p5_bio_intent_design.py', 'tests/test_p5_bio_inventory.py', 'tests/test_p5_bio_static_acceptance.py', 'tests/test_p5_civil_implementation.py', 'tests/test_p5_civil_inventory.py', 'tests/test_p5_civil_static_acceptance.py', 'tests/test_p5_pollen_static_acceptance.py', 'tests/test_p5_security_implementation.py', 'tests/test_p5_security_static_acceptance.py', 'tests/test_p5_space_implementation.py', 'tests/test_p5_space_inventory.py', 'tests/test_p5_space_static_acceptance.py', 'tests/test_p6_010_island_classification.py', 'tests/test_p6_010_island_inventory.py', 'tests/test_p6_020_provider_utility.py', 'tests/test_p6_030_orphan_graph.py', 'tests/test_physical_semantics.py', 'tests/test_resource_types.py', 'tests/test_routing_diagnostics_responsive.py', 'tests/test_routing_invariants.py', 'tests/test_source_semantics.py', 'tests/test_time_semantics.py', 'tests/test_topic_taxonomy.py')
 ADDITIONS = ("docs/dwd/", "scripts/dwd_baseline/",
              "tests/test_dwd_baseline_preservation.py",
              "tests/test_dwd_baseline_versions.py",
              "tests/test_dwd_baseline_investigation.py",
+             "tests/wr_public_catalog_delta.py",
+             "tests/test_dwd_baseline_repairs.py",
              ".github/workflows/dwd-baseline-stage1.yml")
 
 
@@ -54,7 +61,38 @@ def approved_exceptions(snapshot, raw=None):
                 or not entry["authorization"] or not entry["countertests"]):
             raise ValueError("unauthorized_exception:" + name)
         result[name] = entry
+    repair_raw = REPAIRS.read_bytes()
+    if inventory_digest(repair_raw) != REPAIRS_SHA256:
+        raise ValueError("approved_repair_inventory_changed")
+    repairs = json.loads(repair_raw.decode("utf-8"))
+    seen = set()
+    for entry in repairs["exceptions"]:
+        name = entry["path"]
+        if (name in seen or name not in REPAIR_PATHS or name not in snapshot["files"]
+                or entry["original_git_blob"] != snapshot["files"][name]["git_blob"]
+                or entry["git_mode"] != snapshot["files"][name]["git_mode"]
+                or not entry["authorization"] or not entry["reason"] or not entry["countertests"]):
+            raise ValueError("unauthorized_repair:" + name)
+        seen.add(name)
+        result[name] = entry
+    if seen != set(REPAIR_PATHS):
+        raise ValueError("incomplete_repair_inventory")
     return result
+
+
+def protected_snapshot():
+    raw = SNAPSHOT.read_bytes()
+    if inventory_digest(raw) != SNAPSHOT_SHA256:
+        raise ValueError("frozen_inventory_changed")
+    snapshot = json.loads(raw.decode("utf-8"))
+    raw = EXTRA.read_bytes()
+    if inventory_digest(raw) != EXTRA_SHA256:
+        raise ValueError("additional_inventory_changed")
+    extra = json.loads(raw.decode("utf-8"))
+    if extra["source_commit"] != "1fc00b07519b9a50975f55141d0e159dbd380d7b" or set(extra["files"]) & set(snapshot["files"]):
+        raise ValueError("additional_inventory_scope")
+    snapshot["files"].update(extra["files"])
+    return snapshot
 
 
 def verify(root=ROOT, snapshot=None, exceptions=None):
@@ -63,10 +101,10 @@ def verify(root=ROOT, snapshot=None, exceptions=None):
     errors = []
     real_snapshot = snapshot is None
     if real_snapshot:
-        raw = SNAPSHOT.read_bytes()
-        if inventory_digest(raw) != SNAPSHOT_SHA256:
-            errors.append("frozen_inventory_changed")
-        snapshot = json.loads(raw.decode("utf-8"))
+        try:
+            snapshot = protected_snapshot()
+        except ValueError as exc:
+            return [str(exc)]
     if snapshot.get("source_commit") != BASE or snapshot.get("exceptions") != []:
         errors.append("stage1_baseline_or_exceptions_changed")
     if exceptions is None:
@@ -131,10 +169,10 @@ def main():
     parser.add_argument("--functional", action="store_true")
     args = parser.parse_args()
     errors = verify()
-    print(json.dumps({"stage": "2A", "baseline": BASE, "protected_files": len(
-        json.loads(SNAPSHOT.read_text(encoding="utf-8"))["files"]),
-        "approved_test_file_exceptions": 21,
-        "violations": errors, "runtime_repair_authorized": False}, indent=2))
+    print(json.dumps({"stage": "R1-R8", "baseline": BASE,
+        "protected_original_files": 451, "additionally_frozen_gate_files": 6,
+        "approved_file_exceptions": len(approved_exceptions(protected_snapshot())),
+        "violations": errors, "runtime_repair_authorized": "R4: one GVP User-Agent URL only"}, indent=2))
     if errors:
         return 1
     if args.functional:
@@ -147,6 +185,8 @@ def main():
                                      "-s", "tests", "-p", pattern, "-v"], cwd=ROOT)
             if result.returncode:
                 return result.returncode
+        return subprocess.run([sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests",
+                               "-p", "test_dwd_baseline_repairs.py", "-v"], cwd=ROOT).returncode
     return 0
 
 

@@ -40,10 +40,12 @@ def _normalizer():
 
 
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 class P5BioImplementationTest(unittest.TestCase):
     def test_specialized_provider_and_catalog_are_unchanged(self):
-        self.assertEqual(len(MAPPING["public_capabilities"]), 227)
+        assert_catalog_delta(self)
+        self.assertEqual(len(MAPPING["public_capabilities"]), expected_count(227, "public"))
         mapped = MAPPING["providers"]["gbif_biodiversity"]
         self.assertEqual(len(mapped), 88)
         self.assertIn('id = "gbif_biodiversity"', PROVIDER)

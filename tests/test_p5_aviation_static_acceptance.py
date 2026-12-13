@@ -19,6 +19,7 @@ LOADER_PATH = ROOT / "custom_components" / "weather_router" / "frontend" / "weat
 
 
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 class P5AviationStaticAcceptanceTest(unittest.TestCase):
     @classmethod
@@ -41,7 +42,8 @@ class P5AviationStaticAcceptanceTest(unittest.TestCase):
         return found
 
     def test_01_catalog_remains_227_with_exact_three_aviation_ids(self) -> None:
-        self.assertEqual(len(self.mapping["public_capabilities"]), 227)
+        assert_catalog_delta(self)
+        self.assertEqual(len(self.mapping["public_capabilities"]), expected_count(227, "public"))
         ids = sorted(
             item for item in self.mapping["public_capabilities"]
             if item.startswith("aviation.")

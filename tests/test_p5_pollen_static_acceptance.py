@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 import unittest
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_fresh_install_default
 
 ROOT = Path(__file__).resolve().parents[1]
 DESIGN = ROOT / "docs" / "p5_pollen_intent_design.v1.json"
@@ -137,7 +138,7 @@ class P5PollenStaticAcceptance(unittest.TestCase):
     def test_11_provider_remains_opt_in_pollen_domain(self):
         entry = next(item for item in self.registry["providers"] if item["module"] == "open_meteo_pollen")
         self.assertEqual(entry["domains"], ["pollen"])
-        self.assertIs(entry["default_enabled"], False)
+        assert_fresh_install_default(self, entry)
 
     def test_12_versions_are_exactly_synchronized(self):
         component = ROOT / "custom_components/weather_router"

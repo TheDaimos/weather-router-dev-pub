@@ -106,11 +106,18 @@ class VersionIdentityTests(unittest.TestCase):
                            loader=self.loader.replace('"1.0-loader-333"', json.dumps(revision)))
 
     def test_old_nonversion_test_bodies_and_test_inventory_unchanged(self):
-        approved = json.loads((ROOT / "docs/dwd/baseline/STAGE2A-EXCEPTIONS.json").read_text(encoding="utf-8"))
-        for item in approved["exceptions"]:
-            if "non_version_ast_sha256" not in item:
+        spec = importlib.util.spec_from_file_location("_r1_version_gate", ROOT / "scripts/dwd_baseline/preservation.py")
+        gate = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(gate)
+        for item in gate.approved_exceptions(gate.protected_snapshot()).values():
+            if "non_authorized_ast_sha256" in item:
+                methods = set(item["authorized_methods"])
+                expected = item["non_authorized_ast_sha256"]
+            elif "non_version_ast_sha256" in item:
+                methods = {identifier.split(".")[-1] for identifier in item["replaces_problem_ids"]}
+                expected = item["non_version_ast_sha256"]
+            else:
                 continue
-            methods = {identifier.split(".")[-1] for identifier in item["replaces_problem_ids"]}
             tree = ast.parse((ROOT / item["path"]).read_text(encoding="utf-8"))
             class Scrub(ast.NodeTransformer):
                 def visit_FunctionDef(self, node):
@@ -119,10 +126,10 @@ class VersionIdentityTests(unittest.TestCase):
                     return node
             # Only the single new helper import and approved method bodies differ.
             tree.body = [n for n in tree.body if not (isinstance(n, ast.ImportFrom)
-                         and n.module == "wr_public_version_contract")]
+                         and n.module in {"wr_public_version_contract", "wr_public_catalog_delta"})]
             tree = Scrub().visit(tree)
             self.assertEqual(ast_fingerprint(tree),
-                             item["non_version_ast_sha256"], item["path"])
+                             expected, item["path"])
         # Empty lists and None must stay distinct; actual assertion changes fail.
         self.assertNotEqual(ast_fingerprint(ast.parse("x = []")), ast_fingerprint(ast.parse("x = None")))
         self.assertNotEqual(ast_fingerprint(ast.parse("self.assertEqual(x, 1)")),
@@ -136,9 +143,12 @@ class ExceptionScopeTests(unittest.TestCase):
         spec.loader.exec_module(self.gate)
 
     def test_exact_21_approved_files_and_anchor_rejects_tampering(self):
-        snapshot = json.loads(self.gate.SNAPSHOT.read_text(encoding="utf-8"))
+        snapshot = self.gate.protected_snapshot()
         raw = self.gate.EXCEPTIONS.read_bytes()
-        self.assertEqual(len(self.gate.approved_exceptions(snapshot)), 21)
+        historical = json.loads(raw.decode("utf-8"))
+        self.assertEqual(len(historical["exceptions"]), 21, "Prior approved list remains immutable")
+        self.assertEqual(set(self.gate.approved_exceptions(snapshot)),
+                         {item["path"] for item in historical["exceptions"]} | set(self.gate.REPAIR_PATHS))
         with self.assertRaisesRegex(ValueError, "inventory_changed"):
             self.gate.approved_exceptions(snapshot, raw + b" ")
         for field, value in (("path", "custom_components/weather_router/const.py"),
@@ -175,11 +185,13 @@ class ExceptionScopeTests(unittest.TestCase):
             self.assertIn("index_changed:tests/example.py", gate.verify(root, snapshot, exceptions))
 
     def test_approved_registry_original_snapshot_stays_frozen(self):
-        snapshot = json.loads(self.gate.SNAPSHOT.read_text(encoding="utf-8"))
+        snapshot = self.gate.protected_snapshot()
         self.assertEqual(snapshot["exceptions"], [])
         approved = self.gate.approved_exceptions(snapshot)
-        self.assertTrue(all(name.startswith("tests/") for name in approved))
-        self.assertFalse(any(name.startswith("custom_components/") for name in approved))
+        runtime = {name for name in approved if name.startswith("custom_components/")}
+        self.assertEqual(runtime, {"custom_components/weather_router/providers/smithsonian_volcanoes.py"})
+        contracts = {name for name in approved if name.startswith("contracts/")}
+        self.assertEqual(contracts, {"contracts/consumer_v1/capability-map.draft.json"})
 
 
 if __name__ == "__main__":

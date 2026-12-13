@@ -103,7 +103,7 @@ class P4VolcanoStaticAcceptance(unittest.TestCase):
     def test_gvp_is_weekly_report_role_only(self):
         self.assertIn('wr-0.10.132-gvp-http-identification-1', self.gvp)
         self.assertIn(
-            '"User-Agent": "WeatherRouter/0.10 (+https://github.com/TheDaimos/weather-router-dev-pub)"',
+            '"User-Agent": "WeatherRouter/0.10 (+https://github.com/TheDaimos/weather-router-pub)"',
             self.gvp,
         )
         self.assertIn('"weekly_volcanic_activity_report_event"', self.gvp)

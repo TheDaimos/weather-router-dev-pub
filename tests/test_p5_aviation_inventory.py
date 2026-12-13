@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_fresh_install_default
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,7 +43,7 @@ class P5AviationInventoryContractTest(unittest.TestCase):
         entry = next(item for item in REGISTRY if item["module"] == "aviation_weather")
         self.assertEqual(entry["class"], "AviationWeatherProvider")
         self.assertEqual(entry["domains"], ["aviation"])
-        self.assertFalse(entry["default_enabled"])
+        assert_fresh_install_default(self, entry)
 
     def test_each_public_contract_has_one_candidate(self) -> None:
         expected = {

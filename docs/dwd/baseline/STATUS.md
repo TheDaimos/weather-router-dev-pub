@@ -1,5 +1,13 @@
 # WR-DWD-BASELINE-01 – Übergabestatus
 
+**Aktuelle Iteration: kontrollierte Einzelfreigaben R1–R8 werden umgesetzt.**
+S2-01..06 ist abgenommen. Genehmigter Umfang: [R1-R8-AUFTRAG.md](R1-R8-AUFTRAG.md).
+Aktueller Bericht: [R1-R8-PRUEFBERICHT.md](R1-R8-PRUEFBERICHT.md).
+R3/GBIF bleibt wegen spezieller Opt-in-Pflicht zurückgestellt; R8b nur Untersuchung.
+Die folgende Stufe-2A-Übergabe ist historischer Vorgänger, keine Sperre dieser
+mittlerweile ausdrücklich freigegebenen Einzelarbeiten. Nach CI erneuter STOPP.
+
+
 **Christian Köhler – Auftraggeber und ursprünglicher Projektgründer.**
 
 | Feld | Stand |

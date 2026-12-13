@@ -1,0 +1,781 @@
+{
+  "creator": "Christian Köhler",
+  "historical_python_identities": 107,
+  "resolved_previous_version_checks": 33,
+  "resolved_this_iteration": 71,
+  "remaining_python_ids": [
+    "test_p5_bio_intent_design.P5BioIntentDesignTest.test_opt_in_and_dynamic_admin_query_are_kept_separate",
+    "test_p5_bio_inventory.P5BioInventoryContractTest.test_exact_provider_identity_and_opt_in_gate",
+    "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_02_provider_opt_in_and_correct_domain"
+  ],
+  "new_python_problem_ids": [],
+  "items": [
+    {
+      "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_every_internal_capability_has_coverage_semantics",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_observation_semantics.ObservationSemanticsContractTest.test_every_internal_capability_has_observation_kind",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_observation_semantics.ObservationSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p2_snow_implementation.P2SnowImplementationTest.test_runtime_map_equals_contract_mirror",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p2_uv_implementation.P2UvImplementationTest.test_runtime_and_contract_maps_match",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_hail_implementation.P3HailImplementationTest.test_public_contract_count_and_candidate_set_remain_unchanged",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_design_and_runtime_keep_public_contract_unchanged",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_lightning_implementation.P3LightningImplementationTest.test_runtime_and_contract_maps_match",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_supercell_implementation.P3SupercellImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_thunder_implementation.P3ThunderImplementationTest.test_runtime_and_contract_maps_match",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_tornado_implementation.P3TornadoImplementationTest.test_public_contract_count_and_map_remain_unchanged",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_warn_implementation.P3WarnImplementationTest.test_runtime_and_contract_maps_stay_identical",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_glofas_is_opt_in",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_nina_is_official_warning_and_opt_in",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_id_was_added",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_quake_inventory.P4QuakeInventoryContractTest.test_provider_defaults_are_inventory_truth",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_tropical_inventory.P4TropicalInventoryContractTest.test_gdacs_tc_is_disaster_awareness_not_primary_authority",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_public_id_exists",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_public_map_is_synchronized_and_count_stays_226",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_provider_roles",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R4-GVP-USER-AGENT",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": true
+    },
+    {
+      "id": "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_gvp_is_weekly_report_role_only",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R4-GVP-USER-AGENT",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": true
+    },
+    {
+      "id": "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_aviation_implementation.P5AviationImplementationTest.test_public_catalog_remains_227_with_three_aviation_ids",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_aviation_implementation.P5AviationImplementationTest.test_version_surfaces_are_010138_loader141",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_aviation_inventory.P5AviationInventoryContractTest.test_single_aviation_provider_is_default_disabled",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_aviation_provider_contact_diagnostics_hotfix.P5AviationProviderContactDiagnosticsHotfixTest.test_version_surfaces_are_010139_loader142",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_01_catalog_remains_227_with_exact_three_aviation_ids",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_11_runtime_and_draft_maps_remain_identical",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_12_version_surfaces_are_010138_loader141",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_bio_implementation.P5BioImplementationTest.test_specialized_provider_and_catalog_are_unchanged",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_bio_implementation.P5BioImplementationTest.test_version_synced_for_backend_and_lab",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_opt_in_and_dynamic_admin_query_are_kept_separate",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "deferred_specific_GBIF_domain_opt_in",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_scope_preserves_88_existing_single_rasters",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_exact_provider_identity_and_opt_in_gate",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "deferred_specific_GBIF_domain_opt_in",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_schema_and_exact_baseline_counts",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_01_public_count_stays_227_and_biological_88",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_02_provider_opt_in_and_correct_domain",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "deferred_specific_GBIF_domain_opt_in",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_15_build_lab_loader_are_exactly_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_civil_implementation.P5CivilImplementationTest.test_public_catalog_remains_227_and_aggregate",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_civil_implementation.P5CivilImplementationTest.test_version_surfaces_are_010140_loader143",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_civil_inventory.P5CivilInventoryContractTest.test_all_four_candidates_are_default_disabled",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_01_exact_public_catalog_shape",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_03_all_civil_sources_remain_default_disabled",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_12_version_surfaces_are_010140_loader143",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_07_runtime_and_draft_maps_are_identical",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_11_provider_remains_opt_in_pollen_domain",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_police_provider_remains_opt_in",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_public_contract_and_candidate_stay_stable",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_version_surfaces_are_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_01_catalog_227",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_04_opt_in_only",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_11_draft_mirror_kept",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_12_all_build_surfaces_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_astronomy_phase_hotfix.P5SpaceAstronomyPhaseHotfixTest.test_version_surfaces_are_010137_loader140",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_diagnostics_hotfix.P5SpaceDiagnosticsHotfixTest.test_build_surfaces_are_010136_loader139",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_aurora_time_semantics_preserve_observation_and_forecast_time",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R5-AURORA-TIME",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_build_lab_and_loader_are_version_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_public_catalog_is_227_with_one_aurora_grid_intent",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_runtime_and_draft_maps_are_identical",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_inventory.P5SpaceInventoryContractTest.test_current_space_provider_set_and_defaults",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R3-PROVIDER-DEFAULTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_01_catalog_is_227_and_existing_space_contracts_are_preserved",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_06_observation_and_forecast_time_remain_separate",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R5-AURORA-TIME",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_13_version_surfaces_are_synchronized",
+      "previous_status": "resolved_by_authorized_manifest_version_assertion",
+      "previous_proposal": "S2-02",
+      "status": "resolved_previous_S2_02",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p6_010_island_classification.P6010IslandClassificationTest.test_complete_and_no_unclassified_public_route",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_each_public_route_has_actual_candidate",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-P6-INVENTORIES",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_schema_and_current_scope",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_every_provider_has_concrete_consumer_contract",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-P6-INVENTORIES",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_exact_provider_coverage",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-P6-INVENTORIES",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_p6_030_orphan_graph.P6030OrphanGraphTest.test_exact_internal_public_and_provider_sets",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-P6-INVENTORIES",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_every_internal_capability_has_physical_semantics",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_explicit_pilot_quantities_match_normalized_contract",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R6-PHYSICAL-PILOT",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_resource_types.ResourceTypeContractTest.test_every_internal_capability_has_exactly_one_resource_type",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_resource_types.ResourceTypeContractTest.test_runtime_and_contract_maps_match",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_routing_diagnostics_responsive.RoutingDiagnosticsResponsiveTest.test_git_export_is_first_quick_action_and_marks_current_trace",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R7-EXPORT-BUTTON",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_routing_invariants.RoutingInvariantTest.test_every_candidate_has_topic_and_resource_compatible_public_mapping",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_routing_invariants.RoutingInvariantTest.test_machine_audit_and_runtime_mapping_are_structurally_synchronized",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_source_semantics.SourceSemanticsContractTest.test_every_internal_capability_has_source_semantics",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_source_semantics.SourceSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_time_semantics.TimeSemanticsContractTest.test_every_internal_capability_has_time_semantics",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_time_semantics.TimeSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R1-MAP-14",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    },
+    {
+      "id": "test_topic_taxonomy.TopicTaxonomyContractTest.test_every_internal_capability_has_valid_topic_assignment",
+      "previous_status": "still_failing_unmodified_assertion",
+      "previous_proposal": "R2-CATALOG-COUNTS",
+      "status": "resolved_authorized_R1_R8",
+      "runtime_repaired": false
+    }
+  ],
+  "additional_open_findings": [
+    {
+      "id": "STRUCTURE-LEGACY-VERSION",
+      "status": "newly_reached_historical_assertion_after_R1_map_repair",
+      "evidence": "scripts/verify_m2_structure.py:363",
+      "cause": "Version fixed to 0.10.0, integration literal and backend build regex also stale; protected manifest remains 1.0.3.",
+      "runtime_regression": false,
+      "repair_authorized": false
+    },
+    {
+      "id": "R8B-UNKNOWN-UI-NUMBER",
+      "status": "investigated_no_runtime_change",
+      "evidence": "R8B-COUNTERPROBES.json",
+      "cause": "Unknown discovery can archive NEU; missing discovery can retain stale trace.test.capabilityUiNumber. Backend metadata also has independent fallback fields.",
+      "repair_authorized": false
+    }
+  ],
+  "runtime_change_scope": "Only one GVP User-Agent URL, no provider logic change."
+}

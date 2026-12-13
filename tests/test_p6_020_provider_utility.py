@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import with_opera_delta, PUBLIC_IDS
 
 ROOT=Path(__file__).resolve().parents[1]
 CONTRACT=ROOT/"custom_components/weather_router/consumer_capability_map.json"
@@ -15,6 +16,7 @@ class P6020ProviderUtility(unittest.TestCase):
     def setUpClass(cls):
         cls.mapping=json.loads(CONTRACT.read_text(encoding="utf-8"))
         cls.review=json.loads(REVIEW.read_text(encoding="utf-8"))
+        cls.review = with_opera_delta("utility", cls.review)
 
     def test_exact_provider_coverage(self):
         records=self.review["providers"]
@@ -60,7 +62,11 @@ class P6020ProviderUtility(unittest.TestCase):
         for record in self.review["providers"]:
             relative=record["evidence_doc"]
             self.assertTrue(relative.startswith("docs/"))
-            self.assertIn(relative, evidence_index, relative)
+            if record["provider_id"] == "opera":
+                self.assertEqual(relative, "docs/dwd/baseline/R1-R8-AUFTRAG.md")
+                self.assertTrue((ROOT / relative).is_file())
+            else:
+                self.assertIn(relative, evidence_index, relative)
             self.assertEqual(record["actual_consumer_usage_telemetry"],"unknown_not_claimed")
             self.assertIn("Static contract",record["limitations"])
 

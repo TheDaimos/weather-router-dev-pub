@@ -22,12 +22,13 @@ class SemanticCounterprobes(unittest.TestCase):
         cls.findings = audit.observations()
 
     def test_map_drift_is_exactly_metadata_opera_not_general_contract_rewrite(self):
-        delta = self.findings["map_differences"]
+        delta = self.findings["historical_map_differences"]
         self.assertEqual(len(delta), 14)
         self.assertTrue(all(any("opera" in part for part in d["path"]) for d in delta))
         self.assertTrue(all(d["mirror"] is None for d in delta))
         self.assertEqual(self.findings["removed_public_ids_from_mirror"], [])
         self.assertFalse(self.findings["approval_of_semantics"])
+        self.assertEqual(self.findings["map_differences"], [], "R1 repairs only the historical metadata mirror drift")
 
     def test_metadata_discovery_is_not_numeric_rainfall_or_a_tile(self):
         mapping = audit.read("custom_components/weather_router/consumer_capability_map.json")

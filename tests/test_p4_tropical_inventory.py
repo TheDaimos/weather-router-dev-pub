@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_fresh_install_default
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -101,7 +102,7 @@ class P4TropicalInventoryContractTest(unittest.TestCase):
         self.assertTrue(path["aggregator"])
         self.assertFalse(path["primary_warning_authority"])
         entry = next(item for item in self.registry if item.get("module") == "gdacs")
-        self.assertFalse(entry["default_enabled"])
+        assert_fresh_install_default(self, entry)
 
     def test_aviation_paths_remain_aviation_semantics(self) -> None:
         for marker in ('"tc": "tropical_cyclone"', '"tropical cyclone": "tropical_cyclone"'):

@@ -66,7 +66,7 @@ class P4VolcanoImplementationTest(unittest.TestCase):
         for source in (self.hans, self.gdacs, self.seismic):
             self.assertIn("wr-0.10.131-volcano-semantics-1", source)
         self.assertIn(
-            '"User-Agent": "WeatherRouter/0.10 (+https://github.com/TheDaimos/weather-router-dev-pub)"',
+            '"User-Agent": "WeatherRouter/0.10 (+https://github.com/TheDaimos/weather-router-pub)"',
             self.gvp,
         )
         self.assertNotIn('"volcano_semantics"', self.aviation)

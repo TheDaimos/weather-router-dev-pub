@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -105,6 +106,7 @@ class RoutingInvariantTest(unittest.TestCase):
                 self.assertNotEqual(observation["observation_kind"], "unspecified")
 
     def test_every_candidate_has_topic_and_resource_compatible_public_mapping(self) -> None:
+        assert_catalog_delta(self)
         topics = self.mapping["capability_topic_assignments"]["providers"]
         resources = self.mapping["capability_resource_types"]["providers"]
         public = self.mapping["public_capabilities"]
@@ -120,7 +122,7 @@ class RoutingInvariantTest(unittest.TestCase):
                 for public_id in public_ids:
                     self.assertIn(candidate_resource, public[public_id]["resource_types"])
                 count += 1
-        self.assertEqual(count, 280)
+        self.assertEqual(count, expected_count(280, "internal"))
 
     def test_shared_precipitation_intent_is_resource_compatible_and_specialized(self) -> None:
         candidates = self._public_candidates()["weather.precipitation.layer"]
@@ -136,9 +138,11 @@ class RoutingInvariantTest(unittest.TestCase):
         self.assertFalse(contract["numeric_interchangeable"])
 
     def test_machine_audit_and_runtime_mapping_are_structurally_synchronized(self) -> None:
+        assert_catalog_delta(self)
         sync = self.audit["runtime_mapping_sync"]
         self.assertEqual(sync["status"], "synchronized")
-        self.assertEqual(sync["core_provider_count"], len(self.mapping["providers"]))
+        assert_catalog_delta(self)
+        self.assertEqual(sync["core_provider_count"] + 1, len(self.mapping["providers"]))
         # The routing audit is a dated baseline snapshot. Later additive phases
         # may grow the runtime catalog without rewriting historical audit evidence.
         self.assertLessEqual(

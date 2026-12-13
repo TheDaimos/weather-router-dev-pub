@@ -1,0 +1,344 @@
+{
+  "creator": "Christian Köhler",
+  "basis": "1fc00b07519b9a50975f55141d0e159dbd380d7b",
+  "historical_catalog_counts": {
+    "providers": 38,
+    "internal": 280,
+    "public": 227
+  },
+  "approved_additions": {
+    "providers": [
+      "opera"
+    ],
+    "internal": [
+      "opera/opera_dbzh_discovery",
+      "opera/opera_rate_discovery",
+      "opera/opera_rate_history"
+    ],
+    "public": [
+      "weather.opera.dbzh_discovery",
+      "weather.opera.rate_discovery",
+      "weather.opera.rate_history"
+    ]
+  },
+  "inventory": {
+    "summary_increments": {
+      "core_providers": 1,
+      "current_public_capabilities": 3,
+      "with_single_direct_candidate": 3
+    },
+    "summary_fields": {
+      "diagnostics_only": 3
+    },
+    "append": {
+      "entries": [
+        {
+          "id": "weather.opera.dbzh_discovery",
+          "family": "radar",
+          "strategy": "single",
+          "resource_types": [
+            "value"
+          ],
+          "phenomena": [
+            "precipitation"
+          ],
+          "candidate_count": 1,
+          "candidates": [
+            {
+              "provider": "opera",
+              "capability": "opera_dbzh_discovery",
+              "resource_type": "value",
+              "quantity": null,
+              "observation_kind": "observation"
+            }
+          ],
+          "legacy_isolation_class": "not_present_in_historical_catalog",
+          "classification": "diagnostics_only",
+          "evidence": "R1/R2 verified metadata-only OPERA contract; no scientific raster, freshness, coverage or measurement authority."
+        },
+        {
+          "id": "weather.opera.rate_discovery",
+          "family": "radar",
+          "strategy": "single",
+          "resource_types": [
+            "value"
+          ],
+          "phenomena": [
+            "precipitation"
+          ],
+          "candidate_count": 1,
+          "candidates": [
+            {
+              "provider": "opera",
+              "capability": "opera_rate_discovery",
+              "resource_type": "value",
+              "quantity": null,
+              "observation_kind": "observation"
+            }
+          ],
+          "legacy_isolation_class": "not_present_in_historical_catalog",
+          "classification": "diagnostics_only",
+          "evidence": "R1/R2 verified metadata-only OPERA contract; no scientific raster, freshness, coverage or measurement authority."
+        },
+        {
+          "id": "weather.opera.rate_history",
+          "family": "radar",
+          "strategy": "single",
+          "resource_types": [
+            "value"
+          ],
+          "phenomena": [
+            "precipitation"
+          ],
+          "candidate_count": 1,
+          "candidates": [
+            {
+              "provider": "opera",
+              "capability": "opera_rate_history",
+              "resource_type": "value",
+              "quantity": null,
+              "observation_kind": "observation"
+            }
+          ],
+          "legacy_isolation_class": "not_present_in_historical_catalog",
+          "classification": "diagnostics_only",
+          "evidence": "R1/R2 verified metadata-only OPERA contract; no scientific raster, freshness, coverage or measurement authority."
+        }
+      ]
+    }
+  },
+  "classification": {
+    "summary_increments": {
+      "total_public": 3,
+      "core_provider_count": 1
+    },
+    "summary_fields": {
+      "diagnostics_only": 3
+    },
+    "append": {
+      "entries": [
+        {
+          "id": "weather.opera.dbzh_discovery",
+          "classification": "diagnostics_only",
+          "candidate_count": 1,
+          "candidates": [
+            {
+              "provider": "opera",
+              "capability": "opera_dbzh_discovery",
+              "resource_type": "value",
+              "quantity": null,
+              "observation_kind": "observation"
+            }
+          ],
+          "legacy_isolation_class": "not_present_in_historical_catalog",
+          "rationale": "weather.opera.dbzh_discovery: Explicit OPERA original-object metadata diagnostics only. Non-numeric value, no scientific precipitation pixels, no coverage authority, no current measurement time, no common precipitation raster intent membership.",
+          "evidence_files": [
+            "docs/dwd/baseline/R1-R8-AUFTRAG.md"
+          ],
+          "factual_source": "R1_R2_approved_opera_metadata_only"
+        },
+        {
+          "id": "weather.opera.rate_discovery",
+          "classification": "diagnostics_only",
+          "candidate_count": 1,
+          "candidates": [
+            {
+              "provider": "opera",
+              "capability": "opera_rate_discovery",
+              "resource_type": "value",
+              "quantity": null,
+              "observation_kind": "observation"
+            }
+          ],
+          "legacy_isolation_class": "not_present_in_historical_catalog",
+          "rationale": "weather.opera.rate_discovery: Explicit OPERA original-object metadata diagnostics only. Non-numeric value, no scientific precipitation pixels, no coverage authority, no current measurement time, no common precipitation raster intent membership.",
+          "evidence_files": [
+            "docs/dwd/baseline/R1-R8-AUFTRAG.md"
+          ],
+          "factual_source": "R1_R2_approved_opera_metadata_only"
+        },
+        {
+          "id": "weather.opera.rate_history",
+          "classification": "diagnostics_only",
+          "candidate_count": 1,
+          "candidates": [
+            {
+              "provider": "opera",
+              "capability": "opera_rate_history",
+              "resource_type": "value",
+              "quantity": null,
+              "observation_kind": "observation"
+            }
+          ],
+          "legacy_isolation_class": "not_present_in_historical_catalog",
+          "rationale": "weather.opera.rate_history: Explicit OPERA original-object metadata diagnostics only. Non-numeric value, no scientific precipitation pixels, no coverage authority, no current measurement time, no common precipitation raster intent membership.",
+          "evidence_files": [
+            "docs/dwd/baseline/R1-R8-AUFTRAG.md"
+          ],
+          "factual_source": "R1_R2_approved_opera_metadata_only"
+        }
+      ]
+    }
+  },
+  "utility": {
+    "summary_increments": {
+      "core_provider_count": 1,
+      "with_public_contract": 1
+    },
+    "append": {
+      "providers": [
+        {
+          "provider_id": "opera",
+          "decision": "keep_public_contract",
+          "consumer_need": "Separate original-object metadata diagnostics without scientific raster or measurement authorization.",
+          "evidence_doc": "docs/dwd/baseline/R1-R8-AUFTRAG.md",
+          "core_internal_capabilities": 3,
+          "public_targets": [
+            "weather.opera.dbzh_discovery",
+            "weather.opera.rate_discovery",
+            "weather.opera.rate_history"
+          ],
+          "public_routes": [
+            {
+              "public_id": "weather.opera.dbzh_discovery",
+              "internal_capability": "opera_dbzh_discovery",
+              "public_family": "radar",
+              "public_strategy": "single",
+              "resource_type": "value",
+              "observation_kind": "observation"
+            },
+            {
+              "public_id": "weather.opera.rate_discovery",
+              "internal_capability": "opera_rate_discovery",
+              "public_family": "radar",
+              "public_strategy": "single",
+              "resource_type": "value",
+              "observation_kind": "observation"
+            },
+            {
+              "public_id": "weather.opera.rate_history",
+              "internal_capability": "opera_rate_history",
+              "public_family": "radar",
+              "public_strategy": "single",
+              "resource_type": "value",
+              "observation_kind": "observation"
+            }
+          ],
+          "removal_recommended": false,
+          "actual_consumer_usage_telemetry": "unknown_not_claimed",
+          "limitations": "Static contract metadata reachability only; no runtime raster or observation authority."
+        }
+      ]
+    }
+  },
+  "orphan": {
+    "summary_increments": {
+      "core_providers": 1,
+      "internal_capabilities": 3,
+      "public_capabilities": 3,
+      "routing_edges": 3
+    },
+    "append": {
+      "internal_nodes": [
+        {
+          "internal_ref": "opera/opera_dbzh_discovery",
+          "provider_id": "opera",
+          "internal_capability": "opera_dbzh_discovery",
+          "consumer_public_ids": [
+            "weather.opera.dbzh_discovery"
+          ],
+          "topic_classification": "topic_mapped",
+          "topic_ids": [
+            "precipitation"
+          ],
+          "metadata_fields_present": {
+            "capability_topic_assignments": true,
+            "capability_resource_types": true,
+            "capability_physical_semantics": true,
+            "capability_source_semantics": true,
+            "capability_observation_semantics": true,
+            "capability_time_semantics": true,
+            "capability_coverage_semantics": true
+          },
+          "classification": "public_reachable"
+        },
+        {
+          "internal_ref": "opera/opera_rate_discovery",
+          "provider_id": "opera",
+          "internal_capability": "opera_rate_discovery",
+          "consumer_public_ids": [
+            "weather.opera.rate_discovery"
+          ],
+          "topic_classification": "topic_mapped",
+          "topic_ids": [
+            "precipitation"
+          ],
+          "metadata_fields_present": {
+            "capability_topic_assignments": true,
+            "capability_resource_types": true,
+            "capability_physical_semantics": true,
+            "capability_source_semantics": true,
+            "capability_observation_semantics": true,
+            "capability_time_semantics": true,
+            "capability_coverage_semantics": true
+          },
+          "classification": "public_reachable"
+        },
+        {
+          "internal_ref": "opera/opera_rate_history",
+          "provider_id": "opera",
+          "internal_capability": "opera_rate_history",
+          "consumer_public_ids": [
+            "weather.opera.rate_history"
+          ],
+          "topic_classification": "topic_mapped",
+          "topic_ids": [
+            "precipitation"
+          ],
+          "metadata_fields_present": {
+            "capability_topic_assignments": true,
+            "capability_resource_types": true,
+            "capability_physical_semantics": true,
+            "capability_source_semantics": true,
+            "capability_observation_semantics": true,
+            "capability_time_semantics": true,
+            "capability_coverage_semantics": true
+          },
+          "classification": "public_reachable"
+        }
+      ],
+      "public_nodes": [
+        {
+          "public_id": "weather.opera.dbzh_discovery",
+          "candidate_refs": [
+            "opera/opera_dbzh_discovery"
+          ],
+          "resource_types": [
+            "value"
+          ],
+          "classification": "consumer_reachable"
+        },
+        {
+          "public_id": "weather.opera.rate_discovery",
+          "candidate_refs": [
+            "opera/opera_rate_discovery"
+          ],
+          "resource_types": [
+            "value"
+          ],
+          "classification": "consumer_reachable"
+        },
+        {
+          "public_id": "weather.opera.rate_history",
+          "candidate_refs": [
+            "opera/opera_rate_history"
+          ],
+          "resource_types": [
+            "value"
+          ],
+          "classification": "consumer_reachable"
+        }
+      ]
+    }
+  }
+}

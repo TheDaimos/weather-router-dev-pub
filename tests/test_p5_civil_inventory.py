@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_fresh_install_default
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -63,7 +64,7 @@ class P5CivilInventoryContractTest(unittest.TestCase):
         }
         self.assertEqual(len(by_class), 4)
         for item in by_class.values():
-            self.assertFalse(item["default_enabled"])
+            assert_fresh_install_default(self, item)
 
     def test_nina_flood_is_explicitly_cross_domain(self) -> None:
         item = next(

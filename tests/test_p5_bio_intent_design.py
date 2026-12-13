@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,11 +30,12 @@ CONSUMER = (
 
 class P5BioIntentDesignTest(unittest.TestCase):
     def test_scope_preserves_88_existing_single_rasters(self):
+        assert_catalog_delta(self)
         self.assertEqual(DESIGN["schema"], "weather_router.p5_bio_intent_design.v1")
         target = DESIGN["baseline"]
         self.assertEqual(target["public_capability_count"], 227)
         self.assertEqual(target["biological_public_capability_count"], 88)
-        self.assertEqual(len(MAPPING["public_capabilities"]), 227)
+        self.assertEqual(len(MAPPING["public_capabilities"]), expected_count(227, "public"))
         contract = DESIGN["public_contract"]
         self.assertEqual(contract["family"], "biological_occurrence_density")
         self.assertEqual(contract["strategy"], "single")

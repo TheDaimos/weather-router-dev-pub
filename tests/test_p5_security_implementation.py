@@ -16,10 +16,12 @@ LOADER = (ROOT / "custom_components/weather_router/frontend/weather-router-lab-d
 
 
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_fresh_install_default, assert_catalog_delta, expected_count
 
 class P5SecurityImplementationTest(unittest.TestCase):
     def test_public_contract_and_candidate_stay_stable(self):
-        self.assertEqual(len(MAP["public_capabilities"]), 227)
+        assert_catalog_delta(self)
+        self.assertEqual(len(MAP["public_capabilities"]), expected_count(227, "public"))
         self.assertEqual(MAP["providers"]["bbk_police"]["police_public_safety_warnings_germany"], ["security.public_warning.official"])
         public = MAP["public_capabilities"]["security.public_warning.official"]
         self.assertEqual(public["resource_types"], ["hazard_feed"])
@@ -27,7 +29,7 @@ class P5SecurityImplementationTest(unittest.TestCase):
 
     def test_police_provider_remains_opt_in(self):
         row = next(row for row in REGISTRY if row["module"] == "bbk_police")
-        self.assertFalse(row["default_enabled"])
+        assert_fresh_install_default(self, row)
         self.assertEqual(row["domains"], ["security"])
 
     def test_point_guard_is_explicit_and_precedes_provider_selection(self):

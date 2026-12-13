@@ -19,6 +19,8 @@ LOADER_PATH = ROOT / "custom_components" / "weather_router" / "frontend" / "weat
 
 
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
+from wr_public_catalog_delta import assert_aurora_time_boundary
 
 class P5SpaceStaticAcceptanceTest(unittest.TestCase):
     """Accept P5-SPACE independently from the implementation regression."""
@@ -43,7 +45,8 @@ class P5SpaceStaticAcceptanceTest(unittest.TestCase):
         return result
 
     def test_01_catalog_is_227_and_existing_space_contracts_are_preserved(self) -> None:
-        self.assertEqual(len(self.mapping["public_capabilities"]), 227)
+        assert_catalog_delta(self)
+        self.assertEqual(len(self.mapping["public_capabilities"]), expected_count(227, "public"))
         space_ids = {
             item for item in self.mapping["public_capabilities"]
             if item.startswith("space.")
@@ -104,7 +107,7 @@ class P5SpaceStaticAcceptanceTest(unittest.TestCase):
         self.assertEqual(time["forecast_reference_time"], "optional_runtime")
         self.assertIn('"data_time": observation_time', self.swpc)
         self.assertIn('"valid_time": forecast_time', self.swpc)
-        self.assertIn('valid_time = _iso_time(result.get("valid_time"))', self.consumer_api)
+        assert_aurora_time_boundary(self)
 
     def test_07_aurora_coverage_is_global_runtime_advisory_earth(self) -> None:
         coverage = self.mapping["capability_coverage_semantics"]["providers"]["noaa_swpc"][

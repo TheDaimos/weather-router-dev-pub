@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,6 +38,7 @@ class ObservationSemanticsContractTest(unittest.TestCase):
         self.assertEqual(self.payload, self.contract)
 
     def test_every_internal_capability_has_observation_kind(self) -> None:
+        assert_catalog_delta(self)
         providers = self.payload["providers"]
         contract = self.payload["capability_observation_semantics"]
         assignments = contract["providers"]
@@ -55,7 +57,7 @@ class ObservationSemanticsContractTest(unittest.TestCase):
                 self.assertIn(kind, EXPECTED_KINDS, f"{provider_id}/{capability_id}")
                 self.assertNotEqual(kind, "unspecified")
                 count += 1
-        self.assertEqual(count, 280)
+        self.assertEqual(count, expected_count(280, "internal"))
 
     def test_existing_pilot_observation_kinds_are_preserved(self) -> None:
         assignments = self.payload["capability_observation_semantics"]["providers"]

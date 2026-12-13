@@ -26,11 +26,13 @@ SEMANTICS = json.loads((ROOT / "docs/p5_bio_semantics.v1.json").read_text(encodi
 
 
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 class P5BioStaticAcceptance(unittest.TestCase):
     def test_01_public_count_stays_227_and_biological_88(self):
+        assert_catalog_delta(self)
         public = MAPPING["public_capabilities"]
-        self.assertEqual(len(public), 227)
+        self.assertEqual(len(public), expected_count(227, "public"))
         self.assertEqual(
             len([k for k in public if k.startswith("biological_hazards.")]), 88
         )

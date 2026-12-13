@@ -1,0 +1,42 @@
+{
+  "creator": "Christian Köhler",
+  "source_commit": "1fc00b07519b9a50975f55141d0e159dbd380d7b",
+  "files": {
+    "tests/test_dwd_baseline_preservation.py": {
+      "sha256": "d9d6a876f68165be3121436a33b995c4bfb06a9b5cbbc34fb98fc272e64c423d",
+      "git_blob": "e105922e14035516f7aefa6be2b244e13299b73f",
+      "git_mode": "100644",
+      "lf_text": true
+    },
+    "tests/test_dwd_baseline_versions.py": {
+      "sha256": "aa247eeb1d99300c04273aa46942558a812eb7888e64c1f397e8c4dad5cbc1e3",
+      "git_blob": "cc330e77683d3f541c6b40f6f4cff368ef0e6e9c",
+      "git_mode": "100644",
+      "lf_text": true
+    },
+    "tests/test_dwd_baseline_investigation.py": {
+      "sha256": "41cbd5a0ed64c34ea601e1a85e2f13676ef457fc91e53623566d983f9f3ac3ef",
+      "git_blob": "ca756a6d016c7b81756941a650a6188da61889e5",
+      "git_mode": "100644",
+      "lf_text": true
+    },
+    "scripts/dwd_baseline/investigate.py": {
+      "sha256": "654d41370cc585d1c445d32ef769be55996b6bf81e1c2dc258c0e2abe6f59b73",
+      "git_blob": "a1edf887f6d7f6d45b9aa12fd7cb32a4532766d5",
+      "git_mode": "100644",
+      "lf_text": true
+    },
+    "scripts/dwd_baseline/export_counterprobe.cjs": {
+      "sha256": "814e8e5b0e9f19477576573d15c6448939790accf6565eed22e761776f59f354",
+      "git_blob": "647a9d57497b2027f827adab3e50da998950b32f",
+      "git_mode": "100644",
+      "lf_text": true
+    },
+    ".github/workflows/dwd-baseline-stage1.yml": {
+      "sha256": "03e343bce92f5877d82bff63a9b0759733883bc6996f560d964d045552b8fbe2",
+      "git_blob": "f8b60320890b5b7d56b4d1e8d3df2f9c57ff83bf",
+      "git_mode": "100644",
+      "lf_text": true
+    }
+  }
+}

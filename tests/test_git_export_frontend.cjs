@@ -112,7 +112,10 @@ async function main() {
     return null;
   } };
   await app._rdGitExport();
-  assert.equal(captured.test.capabilityUiNumber, "001");
+  const displayed = app._rdCapabilityEntries().find(item => item.id === selectedCapability);
+  assert.ok(displayed && !displayed.unregistered);
+  assert.match(displayed.uiNumber, /^\d{3}$/);
+  assert.equal(captured.test.capabilityUiNumber, displayed.uiNumber);
   assert.equal(captured.meta.trace_id, "rt-test-001");
   assert.equal(rawTrace.test, undefined, "Do not mutate original trace");
 

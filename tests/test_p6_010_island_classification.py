@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import with_opera_delta, PUBLIC_IDS
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTRACT = ROOT / "custom_components/weather_router/consumer_capability_map.json"
@@ -18,7 +19,9 @@ class P6010IslandClassificationTest(unittest.TestCase):
     def setUpClass(cls):
         cls.contract = json.loads(CONTRACT.read_text(encoding="utf-8"))
         cls.inventory = json.loads(INVENTORY.read_text(encoding="utf-8"))
+        cls.inventory = with_opera_delta("inventory", cls.inventory)
         cls.classification = json.loads(DECISIONS.read_text(encoding="utf-8"))
+        cls.classification = with_opera_delta("classification", cls.classification)
         cls.by_id = {e["id"]: e for e in cls.classification["entries"]}
 
     def test_complete_and_no_unclassified_public_route(self):
@@ -59,7 +62,11 @@ class P6010IslandClassificationTest(unittest.TestCase):
             category = row["classification"]
             counts[category] = counts.get(category, 0) + 1
             self.assertIn(category, self.classification["allowed_outcomes"], public_id)
-            if row["candidate_count"] == 1:
+            if public_id in PUBLIC_IDS:
+                self.assertEqual(category, "diagnostics_only", public_id)
+                self.assertEqual(row["candidates"][0]["resource_type"], "value")
+                self.assertIsNone(row["candidates"][0]["quantity"])
+            elif row["candidate_count"] == 1:
                 self.assertEqual(category, "specialized_only", public_id)
             else:
                 self.assertEqual(category, "routable_multi_candidate", public_id)
@@ -67,6 +74,7 @@ class P6010IslandClassificationTest(unittest.TestCase):
             self.assertIn(public_id, row["rationale"], public_id) if category == "specialized_only" else None
         self.assertEqual(counts.get("specialized_only"), self.classification["summary"]["specialized_single_candidate"])
         self.assertEqual(counts.get("routable_multi_candidate"), self.classification["summary"]["already_routable_multi_candidate"])
+        self.assertEqual(counts.get("diagnostics_only"), self.classification["summary"]["diagnostics_only"])
         self.assertEqual(sum(counts.values()), len(self.by_id))
 
     def test_private_evidence_references_are_covered(self):
@@ -75,11 +83,18 @@ class P6010IslandClassificationTest(unittest.TestCase):
             self.assertTrue(row.get("evidence_files"), public_id)
             for relative_path in row["evidence_files"]:
                 self.assertTrue(relative_path.startswith("docs/"), public_id)
-                self.assertIn(relative_path, evidence_index, f"{public_id}: {relative_path}")
-            self.assertIn(row["factual_source"], {
-                "approved_P2_P5_topic_closure_and_current_runtime_contract",
-                "current_runtime_mapping_and_approved_topic_closures",
-            })
+                if public_id in PUBLIC_IDS:
+                    self.assertEqual(relative_path, "docs/dwd/baseline/R1-R8-AUFTRAG.md")
+                    self.assertTrue((ROOT / relative_path).is_file())
+                else:
+                    self.assertIn(relative_path, evidence_index, f"{public_id}: {relative_path}")
+            if public_id in PUBLIC_IDS:
+                self.assertEqual(row["factual_source"], "R1_R2_approved_opera_metadata_only")
+            else:
+                self.assertIn(row["factual_source"], {
+                    "approved_P2_P5_topic_closure_and_current_runtime_contract",
+                    "current_runtime_mapping_and_approved_topic_closures",
+                })
 
     def test_observation_warning_and_raster_boundaries_are_preserved(self):
         for public_id, row in self.by_id.items():

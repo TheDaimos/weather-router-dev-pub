@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_fresh_install_default
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,7 +50,7 @@ class P5SpaceInventoryContractTest(unittest.TestCase):
         }
         for provider, enabled in expected.items():
             self.assertIn(provider, entries)
-            self.assertEqual(entries[provider]["default_enabled"], enabled)
+            assert_fresh_install_default(self, entries[provider], historical_enabled=enabled)
             self.assertIn("space", entries[provider]["domains"])
 
     def test_suvi_wavelengths_are_six_distinct_single_candidates(self) -> None:

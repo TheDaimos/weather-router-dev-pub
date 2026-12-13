@@ -38,10 +38,12 @@ LOADER = (
 
 
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_catalog_delta, expected_count, assert_fresh_install_default
 
 class P5CivilStaticAcceptanceTest(unittest.TestCase):
     def test_01_exact_public_catalog_shape(self) -> None:
-        self.assertEqual(len(MAPPING["public_capabilities"]), 227)
+        assert_catalog_delta(self)
+        self.assertEqual(len(MAPPING["public_capabilities"]), expected_count(227, "public"))
         ids = sorted(
             item for item in MAPPING["public_capabilities"]
             if item.startswith("civil_protection.")
@@ -75,7 +77,7 @@ class P5CivilStaticAcceptanceTest(unittest.TestCase):
         rows = [item for item in REGISTRY if item["class"] in classes]
         self.assertEqual(len(rows), 4)
         for row in rows:
-            self.assertFalse(row["default_enabled"])
+            assert_fresh_install_default(self, row)
 
     def test_04_nina_flood_remains_cross_domain(self) -> None:
         row = next(item for item in REGISTRY if item["class"] == "NinaFloodProvider")

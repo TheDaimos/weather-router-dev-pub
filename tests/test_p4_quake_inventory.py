@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_fresh_install_default
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -115,8 +116,8 @@ class P4QuakeInventoryContractTest(unittest.TestCase):
     def test_provider_defaults_are_inventory_truth(self) -> None:
         entries = {item["module"]: item for item in self.registry}
         self.assertTrue(entries["usgs_earthquakes"]["default_enabled"])
-        self.assertFalse(entries["usgs_seismic_events"]["default_enabled"])
-        self.assertFalse(entries["gdacs"]["default_enabled"])
+        assert_fresh_install_default(self, entries["usgs_seismic_events"])
+        assert_fresh_install_default(self, entries["gdacs"])
         self.assertTrue(entries["bmkg_tsunami"]["default_enabled"])
 
     def test_non_earthquake_seismic_path_remains_separate(self) -> None:

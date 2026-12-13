@@ -26,6 +26,7 @@ MAPPING = json.loads(
 
 
 from wr_public_version_contract import assert_current_version_surfaces
+from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 class P5CivilImplementationTest(unittest.TestCase):
     def test_exact_civil_public_id_guard_is_declared(self) -> None:
@@ -79,7 +80,8 @@ class P5CivilImplementationTest(unittest.TestCase):
         self.assertIn('kwargs["bbox"] = (', CONSUMER)
 
     def test_public_catalog_remains_227_and_aggregate(self) -> None:
-        self.assertEqual(len(MAPPING["public_capabilities"]), 227)
+        assert_catalog_delta(self)
+        self.assertEqual(len(MAPPING["public_capabilities"]), expected_count(227, "public"))
         public = MAPPING["public_capabilities"]["civil_protection.warning.official"]
         self.assertEqual(public["strategy"], "aggregate")
         self.assertEqual(public["resource_types"], ["hazard_feed"])

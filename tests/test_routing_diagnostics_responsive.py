@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 import unittest
+from wr_public_catalog_delta import assert_export_header_trace_binding
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -119,7 +120,7 @@ class RoutingDiagnosticsResponsiveTest(unittest.TestCase):
         json_pos = self.source.index('id="wr-rd-head-json"')
         self.assertLess(git_pos, copy_pos)
         self.assertLess(git_pos, json_pos)
-        self.assertIn('?"✓ In Git"', self.source)
+        assert_export_header_trace_binding(self)
         self.assertIn('wr-rd-git-exported', self.source)
         self.assertIn('state.gitExportedTraceId===currentTraceId', self.source)
 
