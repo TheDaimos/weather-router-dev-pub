@@ -19,7 +19,7 @@ EXTRA_SHA256 = "fc5130bbe0d39902cbe4ea4e2b2ff6966a67ed56a9551e9dd76b164d0f02eb71
 REPAIRS = ROOT / "docs/dwd/baseline/R1-R8-EXCEPTIONS.json"
 REPAIRS_SHA256 = "b1b33896995cfd7a50ddab5b676f2b90bac871fc22f3ab6a1360786dc63fec00"
 REPAIR_PATHS = ('contracts/consumer_v1/capability-map.draft.json', 'custom_components/weather_router/providers/smithsonian_volcanoes.py', 'scripts/dwd_baseline/investigate.py', 'tests/test_coverage_semantics.py', 'tests/test_dwd_baseline_investigation.py', 'tests/test_dwd_baseline_versions.py', 'tests/test_git_export_frontend.cjs', 'tests/test_observation_semantics.py', 'tests/test_p4_flood_inventory.py', 'tests/test_p4_quake_inventory.py', 'tests/test_p4_tropical_inventory.py', 'tests/test_p4_volcano_implementation.py', 'tests/test_p4_volcano_static_acceptance.py', 'tests/test_p5_aviation_implementation.py', 'tests/test_p5_aviation_inventory.py', 'tests/test_p5_aviation_static_acceptance.py', 'tests/test_p5_bio_implementation.py', 'tests/test_p5_bio_intent_design.py', 'tests/test_p5_bio_inventory.py', 'tests/test_p5_bio_static_acceptance.py', 'tests/test_p5_civil_implementation.py', 'tests/test_p5_civil_inventory.py', 'tests/test_p5_civil_static_acceptance.py', 'tests/test_p5_pollen_static_acceptance.py', 'tests/test_p5_security_implementation.py', 'tests/test_p5_security_static_acceptance.py', 'tests/test_p5_space_implementation.py', 'tests/test_p5_space_inventory.py', 'tests/test_p5_space_static_acceptance.py', 'tests/test_p6_010_island_classification.py', 'tests/test_p6_010_island_inventory.py', 'tests/test_p6_020_provider_utility.py', 'tests/test_p6_030_orphan_graph.py', 'tests/test_physical_semantics.py', 'tests/test_resource_types.py', 'tests/test_routing_diagnostics_responsive.py', 'tests/test_routing_invariants.py', 'tests/test_source_semantics.py', 'tests/test_time_semantics.py', 'tests/test_topic_taxonomy.py')
-ADDITIONS = ("docs/dwd/", "scripts/dwd_baseline/",
+ADDITIONS = ("deploy-relay.json", "docs/dwd/", "scripts/dwd_baseline/",
              "tests/test_dwd_baseline_preservation.py",
              "tests/test_dwd_baseline_versions.py",
              "tests/test_dwd_baseline_investigation.py",
@@ -274,6 +274,12 @@ def verify(root=ROOT, snapshot=None, exceptions=None):
             errors.append("index_missing:" + name)
     if real_snapshot:
         errors.extend(_r12_verify(root))
+        # REAL-01-PREP: individually authorized deployment metadata, no runtime exception.
+        deployment_manifest = root / "deploy-relay.json"
+        if not deployment_manifest.is_file() or inventory_digest(deployment_manifest.read_bytes()) != "4c15e016a7141ba6fca92e4f452731b0a3ad8c9c9ff0e750f20b0f3d1b261e39":
+            errors.append("real01_deployment_manifest_changed")
+        if subprocess.check_output(["git", "ls-files", "--stage", "deploy-relay.json"], cwd=root).decode().split()[:3] != ["100644", "50be61a30eb845df62bf5035319b20d3cdac72e4", "0"]:
+            errors.append("real01_deployment_manifest_index_changed")
     return errors
 
 

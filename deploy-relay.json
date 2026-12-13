@@ -1,0 +1,16 @@
+{
+  "schema": "deploy-relay.deployment.v1",
+  "project": {"id": "weather_router", "name": "WeatherRouter"},
+  "source": {"repository": "TheDaimos/weather-router-dev-pub", "mode": "repository_contents"},
+  "deployment": {
+    "root": "/config",
+    "groups": [{
+      "id": "integration",
+      "source": "custom_components/weather_router",
+      "target": "custom_components/weather_router",
+      "mode": "replace_directory"
+    }]
+  },
+  "lifecycle": {"after_install": "home_assistant_restart"},
+  "policy": {"allow_symlinks": false, "max_files": 1000, "max_uncompressed_bytes": 157286400}
+}

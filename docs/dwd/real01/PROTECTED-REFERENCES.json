@@ -1,0 +1,21 @@
+{
+  "creator": "Christian Köhler",
+  "technical_acceptance": "Christian Köhler: R12 technically accepted and permanently protected",
+  "protected_references": [
+    {
+      "role": "green_runtime_code",
+      "commit": "a93d1a821b1de86083355b8a6b41eed006b4685f",
+      "tree": "462c9c8e74bb2e32e5b60c9cf326dee4fd931d12",
+      "runtime_inventory_sha256": "1e53c2d1573ae2278044d7ca20e4df73483cd41dddeefc6cdafff36f29bbf00c",
+      "runtime_components": 184
+    },
+    {
+      "role": "accepted_handoff",
+      "commit": "227b75346fecf446374574b91877926888674f54",
+      "tree": "2379131e30a877480dc2746db8f1215392db2f24",
+      "runtime_inventory_sha256": "1e53c2d1573ae2278044d7ca20e4df73483cd41dddeefc6cdafff36f29bbf00c",
+      "runtime_components": 184
+    }
+  ],
+  "no_release_tags_created": true
+}
