@@ -7,15 +7,60 @@ Auftrag: [CODEX-AUFTRAG-DWD.md](CODEX-AUFTRAG-DWD.md)
 
 | Feld | Wert |
 |---|---|
-| Aktive Phase | **2a.2 – Kern: CAP-Warnungen + Gebietsfilter (freigegeben 13.12.2026)** |
+| Aktive Phase | **2a.2 – freigegeben; Vorprüfung am bestehenden Gesamttestgate blockiert, nicht abgeschlossen** |
 | Branch | `feature/dwd-core` |
 | Basis | `main` @ d98a6c1 (WeatherRouter 1.0.0) |
-| Letzter Arbeitscommit | `5449b1101886f3c38a865fa5fee70bae65610fe6` – Schnittstellenpapier und Prüfbericht; dieser Status wird separat committed |
-| Zustand | 2a.1 abgenommen; Christians Entscheidungen siehe Verlauf „Freigabe 2a.1“ |
-| Nächster Schritt | Phase 2a.2 gemäß Auftrag Teil B und Freigabe unten umsetzen, danach STOPP |
-| Wartet auf Christian | nein |
+| Letzter Arbeitscommit | `b0be0d6e1948305f43fef385ed1f92488811b4f5` – Baseline-Blockerbericht und 107 Testbefunde; dieser Status separat committed |
+| Zustand | Unveränderter Eingang: 1.108 Tests, 99 Fehlschläge, 8 Fehler; kein Kerncode angelegt/importiert/registriert |
+| Nächster Schritt | Gesonderten Baseline-Reparaturauftrag freigeben oder grüne korrigierte Basis bereitstellen; anschließend volle Suite erneut, dann 2a.2 fortsetzen |
+| Wartet auf Christian | **ja – Entscheidung zur bereits roten Baseline; 2a.2-Freigabe bleibt erhalten** |
 
 ## Verlauf
+
+### 13.12.2026 – Vorprüfung 2a.2: bestehendes Testgate blockiert (Codex)
+
+- Eingang `e471ed871125757fa7935b11dc02dfd06962a80d` sauber vom Remote
+  `feature/dwd-core` übernommen; Freigabe und Schutzvorgaben zuerst gelesen.
+  Vor jeder Produkt-/Teständerung vollständige bestehende Suite ausgeführt.
+- **Nicht abgeschlossen:** Der Kern wurde noch nicht implementiert, importiert
+  oder registriert; keine neuen Kerntests. Kein Code-Push bei rotem lokalen Gate.
+  Der gesonderte Dokumentationscommit ist die vorgeschriebene Übergabe vor
+  Unterbrechung, keine Behauptung einer fertigen Phase 2a.2.
+- Ergebnis: `python -B -X utf8 -m unittest discover -s tests -p 'test_*.py' -v`
+  lieferte **1.108 Tests: 1.001 bestanden, 99 Fehlschläge, 8 Fehler, 0 übersprungen**.
+  Strukturierte Wiederholung identisch. Keine fehlenden Python-Pakete unter den
+  acht Fehlern; sieben Versions-RegEx-Fehler, ein fehlender Provider-Inventareintrag.
+- Weitere vorhandene Gates: Verteilungsschutz bestanden; Strukturprüfung rot
+  (`runtime consumer capability map differs from contract draft`); Node-Git-Export
+  rot (`206 != 001`). Werkzeugstände: Python 3.12.10, Git 2.55.0.windows.5,
+  Node 24.20.0, PowerShell 7.6.9 unter Windows. Keine Abhängigkeiten geändert.
+- Belege: [BASELINE-BLOCKER-2a.2.md](BASELINE-BLOCKER-2a.2.md),
+  [BASELINE-2a.2.json](BASELINE-2a.2.json) mit allen 107 betroffenen Test-IDs.
+  Arbeitscommit `b0be0d6e1948305f43fef385ed1f92488811b4f5` (`[skip ci]`).
+- Ursachen: Runtime/Vertragskopie 39/38 Provider, 283/280 interne und 230/227
+  öffentliche Fähigkeiten (OPERA); Tests erwarten teilweise alte `0.10.*`-
+  Versionsliterale statt vorhandener 1.0-Manifestauswertung; weitere Inventar-,
+  Default-/Opt-in-, Zeitsemantik- und Diagnostik-/Exportabweichungen. Nicht blind
+  als veraltete Tests abtun; Reparaturumfang im Bericht getrennt beschrieben.
+- GitHub-Nachweis: vorhandener [public-ci-Lauf 1411](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/45457051318)
+  der identischen Runtimebasis `d98a6c1dcf722e79a1480336582b6fadd13ac84b` ist
+  unter Python 3.12 und 3.13 rot. Tatsächlich gelesener 3.12-Joblog meldet ebenfalls
+  1.108/99/8 und dieselben Struktur-/Exportfehler. Kein neuer grüner Featurelauf;
+  für Eingangs-Dokumentcommit kein Push-Lauf gefunden (`[skip ci]`).
+- Bestandsschutz: Diff zwischen Runtimebasis und Eingang für `custom_components`,
+  `contracts`, `tests`, `scripts`, `.github` leer. Auch durch diese Runde keine
+  Änderung an diesen Bereichen oder Lizenzen. Neue Belege nur unter `docs/dwd/`;
+  JSON-Zahlen/IDs, UTF-8, relative Links, Codefences, Whitespace und geschützte
+  Dateiunverändertheit geprüft. Keine privaten Daten, Exporte, Live-/HA-Tests,
+  ZIP/Demo oder installierbare Version entstanden.
+- Offene Entscheidung: **separater Baseline-Reparaturauftrag** mit ausdrücklicher
+  Freigabe betroffener bestehender Tests/Vertragskopien oder Bereitstellung einer
+  grünen Basis. Keine Testabschwächung oder Gate-Ausnahme vorgeschlagen. Die sechs
+  Entscheidungen der Freigabe unten bleiben verbindlich.
+- Übergabe gemäß Teil C: ausschließlich Dokumentcommits mit `[skip ci]` auf
+  `feature/dwd-core`; nach Push Remote-HEAD erneut lesen und lokal vergleichen.
+  Endgültiger Synchronisationsnachweis im Chat. Kein main-Commit, Merge,
+  Force-Push, Tag, Release oder PR. **Wartet auf Christian.**
 
 ### 13.12.2026 – Freigabe 2a.1 durch Christian Köhler (eingetragen von Claude)
 
