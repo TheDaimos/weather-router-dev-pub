@@ -48,3 +48,13 @@ Stufe 2 und DWD 2a.2 bleiben gesperrt/zurückgestellt.
 - Codecommit 378aadcad63da15a25cd271ea0606adf597df1a1: 115/115 Preservation; volle Regression 1191/1188/3/0/0 lokal und öffentlich Python 3.12/3.13. Node/JS/Verteilungsschutz/18 Mondtests bestanden; Gesamt-CI bleibt rot.
 - Neuen Code aus Bundle/ZIP/LFS tatsächlich wiederhergestellt: 519 Quelldateien, 183 Runtimekomponenten, 38 LFS-Payloads. 181/183 Originalruntimeblobs identisch; genehmigte GVP-URL unverändert, nur neue Frontendfunktion zusätzlich.
 - Finale CI-/Recovery-/Integritätsnachweise dauerhaft dokumentiert; Betreibertransfer lokal vorbereitet. Physisch externe Kopie und reale HA-/DRA-Wiederherstellung offen. Verbindlicher STOPP.
+
+## 13.12.2026 – R10-Fall-B-Schutzreparatur und R11-Providerinventar
+
+- Ausgangsstand 37ef07a aus Bundle/ZIP/LFS tatsächlich wiederhergestellt; alle vorherigen 128 Artefakthashes bestätigt.
+- GBIF-spezifische additive ausdrückliche Domainzustimmung, Default false, atomare administrative Persistenz/Widerruf. Keine allgemeinen Default-/Listen-/Entitäts-/Consumervertragsänderungen. Zentrale GBIF-Abrufgrenze schützt direkte Originalprovideraufrufe, Adminsuche und Diagnostik.
+- Drei historische GBIF-Tests trennen allgemeine Registryaktivierung von echter Abrufberechtigung und verlangen funktionalen Consent-/Profilnachweis.
+- R11 erhält historische 38 vollständige Modul-/Klassenidentitäten und ergänzt genau OPERA mit striktem Mengen-/Duplikatvergleich; Negativfälle bestanden. Weiterer historischer 227/230-Strukturblocker dokumentiert, nicht repariert.
+- Code 0bf5d519fd2f87e271dfb5a1bdd77131728ed9b3: 1215/1215 Python, 139/139 Preservation einschließlich alter 115 lokal und je öffentlicher Pythonversion 3.12/3.13; Mond18, OPERA6, Node/JS/Verteilungsschutz bestanden. Preservation-CI grün; public-ci ausschließlich Struktur rot.
+- Neuer Code aus Bundle/ZIP/LFS tatsächlich wiederhergestellt: 535 Quelldateien, 184 Runtimekomponenten, 38 LFS-Payloads. 175/183 Originalruntimeblobs identisch; voriger GVP-/Exportfix unverändert. Neue sechs vorhandene Dateien und ein neues GBIF-Schutzmodul isoliert genehmigt.
+- Recovery-/Optionsrückfallleitfaden, neue einzelne Hash-/Blobausnahmen, CI-/Regressionsbelege und lokaler Betreibertransfer dokumentiert. Reale HA-/DRA-Abnahme und physisch externe Kopie offen. Verbindlicher STOPP.

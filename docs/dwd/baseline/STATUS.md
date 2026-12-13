@@ -1,42 +1,39 @@
-# WR-DWD-BASELINE-01 – Abschluss R9 / R8b / R10
+# WR-DWD-BASELINE-01 – Abschluss R10-Fall-B / R11
 
-**Christian Köhler – ursprünglicher Schöpfer, Projektgründer und Auftraggeber.**
+Christian Köhler – ursprünglicher Schöpfer, Projektgründer und Auftraggeber.
 
 **VERBINDLICHER STOPP zur gemeinsamen Prüfung durch Christian, ChatGPT und Claude.**
 
-| Feld | Tatsächlich geprüfter Stand |
+| Feld | Verifizierter Stand |
 |---|---|
 | Repository / Branch | `TheDaimos/weather-router-dev-pub` / ausschließlich `feature/dwd-baseline-repair` |
-| Bestätigter Ausgangsstand | `ae18b4239c8957efa390a285e79b392bb2d34dde` |
-| Geprüfter Codecommit | `378aadcad63da15a25cd271ea0606adf597df1a1`; danach ausschließlich Dokumentation/Evidenz |
-| R9 | Manifest-/Backend-/Loader-/Frontendversionen mit bestehendem Helper geprüft; negative Gegenproben und alle übrigen Strukturprüfungen erhalten |
-| Strukturfolgebefund | `provider registry: expected 38 providers, got 39`; historische Inventarschranke jetzt erreicht, keine weitere Reparatur autorisiert |
-| R8b | Ausschließlich `_rdGitExport` korrigiert; neue Metadatenkopie, keine erfundenen Nummern; Originaltrace, Backend, Schemas und Archive unverändert |
-| R10 | **Fall B** nach tatsächlichen Verhaltensgegenproben; spezielle positive GBIF-Domain-Opt-in-Schranke bei Neuinstallationsdefaults nicht vollständig wirksam. Kein GBIF-Runtimeeingriff, keine Umdeutung der drei historischen Tests |
-| Preservation | **115/115**, alle bisherigen 105 Identitäten erhalten, lokal und je Python 3.12/3.13 in öffentlicher CI |
-| Gesamtregression | **1191 durchgeführt / 1188 bestanden / 3 Fehlschläge / 0 Fehler / 0 übersprungen**, lokal und beide CI-Versionen |
-| Restidentitäten | Dieselben drei GBIF-Tests; 104/107 historische Pythonprobleme behoben; keine zusätzliche finale Pythonproblemidentität |
-| Node / JS / Datenschutz / Distribution | Bestanden; ursprüngliche Export-/Archivziel-/Datenschutzprüfungen erhalten |
-| Mond / OPERA | Alle 18 Mondtests und sechs bisherige OPERA-Default-/Freigabe-/Aktualitätsprüfungen bestanden |
-| Runtime | 181/183 Originalblobs identisch; vorher genehmigte GVP-Header-URL unverändert erhalten, jetzt nur weitere genehmigte Frontendfunktion. Gegenüber ae18b42 nur eine Runtime-Datei geändert |
-| Gesamt-CI | **ROT** wegen drei GBIF-Pythonfehlern und Struktur-Inventarschranke, keine grüne Abnahme behauptet |
-| Recovery | Ausgangsstand und neuer Code tatsächlich separat aus Bundle/ZIP/LFS wiederhergestellt; alte 99 Artefakte erneut gehasht; neues Betreiberpaket separat lokal vorbereitet |
-| Einschränkungen | Physisch externe Kopie und tatsächliche HA-/DRA-Wiederherstellung **nicht durchgeführt**, keine VM kontaktiert |
-| Schutz | Geschützte Branches, main, Tags und Releases unverändert; PROD VM101 unangetastet |
+| Bestätigter Ausgangsstand | `37ef07a5c99e742703a971ec06468731000eb81d` |
+| Geprüfter Codecommit | `0bf5d519fd2f87e271dfb5a1bdd77131728ed9b3`; danach nur Abschlussdokumentation/Evidenz |
+| R10 | Zusätzliche ausdrückliche GBIF-Zustimmung administrativ erteilbar, strikt validiert, persistent und widerrufbar; zentrale GBIF-Abrufschranke schützt auch originale Direktaufrufe und Diagnostik |
+| R11 | 38 historische vollständige Provideridentitäten plus genau OPERA; fehlende/zusätzliche/ausgetauschte/doppelte Provider abgelehnt |
+| Python gesamt | **1215/1215 bestanden**, null Fehler, Fehlschläge oder übersprungene Tests; lokal und öffentliche Python 3.12/3.13 |
+| Preservation | **139/139 bestanden**, alle bisherigen 115 Identitäten erhalten |
+| Historische Probleme | **107/107 Pythonproblemidentitäten behoben**, keine neue finale Pythonproblemidentität |
+| Strukturfolgebefund | **227 statt 230 öffentliche Fähigkeiten erwartet**; historische Capabilityzählung jetzt erreicht, kein weiterer Fix autorisiert |
+| Öffentliche CI | Preservation **grün**, public-ci **rot ausschließlich wegen Struktur**; keine Gesamtfreigabe |
+| Node / JS / Datenschutz / Distribution | Bestanden, ursprünglicher Export unverändert erhalten |
+| Mond / OPERA | 18 Mondtests und sechs Default-/Freigabe-/Aktualitätsprüfungen bestanden; Runtime unverändert |
+| Runtime | 175/183 Originalblobs identisch; sechs genehmigte vorhandene Dateien plus neues GBIF-Modul dieser Iteration; frühere GVP-/Exportkorrekturen unverändert |
+| Defaults und Verträge | Allgemeine Provider-/Domaindefaults, gespeicherte AUS-/Leerlistenentscheidungen, Entitäten und öffentliche Consumer-V1/V2-Verträge unverändert |
+| Recovery | Ausgangsstand und neuer Code tatsächlich aus Bundle/ZIP/LFS wiederhergestellt; alte 128 Artefakte erneut gehasht, neues Betreiberpaket separat lokal vorbereitet |
+| Grenzen | Keine physisch externe Kopie, keine reale HA-/DRA-Wiederherstellung oder Installation; keine VM kontaktiert |
+| Weitere Arbeit | Zusätzliche Strukturkorrekturen, DWD-Kern, Merge und Veröffentlichung nicht freigegeben |
 
-[Vollständiger Prüfbericht](FINAL-PRUEFBERICHT.md), [R10-Fall-B-Reparaturvorschlag](FINAL-R10-FALL-B.md),
-[alle Restidentitäten](FINAL-FINDINGS.json), [einzelne Ausnahmen](FINAL-EXCEPTIONS.json),
-[Recovery und SHA256](FINAL-RECOVERY.json), [geschützte Referenzen](FINAL-PROTECTED-REFS.json).
+[Vollständiger Prüfbericht](R10-R11-PRUEFBERICHT.md), [Änderungs-/Abrufpfadinventar](R10-R11-IMPLEMENTIERUNGSINVENTAR.md),
+[einzelne Ausnahmen](R10-R11-EXCEPTIONS.json), [alle 107 IDs/Befundvergleich](R10-R11-FINDINGS.json),
+[Recovery und SHA256](R10-R11-RECOVERY.json), [Consent-/Optionsrückfall](R10-R11-RECOVERY-LEITFADEN.md).
 
-Öffentliche CI zum exakten Codecommit:
-[Preservation/Regression 49138637819](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49138637819),
-[public-ci 49138637717](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49138637717),
-[Job-/Artefaktdetails](FINAL-CI-RESULTS.json), [lokale Regression](FINAL-REGRESSION.json).
+[Preservation 49155248698](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49155248698),
+[public-ci 49155248703](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49155248703),
+[CI-Artefakte/Jobs](R10-R11-CI-RESULTS.json), [lokale Regression](R10-R11-REGRESSION.json).
 
-Der Abschlusscommit enthält ausschließlich Dokumentation/Nachweise. Sein tatsächlicher
-Remote-HEAD wird nach Push erneut gelesen und im unabhängigen lokalen, versionierten
-Übergabenachweis mit abschließendem Bundle gesichert. Die früheren Prüfberichte und
-Aufträge bleiben unverändert als historische Nachweise erhalten.
-
-**Keine weitere GBIF-Runtimekorrektur, keine pauschale Strukturinventarkorrektur,
-keine DWD-Kernimplementierung ohne gesonderte Freigabe. Kein Merge, PR oder Release.**
+Der Abschlusscommit enthält nur Dokumentation/Evidenz. Anschließend tatsächlichen
+Remote-HEAD erneut lesen, sauberen Arbeitsbaum und geschützte Referenzen bestätigen;
+finales Bundle und versionierter lokaler Übergabenachweis sichern diesen Stand.
+Vorige Berichte und Sicherungen bleiben erhalten. Kein Merge/Release, kein DWD-Kern,
+keine privaten Actions, keine Änderungen an main/geschützten Branches/Tags/PROD VM101.

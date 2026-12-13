@@ -4,8 +4,8 @@ Christian Köhler – ursprünglicher Schöpfer, Projektgründer und Auftraggebe
 
 Ausgangsstand `37ef07a5c99e742703a971ec06468731000eb81d`, ausschließlich
 `TheDaimos/weather-router-dev-pub@feature/dwd-baseline-repair`.
-Exakter Codecommit, endgültige Regression, öffentliche CI und aktualisierte
-Recovery-Artefakte werden nach ihrer tatsächlichen Ausführung unten ergänzt.
+Geprüfter Codecommit: `0bf5d519fd2f87e271dfb5a1bdd77131728ed9b3`.
+Nachfolgender Abschlusscommit enthält ausschließlich Dokumentation/Nachweise.
 
 ## Inventarisierter, isolierter Änderungssatz
 
@@ -110,11 +110,73 @@ Zwischenlauf wird als grüner Abschluss ausgewiesen.
 
 [Konkreter Rückfallleitfaden für Consent/Optionspersistenz](R10-R11-RECOVERY-LEITFADEN.md).
 Vor Änderungen Ausgangsstand aus Bundle/ZIP/LFS tatsächlich geprüft. Alte
-128 Artefakte bleiben erhalten. Neue Codesicherung, Hashvergleich und finales
-Synchronisationsprotokoll nach tatsächlicher Ausführung ergänzen.
+128 Artefakte bleiben erhalten und ihre SHA256 wurden erneut vollständig geprüft.
+Der neue Codecheckpoint `C:/Git/Recovery/WR-DWD-BASELINE-01/R10-R11-code-0bf5d51`
+wurde aus Bundle, Quell-ZIP und LFS tatsächlich separat wiederhergestellt:
+535 Quelldateien, 184 Runtimekomponenten, 38 echte LFS-Payloads, Tree
+`fffb4597b16e4aa09e6b67ab4307b7e2a2a2518d`. Commit/Tree/alle Quellblobs,
+SHA256 und Git-fsck geprüft. [Recovery-Artefakte/Prüfsummen](R10-R11-RECOVERY.json).
+175/183 ursprüngliche Runtimeblobs unverändert; frühere GVP-/Exportänderungen
+erhalten, jetzt sechs isoliert genehmigte vorhandene Dateien plus ein neues
+GBIF-Schutzmodul. LFS anhand der originalen Gitpointer UND echten Payloads geprüft,
+nicht irrtümlich gegen binäre Arbeitsdateien als Quelländerung gezählt.
 
 Keine physisch externe Kopie und keine reale HA-/DRA-Wiederherstellung behauptet,
 keine Installation und keine VM kontaktiert. PROD VM101 unverändert.
 Nach Code-/CI-/Recovery-/Remoteprüfung **verbindlicher STOPP**. Keine automatische
 Übernahme, kein Merge/PR/Release/Tag, keine DWD-Kernimplementierung. Die zusätzliche
 Strukturabweichung benötigt eine gesonderte Freigabe.
+
+## Endgültige ausgeführte Abnahme zum exakten Codecommit
+
+| Prüfung | Lokal / öffentliche Python 3.12 und 3.13 |
+|---|---|
+| Gesamte Pythonregression | **1215/1215**, null Fehler/Fehlschläge/übersprungen |
+| Preservation | **139/139**, alle bisherigen 115 Identitäten erhalten |
+| Historische Probleme | **107/107 ursprüngliche Pythonproblemidentitäten behoben**, keine neue finale Pythonproblemidentität |
+| GBIF | 24 neue Prüfmethoden inkl. mindestens 20 Zuständen und Scope-/R11-/Admin-Negativfällen bestanden |
+| Mond / OPERA | Alle 18 Mondtests und sechs Default-/Freigabe-/Aktualitätsprüfungen bestanden |
+| Node / JS / Distribution | Originalexport/Datenschutz, neuer Admin-Gegenbeleg, sämtliche Frontend-Syntax und Verteilungsschutz bestanden |
+| Verträge | Vollständige Python-Vertragsprüfungen bestanden, öffentliche Vertragsdateien unverändert |
+| Struktur gesamt | **ROT**, ausschließlich neu erreichter Blocker 227/230; nachfolgende Strukturprüfungen nicht alle erreicht |
+
+[Preservation-CI 49155248698](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49155248698)
+**grün**, beide Pythonversionen. [public-ci 49155248703](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49155248703)
+**rot**: in beiden Jobs scheitert ausschließlich „WeatherRouter-Struktur pruefen“;
+alle übrigen Schritte bestehen. Vier Artefaktarchive heruntergeladen, SHA256 gegen
+GitHub-Artefaktdigests sowie tatsächliche Log-/JSON-Inhalte geprüft.
+[CI-Jobs/Artefakte](R10-R11-CI-RESULTS.json), [lokale Gesamtregression](R10-R11-REGRESSION.json),
+[vollständiger Vergleich aller 107 IDs / Restbefunde](R10-R11-FINDINGS.json).
+Keine grüne Gesamt-CI behauptet.
+
+Ausgeführte Befehle (aus dem Repo, lokales Python 3.12.10):
+
+```powershell
+python -B scripts/dwd_baseline/preservation.py --functional
+python -B scripts/dwd_baseline/regression.py --output C:/Git/Work/WR-DWD-BASELINE-01/r10-regression-0bf5d51.json
+python -B scripts/verify_m2_structure.py
+python -B tests/wr_public_distribution_guard.py
+node tests/test_git_export_frontend.cjs
+node scripts/dwd_baseline/gbif_admin_probe.cjs
+```
+
+Zusätzlich alle Frontenddateien mit `node --check`; genaue öffentliche Befehle
+stehen in den unveränderten Workflows. Rohlogs dauerhaft unter
+`C:/Git/Recovery/WR-DWD-BASELINE-01/R10-R11-local-0bf5d51`.
+[Geschützte Referenzen](R10-R11-PROTECTED-REFS.json) erneut lesend geprüft, unverändert.
+Abschluss-Remote-HEAD und finales Dokumentationsbundle werden nach Push in einem
+separaten lokalen versionierten Übergabenachweis verifiziert. Keine Wiederholung
+der Tests für ausschließlich danach geänderte Dokumentation als neue Codeabnahme.
+
+## Übertragbares vollständiges Betreiberpaket
+
+`C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-R10-R11-0bf5d51/WR-DWD-Recovery-Operator-R10-R11-0bf5d51.zip`
+
+SHA256 `d7fce81253cf3826675fc374e4f6d97218db210db95e24a38bd8a760842e2730`, 681633541 Bytes.
+
+Vollständiger vorheriger Transfer unverändert eingebettet, neuer Codecheckpoint,
+LFS, CI-Artefakte, Rohlogs, Quell-Recoverywerkzeug und Review-/Rückfallunterlagen.
+ZIP-CRC und sämtliche internen SHA256 tatsächlich gelesen und geprüft; äußere
+Prüfsumme neben dem Archiv. Reviewstand im Paket vor diesem äußeren Hashabschnitt
+eingefroren; spätere reine Dokumentation durch finales Bundle/Übergabeprotokoll.
+**Nur lokal vorbereitet, nicht physisch extern kopiert. Kein Installations-ZIP.**
