@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import ast
+import hashlib
 import importlib.util
 import json
 import re
@@ -143,6 +144,52 @@ def _verify_provider_delta(entries, historical_providers):
         raise SystemExit("provider registry: historical identities plus OPERA delta mismatch")
 
 
+def _unique_json(text):
+    """Reject duplicate JSON object keys rather than silently losing identities."""
+    def pairs(items):
+        result = {}
+        for key, value in items:
+            if key in result:
+                raise ValueError(f"duplicate JSON identity: {key}")
+            result[key] = value
+        return result
+    return json.loads(text, object_pairs_hook=pairs)
+
+
+def _verify_capability_delta(mapping):
+    """Exact historical 38/280/227 identities and semantics plus approved OPERA."""
+    historical_raw = (ROOT / "docs/dwd/baseline/R2-HISTORICAL-CATALOG.json").read_bytes().replace(b"\r\n", b"\n")
+    if hashlib.sha256(historical_raw).hexdigest() != "1d4f60d918e937322e624edab08b30449c0d4d5cfb3d248d77895c96f58f1081":
+        raise SystemExit("historical capability inventory changed")
+    delta_raw = (ROOT / "docs/dwd/baseline/R12-APPROVED-OPERA-DELTA.json").read_bytes().replace(b"\r\n", b"\n")
+    if hashlib.sha256(delta_raw).hexdigest() != "6bf58f619c4991e3e35915c1ab02ef6a0301f66eec050dabb9344dacf15d8ceb":
+        raise SystemExit("approved OPERA metadata delta changed")
+    expected = _unique_json(historical_raw)
+    if (len(expected["providers"]), sum(map(len, expected["providers"].values())), len(expected["public_capabilities"])) != (38, 280, 227):
+        raise SystemExit("historical capability identities incomplete")
+    delta = _unique_json(delta_raw)
+    for key, value in delta.items():
+        if key in {"creator", "basis"}:
+            continue
+        if key.startswith("capability_"):
+            expected[key]["providers"].update(value["providers"])
+        else:
+            expected[key].update(value)
+    if (len(expected["providers"]), sum(map(len, expected["providers"].values())), len(expected["public_capabilities"])) != (39, 283, 230):
+        raise SystemExit("approved capability delta identities incomplete")
+    # Canonical JSON also distinguishes false from 0 and true from 1.
+    canonical = lambda obj: json.dumps(obj, sort_keys=True, separators=(",", ":"), ensure_ascii=True)
+    if canonical(mapping) != canonical(expected):
+        raise SystemExit("capability identities, consumer mappings or approved semantics differ")
+
+
+def _verify_initial_provider_default(entry):
+    """R3: approved fresh-install activation, persistent off/empty choices retained."""
+    sys.path.insert(0, str(ROOT / "tests"))
+    from wr_public_catalog_delta import assert_fresh_install_default
+    assert_fresh_install_default(unittest.TestCase(), entry)
+
+
 def main() -> None:
     """Validate the current source tree without importing Home Assistant."""
     missing = [str(path.relative_to(ROOT)) for path in REQUIRED_FILES if not path.is_file()]
@@ -190,10 +237,10 @@ def main() -> None:
         if marker not in consumer_api_source:
             raise SystemExit(f"Consumer API missing marker: {marker}")
 
-    runtime_capability_map = json.loads(
+    runtime_capability_map = _unique_json(
         (INTEGRATION / "consumer_capability_map.json").read_text(encoding="utf-8")
     )
-    draft_capability_map = json.loads(
+    draft_capability_map = _unique_json(
         (CONSUMER_V1 / "capability-map.draft.json").read_text(encoding="utf-8")
     )
     if runtime_capability_map != draft_capability_map:
@@ -677,7 +724,7 @@ def main() -> None:
                 f"provider registry: {provider_id} observation provider must not inherit hazard topics"
             )
 
-    capability_map = json.loads(
+    capability_map = _unique_json(
         (CONSUMER_V1 / "capability-map.draft.json").read_text(encoding="utf-8")
     )
     if capability_map.get("schema") != "weather_router.consumer.capability_map.draft.v1":
@@ -720,10 +767,7 @@ def main() -> None:
     public_capabilities = capability_map.get("public_capabilities")
     if not isinstance(public_capabilities, dict):
         raise SystemExit("consumer capability map: public_capabilities must be an object")
-    if len(public_capabilities) != 227:
-        raise SystemExit(
-            f"consumer capability map: expected 227 public capabilities, got {len(public_capabilities)}"
-        )
+    _verify_capability_delta(capability_map)
     expected_lightning_capabilities = {
         "weather.lightning.density",
         "weather.lightning.observed.events",
@@ -909,6 +953,7 @@ def main() -> None:
         "nina_biwapp", "gbif_biodiversity",
         "fmi_lightning", "eumetsat_mtg_li", "noaa_goes_glm", "eccc_lightning"
     }
+    expected_mapped_provider_ids |= {"opera"}  # R1/R2-approved provider delta only.
     if set(mapped_providers) != expected_mapped_provider_ids:
         missing = sorted(expected_mapped_provider_ids - set(mapped_providers))
         extra = sorted(set(mapped_providers) - expected_mapped_provider_ids)
@@ -967,8 +1012,8 @@ def main() -> None:
         "nina_supplementary",
     }
     for item in provider_entries:
-        if item.get("module") in opt_in_modules and item.get("default_enabled") is not False:
-            raise SystemExit(f"new safety provider must be opt-in: {item}")
+        if item.get("module") in opt_in_modules:
+            _verify_initial_provider_default(item)
 
     provider_contract = (PROVIDERS / "__init__.py").read_text(encoding="utf-8")
     for needle in (

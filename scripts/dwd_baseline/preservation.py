@@ -26,6 +26,7 @@ ADDITIONS = ("docs/dwd/", "scripts/dwd_baseline/",
              "tests/wr_public_catalog_delta.py",
              "tests/test_dwd_baseline_repairs.py",
              "tests/test_dwd_final_remainder.py",
+             "tests/test_dwd_r12_structure.py",
              ".github/workflows/dwd-baseline-stage1.yml")
 
 
@@ -44,6 +45,44 @@ CONSENT_POLICY_SHA256 = "437085611f150be1e3b57fdb13870156a3a333f9e8b07191ecff919
 CONSENT_EXTRA = ROOT / "docs/dwd/baseline/R10-R11-ADDITIONAL-PROTECTED.json"
 CONSENT_EXTRA_SHA256 = "b2623b6f564ee5ff06474a557a9992e8ec396d6f7d0de0a404127da0c04b2b7e"
 CONSENT_PATHS = ('custom_components/weather_router/__init__.py', 'custom_components/weather_router/const.py', 'custom_components/weather_router/consumer_api.py', 'custom_components/weather_router/frontend/weather-router-lab-routing.js', 'custom_components/weather_router/providers/gbif_biodiversity.py', 'custom_components/weather_router/websocket_api.py', 'scripts/dwd_baseline/gbif_activation_probe.py', 'scripts/verify_m2_structure.py', 'tests/test_dwd_baseline_versions.py', 'tests/test_dwd_final_remainder.py', 'tests/test_p5_bio_intent_design.py', 'tests/test_p5_bio_inventory.py', 'tests/test_p5_bio_static_acceptance.py')
+
+R12_POLICY = ROOT / "docs/dwd/baseline/R12-PRESERVATION.json"
+R12_POLICY_SHA256 = "594aa812dacf24efee240c72d01f5c650a2de88196ff6b82058b3196063f764d"
+R12_PATHS = ("scripts/verify_m2_structure.py", "tests/test_dwd_final_remainder.py")
+
+
+def _r12_snapshot():
+    raw = R12_POLICY.read_bytes()
+    if inventory_digest(raw) != R12_POLICY_SHA256:
+        raise ValueError("r12_inventory_changed")
+    data = json.loads(raw.decode("utf-8"))
+    if data["handoff_commit"] != "ec72ceb781f949eda30c643d89ed0cffc3931345" or len(data["runtime"]) != 184:
+        raise ValueError("r12_baseline_changed")
+    return data
+
+
+def _r12_verify(root, data=None):
+    """Strict current runtime/contract identities; older approved blobs are forbidden."""
+    root = Path(root)
+    data = _r12_snapshot() if data is None else data
+    entries = {**data["runtime"], **data["contracts"], **data["new_tests"], **data.get("historical_documents", {})}
+    index = {}
+    for row in subprocess.check_output(["git", "ls-files", "--stage", "-z"], cwd=root).split(b"\0"):
+        if row:
+            info, name = row.split(b"\t", 1)
+            index[name.decode("utf-8")] = info.decode().split()
+    errors = []
+    for name, item in entries.items():
+        path = root / name
+        if not path.is_file() or path.is_symlink():
+            errors.append("r12_missing:" + name)
+            continue
+        raw = path.read_bytes()
+        if digest(canonical(raw, item)) != item["sha256"] and digest(raw) != item.get("lfs_oid"):
+            errors.append("r12_changed:" + name)
+        if index.get(name) != [item["git_mode"], item["git_blob"], "0"]:
+            errors.append("r12_index_changed:" + name)
+    return errors
 
 
 def inventory_digest(data):
@@ -123,6 +162,18 @@ def approved_exceptions(snapshot, raw=None):
         result[name] = entry
     if seen != set(CONSENT_PATHS):
         raise ValueError("incomplete_consent_inventory")
+    seen = set()
+    for entry in _r12_snapshot()["exceptions"]:
+        name = entry["path"]
+        if (name in seen or name not in R12_PATHS or name not in snapshot["files"]
+                or entry["original_git_blob"] != snapshot["files"][name]["git_blob"]
+                or entry["git_mode"] != snapshot["files"][name]["git_mode"]
+                or not entry["authorization"] or not entry["reason"] or not entry["countertests"]):
+            raise ValueError("unauthorized_r12_exception:" + name)
+        seen.add(name)
+        result[name] = entry
+    if seen != set(R12_PATHS):
+        raise ValueError("incomplete_r12_inventory")
     return result
 
 
@@ -221,6 +272,8 @@ def verify(root=ROOT, snapshot=None, exceptions=None):
     for name, item in snapshot["files"].items():
         if "git_blob" in item and name not in indexed:
             errors.append("index_missing:" + name)
+    if real_snapshot:
+        errors.extend(_r12_verify(root))
     return errors
 
 
@@ -229,10 +282,10 @@ def main():
     parser.add_argument("--functional", action="store_true")
     args = parser.parse_args()
     errors = verify()
-    print(json.dumps({"stage": "R10-consent-R11", "baseline": BASE,
+    print(json.dumps({"stage": "R12-structure", "baseline": BASE,
         "protected_original_files": 451, "additionally_frozen_gate_files": 11, "new_individually_frozen_files": 4,
         "approved_file_exceptions": len(approved_exceptions(protected_snapshot())),
-        "violations": errors, "runtime_repair_authorized": "R4/R8b retained; isolated GBIF consent only"}, indent=2))
+        "violations": errors, "current_runtime_strictly_frozen": 184, "runtime_repair_authorized": False}, indent=2))
     if errors:
         return 1
     if args.functional:
@@ -245,7 +298,7 @@ def main():
                                      "-s", "tests", "-p", pattern, "-v"], cwd=ROOT)
             if result.returncode:
                 return result.returncode
-        for pattern in ("test_dwd_baseline_repairs.py", "test_dwd_final_remainder.py", "test_dwd_gbif_repair.py"):
+        for pattern in ("test_dwd_baseline_repairs.py", "test_dwd_final_remainder.py", "test_dwd_gbif_repair.py", "test_dwd_r12_structure.py"):
             result = subprocess.run([sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests",
                                      "-p", pattern, "-v"], cwd=ROOT)
             if result.returncode:

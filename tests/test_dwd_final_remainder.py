@@ -54,11 +54,28 @@ class FinalRemainderTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(raw).hexdigest(), expected)
         old = ast.parse(raw)
         new = ast.parse((ROOT / "scripts/verify_m2_structure.py").read_text(encoding="utf-8"))
-        new.body = [node for node in new.body if not (isinstance(node,ast.FunctionDef) and node.name in {"_verify_product_versions", "_verify_provider_delta"})
-                    and not (isinstance(node,ast.Import) and all(alias.name in {"sys","unittest"} for alias in node.names))]
+        new.body = [node for node in new.body if not (isinstance(node,ast.FunctionDef) and node.name in {"_verify_product_versions", "_verify_provider_delta", "_unique_json", "_verify_capability_delta", "_verify_initial_provider_default"})
+                    and not (isinstance(node,ast.Import) and all(alias.name in {"sys","unittest","hashlib"} for alias in node.names))]
         old_main = next(n for n in old.body if isinstance(n,ast.FunctionDef) and n.name=="main")
         new_main = next(n for n in new.body if isinstance(n,ast.FunctionDef) and n.name=="main")
-        # R11 is the only additional permitted structural change. Normalize its
+        # R12: normalize only approved identity/strict-reader/default deltas.
+        # Every other original structural statement must remain identical.
+        for node in new_main.body:
+            if isinstance(node,ast.Assign) and isinstance(node.targets[0],ast.Name) and node.targets[0].id in {"runtime_capability_map","draft_capability_map","capability_map"}:
+                self.assertEqual(ast.unparse(node.value.func),"_unique_json")
+                node.value.func=ast.Attribute(value=ast.Name(id="json",ctx=ast.Load()),attr="loads",ctx=ast.Load())
+        cap=next(i for i,n in enumerate(new_main.body) if isinstance(n,ast.Expr) and isinstance(n.value,ast.Call) and isinstance(n.value.func,ast.Name) and n.value.func.id=="_verify_capability_delta")
+        self.assertEqual(ast.unparse(new_main.body[cap]),"_verify_capability_delta(capability_map)")
+        original_count=next(n for n in old_main.body if isinstance(n,ast.If) and ast.unparse(n.test)=="len(public_capabilities) != 227")
+        new_main.body[cap]=deepcopy(original_count)
+        extra=next(i for i,n in enumerate(new_main.body) if isinstance(n,ast.AugAssign) and isinstance(n.target,ast.Name) and n.target.id=="expected_mapped_provider_ids")
+        self.assertEqual(ast.unparse(new_main.body[extra]),"expected_mapped_provider_ids |= {'opera'}")
+        del new_main.body[extra]
+        original_default=next(n for n in ast.walk(old_main) if isinstance(n,ast.If) and "opt_in_modules" in ast.unparse(n.test))
+        current_default=next(n for n in ast.walk(new_main) if isinstance(n,ast.If) and "opt_in_modules" in ast.unparse(n.test))
+        self.assertEqual(ast.unparse(current_default),"if item.get('module') in opt_in_modules:\n    _verify_initial_provider_default(item)")
+        current_default.test=deepcopy(original_default.test);current_default.body=deepcopy(original_default.body)
+        # R11 is the previous additional permitted structural change. Normalize its
         # exact historical tuple/loop and delta call back, then compare every AST node.
         position=next(i for i,n in enumerate(new_main.body) if isinstance(n,ast.Assign) and isinstance(n.targets[0],ast.Name) and n.targets[0].id=="historical_providers")
         old_loop=next(n for n in old_main.body if isinstance(n,ast.For) and isinstance(n.target,ast.Name) and n.target.id=="expected_provider")
