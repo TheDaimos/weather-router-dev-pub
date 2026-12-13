@@ -1,0 +1,143 @@
+{
+  "creator": "Christian Köhler",
+  "stage": 1,
+  "tested_source_commit": "4aa0c68d0f3d0501f7822dbbc3261cc5fd77b707",
+  "preservation_workflow": {
+    "run_id": 49092489432,
+    "workflow_conclusion": "failure",
+    "preservation_steps_both_python_versions": "success",
+    "full_regression_steps": "failure (historical baseline retained)"
+  },
+  "public_ci_workflow": {
+    "run_id": 49092489523,
+    "workflow_conclusion": "failure",
+    "moon_steps": "success",
+    "distribution_guard_steps": "success",
+    "js_syntax_steps": "success",
+    "structure_steps": "failure (known map drift)",
+    "git_export_steps": "failure (known 206 != 001)"
+  },
+  "jobs": [
+    {
+      "job_id": 151011950998,
+      "summary": [
+        "Ran 24 tests in 0.462s",
+        "OK",
+        "Ran 18 tests in 1.286s",
+        "OK",
+        "Ran 6 tests in 0.000s",
+        "OK",
+        "Ran 15 tests in 0.007s",
+        "OK",
+        "Ran 11 tests in 0.031s",
+        "OK"
+      ],
+      "checkout": [
+        "4aa0c68d0f3d0501f7822dbbc3261cc5fd77b707"
+      ],
+      "failure_identity_count": 0,
+      "added": [],
+      "missing": []
+    },
+    {
+      "job_id": 151011951205,
+      "summary": [
+        "Ran 24 tests in 0.471s",
+        "OK",
+        "Ran 18 tests in 1.456s",
+        "OK",
+        "Ran 6 tests in 0.000s",
+        "OK",
+        "Ran 15 tests in 0.010s",
+        "OK",
+        "Ran 11 tests in 0.032s",
+        "OK"
+      ],
+      "checkout": [
+        "4aa0c68d0f3d0501f7822dbbc3261cc5fd77b707"
+      ],
+      "failure_identity_count": 0,
+      "added": [],
+      "missing": []
+    },
+    {
+      "job_id": 151011951170,
+      "summary": [
+        "Ran 18 tests in 1.291s",
+        "OK",
+        "Ran 1150 tests in 9.191s",
+        "FAILED (failures=99, errors=8)"
+      ],
+      "checkout": [
+        "4aa0c68d0f3d0501f7822dbbc3261cc5fd77b707"
+      ],
+      "failure_identity_count": 107,
+      "added": [],
+      "missing": []
+    },
+    {
+      "job_id": 151011951466,
+      "summary": [
+        "Ran 18 tests in 1.288s",
+        "OK",
+        "Ran 1150 tests in 9.190s",
+        "FAILED (failures=99, errors=8)"
+      ],
+      "checkout": [
+        "4aa0c68d0f3d0501f7822dbbc3261cc5fd77b707"
+      ],
+      "failure_identity_count": 107,
+      "added": [],
+      "missing": []
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16667461225,
+      "name": "dwd-baseline-stage1-3.12",
+      "size_in_bytes": 139218,
+      "url": "https://api.github.com/repos/TheDaimos/weather-router-dev-pub/actions/artifacts/16667461225",
+      "archive_download_url": "https://api.github.com/repos/TheDaimos/weather-router-dev-pub/actions/artifacts/16667461225/zip",
+      "expired": false,
+      "created_at": "2026-12-13T09:25:25Z",
+      "expires_at": "2027-01-12T09:25:25Z",
+      "updated_at": "2026-12-13T09:25:25Z",
+      "digest": "sha256:52f9e7d933a6124d47e24bb0221f9cce8f5e9ac42022cb2cd78a24694cdc6261",
+      "workflow_run": {
+        "id": 49092489432,
+        "repository_id": 1411681696,
+        "head_repository_id": 1411681696,
+        "head_branch": "feature/dwd-baseline-repair",
+        "head_sha": "4aa0c68d0f3d0501f7822dbbc3261cc5fd77b707"
+      }
+    },
+    {
+      "id": 16666549587,
+      "name": "dwd-baseline-stage1-3.13",
+      "size_in_bytes": 139458,
+      "url": "https://api.github.com/repos/TheDaimos/weather-router-dev-pub/actions/artifacts/16666549587",
+      "archive_download_url": "https://api.github.com/repos/TheDaimos/weather-router-dev-pub/actions/artifacts/16666549587/zip",
+      "expired": false,
+      "created_at": "2026-12-13T09:25:27Z",
+      "expires_at": "2027-01-12T09:25:26Z",
+      "updated_at": "2026-12-13T09:25:27Z",
+      "digest": "sha256:9ffce6bb33f273b0e97e57d0f2c31cf63f44e7f9db4ef55754a8634f188cdc9c",
+      "workflow_run": {
+        "id": 49092489432,
+        "repository_id": 1411681696,
+        "head_repository_id": 1411681696,
+        "head_branch": "feature/dwd-baseline-repair",
+        "head_sha": "4aa0c68d0f3d0501f7822dbbc3261cc5fd77b707"
+      }
+    }
+  ],
+  "full_regression_green": false,
+  "new_failure_identities": [],
+  "stage2_authorized": false,
+  "first_attempt": {
+    "commit": "36bac74bba43681df325a3eada1db6e58d4b5453",
+    "preservation_run": 49092129933,
+    "public_ci_run": 49092129843,
+    "additional_gate_failure": "frozen_inventory_changed due to CRLF/LF inventory anchor; corrected only in new gate"
+  }
+}

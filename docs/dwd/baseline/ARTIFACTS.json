@@ -132,6 +132,21 @@
       "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/stage1-before-portability-fix.bundle",
       "bytes": 2342798,
       "sha256": "8899a864106fb5e693fb57afa1981667002f08479ab8ff9906c9c44836c69820"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/dwd-baseline-stage1-3.12.zip",
+      "bytes": 139218,
+      "sha256": "52f9e7d933a6124d47e24bb0221f9cce8f5e9ac42022cb2cd78a24694cdc6261"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/dwd-baseline-stage1-3.13.zip",
+      "bytes": 139458,
+      "sha256": "9ffce6bb33f273b0e97e57d0f2c31cf63f44e7f9db4ef55754a8634f188cdc9c"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/protected-public-refs-stage1.bundle",
+      "bytes": 2383888,
+      "sha256": "bbe7d1aa849e7d81abe963cfd2ddfc828d3e48386a084f8a4a0c59a24bb0b2b1"
     }
   ],
   "original_install_package": {

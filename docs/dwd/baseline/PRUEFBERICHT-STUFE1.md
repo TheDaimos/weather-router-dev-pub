@@ -93,7 +93,7 @@ als geprüft markiert; diese Szenarien bleiben spätere Kern-/Hostgates.
 | RECOVERY-05 Runtime identisch | Bestanden | 183 Blobs Arbeitsbasis/öffentlicher FINAL/privater Kandidat/originales Installations-ZIP; keine private Quelle übertragen. |
 | RECOVERY-06 historische Baseline reproduzierbar | Bestanden | Beide unabhängigen 1.0.3-Restorewege liefern exakt dieselben 107 Fehleridentitäten; Umgebung offline wiederhergestellt. |
 | RECOVERY-07 Leitfaden | Bestanden | [RECOVERY-LEITFADEN.md](RECOVERY-LEITFADEN.md), konkrete Git-/ZIP-/Umgebungs-/Modul-/Commit-/Installations-/DRA-Verfahren und Grenzen. |
-| RECOVERY-08 geschützte Branches unverändert | Bestanden im Eingang; Abschluss erneut prüfen | Referenzen im Inventar; nur neuer Reparaturbranch wird gepusht. Endgültige Remoteprüfung im Abschlussnachweis. |
+| RECOVERY-08 geschützte Branches unverändert | Bestanden | Erneute Remoteabfrage nach Code-Push bestätigt DWD-Konzept, Release-Check, main und sämtliche FINAL-Tags unverändert. Abschluss-HEAD wird nach Dokumentationspush erneut gelesen. |
 | RECOVERY-09 keine privaten Inhalte veröffentlicht | Bestanden im geprüften Lieferumfang | Öffentliche Gitblobs und synthetische Tests; keine privaten Quelltexte, Diagnosen, Config Entries oder Schlüssel. Public-Verteilungsschutz geprüft. |
 | RECOVERY-10 Laufzeit-Rückfallverfahren und Prüfstatus | Bestanden als Dokumentationskriterium | Verfahren vollständig dokumentiert; **tatsächlicher HA-/DRA-/Daten-Rollback noch nicht geprüft**. Kein Erfolg für nicht erreichbare Systeme behauptet. |
 
@@ -122,8 +122,8 @@ wegen ihres Alters als unbedenklich oder überspringbar eingestuft.
 Fehlern. Er legt keine xfail-/Skip-Liste an. Der neue öffentliche
 `dwd-baseline-stage1.yml` prüft Python 3.12/3.13 und archiviert Preservation und
 **weiterhin rote** Gesamtregression. Der bestehende public-ci-Workflow ist
-unverändert. Tatsächliche neue Run-/Job-IDs und Ergebnisse werden nach dem
-Push im Abschlussnachweis erfasst, kein vorweggenommenes CI-Ergebnis.
+unverändert. [CI-RESULTS.json](CI-RESULTS.json) enthält die tatsächlich gelesenen
+Run-/Job-/Artefaktidentitäten und Checkout-SHAs.
 
 Der erste öffentliche Lauf auf `36bac74bba43681df325a3eada1db6e58d4b5453`
 ([Preservation](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49092129933),
@@ -136,7 +136,23 @@ separates Bundle des Stufe-1-Stands gesichert. Nur die neue Inventar-Hashprüfun
 wurde auf kanonische LF-Bytes korrigiert, mit zusätzlicher negativer Prüfung,
 dass echte Inhaltsänderungen weiterhin erkannt werden. Die historischen
 Prüfungen wurden dafür nicht geändert. Der korrigierte öffentliche Lauf ist
-separat zu prüfen; der fehlgeschlagene erste Versuch wird nicht ausgeblendet.
+separat geprüft; der fehlgeschlagene erste Versuch wird nicht ausgeblendet.
+
+**Endgültiger geprüfter Codecommit:**
+`4aa0c68d0f3d0501f7822dbbc3261cc5fd77b707`.
+Im [Stufe-1-Lauf](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49092489432)
+bestand der Preservation-Schritt unter **Python 3.12 und 3.13 mit je 74 Tests**
+(24 neue, 18 Mond, 6 OPERA, 15 Routing, 11 Export2Git). Die nachfolgende
+Gesamtregression desselben Workflows bleibt bewusst rot.
+Der unveränderte [public-ci-Lauf](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49092489523)
+meldet unter beiden Python-Versionen **1.150 Tests: 1.043 bestanden, 99
+Fehlschläge und 8 Fehler, 0 übersprungen**. Die beiden neuen CI-Artefakte wurden
+heruntergeladen, deren SHA-256 und tatsächlicher Quellcommit geprüft und alle
+107 Problemidentitäten samt FAIL/ERROR mit der historischen Liste verglichen:
+**keine zusätzlichen, keine fehlenden**. Distribution-/Mond-/JS-Schritte
+bestanden; Struktur und alter Node-Export bleiben historisch rot.
+Beide Workflow-Gesamtstatus sind deshalb `failure`, kein grüner Gesamtlauf wird
+behauptet. Nachfolgende Abschlussänderungen betreffen nur Dokumentation/Evidenz.
 
 Die in Stufe 1 ausdrücklich geforderte Reproduktion der bekannten 107 Probleme
 ist erreicht. Das ist keine Ausnahme für einen späteren Reparaturabschluss:
