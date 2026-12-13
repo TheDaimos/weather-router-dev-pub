@@ -23,4 +23,6 @@ Stufe 2 und DWD 2a.2 bleiben gesperrt/zurückgestellt.
 - Bestätigten Übergabestand e06cac6 zusätzlich gesichert und aus Bundle/ZIP/LFS wiederhergestellt; überprüftes externes Betreiberpaket vorbereitet, physische Kopie offen.
 - 33 Versionsidentitäten über Manifest-/Backend-/Lab-/Loaderkonsistenz repariert, 21 einzelne eingefrorene Testdateiausnahmen; Runtime und Verträge unverändert.
 - 11 negative Versions-/Ausnahmeprüfungen und 10 fachliche Gegenproben ergänzt.
-- Sämtliche 74 offenen Identitäten und 14 Map-Pfade untersucht; R1..R8 zur gesonderten Freigabe vorgelegt. Öffentliche CI und finaler Code-Commitnachweis folgen im Abschlussbericht.
+- Sämtliche 74 offenen Identitäten und 14 Map-Pfade untersucht; R1..R8 zur gesonderten Freigabe vorgelegt. Öffentliche CI für f7ed43e: 95/95 gezielte Prüfungen je Python 3.12/3.13; Gesamtregression 1171/1097/73/1/0 weiterhin rot. Keine neue finale Problemidentität. Zwischenrunden mit AST-/Ergebnisdatei-Prüffehlern und deren gezielten Korrekturen vollständig dokumentiert.
+- Endgültigen Code aus Bundle/ZIP/LFS wiederhergestellt, finales externes Betreiberpaket separat erzeugt und intern gehasht; physische externe Kopie und reale HA-/DRA-Abnahme bleiben offen.
+- STOPP zur Betreiberentscheidung; nur Dokumentation seit geprüftem Commit.

@@ -1,0 +1,3218 @@
+{
+  "creator": "Christian Köhler",
+  "tested_code_commit": "f7ed43eeed7c6e1875bae4b371bce75644b90406",
+  "full_ci_green": false,
+  "runs": [
+    {
+      "id": 49107656148,
+      "name": "DWD Baseline Stage 2A - Preservation and investigation",
+      "head_sha": "20f8163d92502e22b03a99df8c3f2856e13757e3",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107656148",
+      "final_code_run": false,
+      "jobs": [
+        {
+          "id": 151059883425,
+          "name": "preservation (3.12)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107656148/job/151059883425",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:08:36Z",
+              "completed_at": "2026-12-13T12:08:37Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:08:37Z",
+              "completed_at": "2026-12-13T12:08:41Z"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:08:41Z",
+              "completed_at": "2026-12-13T12:08:41Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:08:41Z",
+              "completed_at": "2026-12-13T12:08:44Z"
+            },
+            {
+              "name": "Run python -m pip install astronomy-engine==2.1.19 timezonefinder==8.2.0 voluptuous==0.16.0 tzdata",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:08:44Z",
+              "completed_at": "2026-12-13T12:08:50Z"
+            },
+            {
+              "name": "Frozen source and executable preservation (not the full regression)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:08:50Z",
+              "completed_at": "2026-12-13T12:08:54Z"
+            },
+            {
+              "name": "Reproduce read-only semantic counterprobes (no repair approval)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-13T12:08:54Z",
+              "completed_at": "2026-12-13T12:08:54Z"
+            },
+            {
+              "name": "Preserve the full regression outcome without suppressing failures",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 8,
+              "started_at": "2026-12-13T12:08:54Z",
+              "completed_at": "2026-12-13T12:09:05Z"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-12-13T12:09:05Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16,
+              "started_at": "2026-12-13T12:09:06Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 17,
+              "started_at": "2026-12-13T12:09:06Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 18,
+              "started_at": "2026-12-13T12:09:06Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 19,
+              "started_at": "2026-12-13T12:09:06Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            }
+          ]
+        },
+        {
+          "id": 151059883705,
+          "name": "preservation (3.13)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107656148/job/151059883705",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:08:36Z",
+              "completed_at": "2026-12-13T12:08:37Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:08:37Z",
+              "completed_at": "2026-12-13T12:08:40Z"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:08:40Z",
+              "completed_at": "2026-12-13T12:08:40Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:08:40Z",
+              "completed_at": "2026-12-13T12:08:44Z"
+            },
+            {
+              "name": "Run python -m pip install astronomy-engine==2.1.19 timezonefinder==8.2.0 voluptuous==0.16.0 tzdata",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:08:44Z",
+              "completed_at": "2026-12-13T12:08:51Z"
+            },
+            {
+              "name": "Frozen source and executable preservation (not the full regression)",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 6,
+              "started_at": "2026-12-13T12:08:51Z",
+              "completed_at": "2026-12-13T12:08:53Z"
+            },
+            {
+              "name": "Reproduce read-only semantic counterprobes (no repair approval)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-13T12:08:53Z",
+              "completed_at": "2026-12-13T12:08:53Z"
+            },
+            {
+              "name": "Preserve the full regression outcome without suppressing failures",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 8,
+              "started_at": "2026-12-13T12:08:53Z",
+              "completed_at": "2026-12-13T12:09:04Z"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-12-13T12:09:04Z",
+              "completed_at": "2026-12-13T12:09:05Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16,
+              "started_at": "2026-12-13T12:09:05Z",
+              "completed_at": "2026-12-13T12:09:05Z"
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 17,
+              "started_at": "2026-12-13T12:09:05Z",
+              "completed_at": "2026-12-13T12:09:05Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 18,
+              "started_at": "2026-12-13T12:09:05Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 19,
+              "started_at": "2026-12-13T12:09:06Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            }
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 16673651216,
+          "name": "dwd-baseline-stage2a-3.12",
+          "digest": "sha256:3985f80b285793f743a172dfa84a085f0c84ae26b978c9deecb31785cf0f8960",
+          "size_in_bytes": 136665,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-stage2a/49107656148-dwd-baseline-stage2a-3.12.zip",
+          "full_regression": {
+            "source_commit": "20f8163d92502e22b03a99df8c3f2856e13757e3",
+            "python": "3.12.16",
+            "run": 1171,
+            "passed": 1096,
+            "failures": 74,
+            "errors": 1,
+            "skipped": 0,
+            "full_regression_green": false
+          },
+          "unexpected_problem_ids": [
+            "test_dwd_baseline_preservation.SourceGuardTests.test_all_original_files_are_preserved"
+          ],
+          "missing_historical_open_ids": [],
+          "resolved_33_version_ids": [
+            "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime",
+            "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin",
+            "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions",
+            "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized",
+            "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized",
+            "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions",
+            "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized",
+            "test_p5_aviation_implementation.P5AviationImplementationTest.test_version_surfaces_are_010138_loader141",
+            "test_p5_aviation_provider_contact_diagnostics_hotfix.P5AviationProviderContactDiagnosticsHotfixTest.test_version_surfaces_are_010139_loader142",
+            "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_12_version_surfaces_are_010138_loader141",
+            "test_p5_bio_implementation.P5BioImplementationTest.test_version_synced_for_backend_and_lab",
+            "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_15_build_lab_loader_are_exactly_synchronized",
+            "test_p5_civil_implementation.P5CivilImplementationTest.test_version_surfaces_are_010140_loader143",
+            "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_12_version_surfaces_are_010140_loader143",
+            "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized",
+            "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized",
+            "test_p5_security_implementation.P5SecurityImplementationTest.test_version_surfaces_are_synchronized",
+            "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_12_all_build_surfaces_synchronized",
+            "test_p5_space_astronomy_phase_hotfix.P5SpaceAstronomyPhaseHotfixTest.test_version_surfaces_are_010137_loader140",
+            "test_p5_space_diagnostics_hotfix.P5SpaceDiagnosticsHotfixTest.test_build_surfaces_are_010136_loader139",
+            "test_p5_space_implementation.P5SpaceImplementationTest.test_build_lab_and_loader_are_version_synchronized",
+            "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_13_version_surfaces_are_synchronized"
+          ],
+          "preservation_group_counts": [
+            24,
+            11,
+            10,
+            18,
+            6,
+            15,
+            11
+          ],
+          "preservation_ok_groups": 7,
+          "preservation_failure": false
+        },
+        {
+          "id": 16673502677,
+          "name": "dwd-baseline-stage2a-3.13",
+          "digest": "sha256:9b48d0ff0dd825d5e9497fa709b3986a69d61ac68685583030e6a3b4584c6b58",
+          "size_in_bytes": 136045,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-stage2a/49107656148-dwd-baseline-stage2a-3.13.zip",
+          "full_regression": {
+            "source_commit": "20f8163d92502e22b03a99df8c3f2856e13757e3",
+            "python": "3.13.18",
+            "run": 1171,
+            "passed": 1095,
+            "failures": 75,
+            "errors": 1,
+            "skipped": 0,
+            "full_regression_green": false
+          },
+          "unexpected_problem_ids": [
+            "test_dwd_baseline_preservation.SourceGuardTests.test_all_original_files_are_preserved",
+            "test_dwd_baseline_versions.VersionIdentityTests.test_old_nonversion_test_bodies_and_test_inventory_unchanged"
+          ],
+          "missing_historical_open_ids": [],
+          "resolved_33_version_ids": [
+            "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime",
+            "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin",
+            "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions",
+            "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized",
+            "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized",
+            "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions",
+            "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized",
+            "test_p5_aviation_implementation.P5AviationImplementationTest.test_version_surfaces_are_010138_loader141",
+            "test_p5_aviation_provider_contact_diagnostics_hotfix.P5AviationProviderContactDiagnosticsHotfixTest.test_version_surfaces_are_010139_loader142",
+            "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_12_version_surfaces_are_010138_loader141",
+            "test_p5_bio_implementation.P5BioImplementationTest.test_version_synced_for_backend_and_lab",
+            "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_15_build_lab_loader_are_exactly_synchronized",
+            "test_p5_civil_implementation.P5CivilImplementationTest.test_version_surfaces_are_010140_loader143",
+            "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_12_version_surfaces_are_010140_loader143",
+            "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized",
+            "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized",
+            "test_p5_security_implementation.P5SecurityImplementationTest.test_version_surfaces_are_synchronized",
+            "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_12_all_build_surfaces_synchronized",
+            "test_p5_space_astronomy_phase_hotfix.P5SpaceAstronomyPhaseHotfixTest.test_version_surfaces_are_010137_loader140",
+            "test_p5_space_diagnostics_hotfix.P5SpaceDiagnosticsHotfixTest.test_build_surfaces_are_010136_loader139",
+            "test_p5_space_implementation.P5SpaceImplementationTest.test_build_lab_and_loader_are_version_synchronized",
+            "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_13_version_surfaces_are_synchronized"
+          ],
+          "preservation_group_counts": [
+            24,
+            11
+          ],
+          "preservation_ok_groups": 1,
+          "preservation_failure": true
+        }
+      ]
+    },
+    {
+      "id": 49107656133,
+      "name": "WeatherRouter Public DEV - Pruefung",
+      "head_sha": "20f8163d92502e22b03a99df8c3f2856e13757e3",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107656133",
+      "final_code_run": false,
+      "jobs": [
+        {
+          "id": 151059883281,
+          "name": "validate (3.13)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107656133/job/151059883281",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:08:35Z",
+              "completed_at": "2026-12-13T12:08:36Z"
+            },
+            {
+              "name": "Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:08:36Z",
+              "completed_at": "2026-12-13T12:08:37Z"
+            },
+            {
+              "name": "Python einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:08:37Z",
+              "completed_at": "2026-12-13T12:08:37Z"
+            },
+            {
+              "name": "Node.js einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:08:37Z",
+              "completed_at": "2026-12-13T12:08:38Z"
+            },
+            {
+              "name": "Install pinned Moon dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:08:38Z",
+              "completed_at": "2026-12-13T12:08:43Z"
+            },
+            {
+              "name": "Moon Engine and WebSocket tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:08:43Z",
+              "completed_at": "2026-12-13T12:08:45Z"
+            },
+            {
+              "name": "Oeffentlichen Dateibestand pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-13T12:08:45Z",
+              "completed_at": "2026-12-13T12:08:45Z"
+            },
+            {
+              "name": "Python-Tests",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 8,
+              "started_at": "2026-12-13T12:08:45Z",
+              "completed_at": "2026-12-13T12:08:57Z"
+            },
+            {
+              "name": "WeatherRouter-Struktur pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9,
+              "started_at": "2026-12-13T12:08:57Z",
+              "completed_at": "2026-12-13T12:08:57Z"
+            },
+            {
+              "name": "JavaScript-Syntax pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-12-13T12:08:57Z",
+              "completed_at": "2026-12-13T12:08:57Z"
+            },
+            {
+              "name": "Git-Export-Oberflaeche pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 11,
+              "started_at": "2026-12-13T12:08:57Z",
+              "completed_at": "2026-12-13T12:08:58Z"
+            },
+            {
+              "name": "CI-Protokolle archivieren",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12,
+              "started_at": "2026-12-13T12:08:58Z",
+              "completed_at": "2026-12-13T12:08:59Z"
+            },
+            {
+              "name": "Post Node.js einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 22,
+              "started_at": "2026-12-13T12:08:59Z",
+              "completed_at": "2026-12-13T12:08:59Z"
+            },
+            {
+              "name": "Post Python einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 23,
+              "started_at": "2026-12-13T12:08:59Z",
+              "completed_at": "2026-12-13T12:08:59Z"
+            },
+            {
+              "name": "Post Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 24,
+              "started_at": "2026-12-13T12:08:59Z",
+              "completed_at": "2026-12-13T12:08:59Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 25,
+              "started_at": "2026-12-13T12:08:59Z",
+              "completed_at": "2026-12-13T12:08:59Z"
+            }
+          ]
+        },
+        {
+          "id": 151059883478,
+          "name": "validate (3.12)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107656133/job/151059883478",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:08:36Z",
+              "completed_at": "2026-12-13T12:08:39Z"
+            },
+            {
+              "name": "Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:08:39Z",
+              "completed_at": "2026-12-13T12:08:44Z"
+            },
+            {
+              "name": "Python einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:08:44Z",
+              "completed_at": "2026-12-13T12:08:44Z"
+            },
+            {
+              "name": "Node.js einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:08:44Z",
+              "completed_at": "2026-12-13T12:08:47Z"
+            },
+            {
+              "name": "Install pinned Moon dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:08:47Z",
+              "completed_at": "2026-12-13T12:08:54Z"
+            },
+            {
+              "name": "Moon Engine and WebSocket tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:08:54Z",
+              "completed_at": "2026-12-13T12:08:56Z"
+            },
+            {
+              "name": "Oeffentlichen Dateibestand pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-13T12:08:56Z",
+              "completed_at": "2026-12-13T12:08:56Z"
+            },
+            {
+              "name": "Python-Tests",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 8,
+              "started_at": "2026-12-13T12:08:56Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            },
+            {
+              "name": "WeatherRouter-Struktur pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9,
+              "started_at": "2026-12-13T12:09:06Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            },
+            {
+              "name": "JavaScript-Syntax pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-12-13T12:09:06Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            },
+            {
+              "name": "Git-Export-Oberflaeche pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 11,
+              "started_at": "2026-12-13T12:09:06Z",
+              "completed_at": "2026-12-13T12:09:06Z"
+            },
+            {
+              "name": "CI-Protokolle archivieren",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12,
+              "started_at": "2026-12-13T12:09:06Z",
+              "completed_at": "2026-12-13T12:09:08Z"
+            },
+            {
+              "name": "Post Node.js einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 22,
+              "started_at": "2026-12-13T12:09:08Z",
+              "completed_at": "2026-12-13T12:09:08Z"
+            },
+            {
+              "name": "Post Python einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 23,
+              "started_at": "2026-12-13T12:09:08Z",
+              "completed_at": "2026-12-13T12:09:08Z"
+            },
+            {
+              "name": "Post Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 24,
+              "started_at": "2026-12-13T12:09:08Z",
+              "completed_at": "2026-12-13T12:09:08Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 25,
+              "started_at": "2026-12-13T12:09:08Z",
+              "completed_at": "2026-12-13T12:09:08Z"
+            }
+          ]
+        }
+      ],
+      "artifacts": []
+    },
+    {
+      "id": 49107922932,
+      "name": "DWD Baseline Stage 2A - Preservation and investigation",
+      "head_sha": "3c25a56d483c9b1c80a2b3ec3bb6a7a8c3d3ef0b",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107922932",
+      "final_code_run": false,
+      "jobs": [
+        {
+          "id": 151060736598,
+          "name": "preservation (3.12)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107922932/job/151060736598",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:11:25Z",
+              "completed_at": "2026-12-13T12:11:26Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:11:26Z",
+              "completed_at": "2026-12-13T12:11:27Z"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:11:27Z",
+              "completed_at": "2026-12-13T12:11:27Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:11:27Z",
+              "completed_at": "2026-12-13T12:11:27Z"
+            },
+            {
+              "name": "Run python -m pip install astronomy-engine==2.1.19 timezonefinder==8.2.0 voluptuous==0.16.0 tzdata",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:11:27Z",
+              "completed_at": "2026-12-13T12:11:33Z"
+            },
+            {
+              "name": "Frozen source and executable preservation (not the full regression)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:11:33Z",
+              "completed_at": "2026-12-13T12:11:37Z"
+            },
+            {
+              "name": "Reproduce read-only semantic counterprobes (no repair approval)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-13T12:11:37Z",
+              "completed_at": "2026-12-13T12:11:37Z"
+            },
+            {
+              "name": "Preserve the full regression outcome without suppressing failures",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 8,
+              "started_at": "2026-12-13T12:11:37Z",
+              "completed_at": "2026-12-13T12:11:48Z"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-12-13T12:11:48Z",
+              "completed_at": "2026-12-13T12:11:49Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16,
+              "started_at": "2026-12-13T12:11:49Z",
+              "completed_at": "2026-12-13T12:11:49Z"
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 17,
+              "started_at": "2026-12-13T12:11:49Z",
+              "completed_at": "2026-12-13T12:11:49Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 18,
+              "started_at": "2026-12-13T12:11:49Z",
+              "completed_at": "2026-12-13T12:11:49Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 19,
+              "started_at": "2026-12-13T12:11:49Z",
+              "completed_at": "2026-12-13T12:11:49Z"
+            }
+          ]
+        },
+        {
+          "id": 151060736837,
+          "name": "preservation (3.13)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107922932/job/151060736837",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:11:26Z",
+              "completed_at": "2026-12-13T12:11:28Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:11:28Z",
+              "completed_at": "2026-12-13T12:11:33Z"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:11:33Z",
+              "completed_at": "2026-12-13T12:11:33Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:11:33Z",
+              "completed_at": "2026-12-13T12:11:37Z"
+            },
+            {
+              "name": "Run python -m pip install astronomy-engine==2.1.19 timezonefinder==8.2.0 voluptuous==0.16.0 tzdata",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:11:37Z",
+              "completed_at": "2026-12-13T12:11:43Z"
+            },
+            {
+              "name": "Frozen source and executable preservation (not the full regression)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:11:43Z",
+              "completed_at": "2026-12-13T12:11:47Z"
+            },
+            {
+              "name": "Reproduce read-only semantic counterprobes (no repair approval)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-13T12:11:47Z",
+              "completed_at": "2026-12-13T12:11:47Z"
+            },
+            {
+              "name": "Preserve the full regression outcome without suppressing failures",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 8,
+              "started_at": "2026-12-13T12:11:47Z",
+              "completed_at": "2026-12-13T12:11:56Z"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-12-13T12:11:56Z",
+              "completed_at": "2026-12-13T12:11:58Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16,
+              "started_at": "2026-12-13T12:11:58Z",
+              "completed_at": "2026-12-13T12:11:58Z"
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 17,
+              "started_at": "2026-12-13T12:11:58Z",
+              "completed_at": "2026-12-13T12:11:58Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 18,
+              "started_at": "2026-12-13T12:11:58Z",
+              "completed_at": "2026-12-13T12:11:58Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 19,
+              "started_at": "2026-12-13T12:11:58Z",
+              "completed_at": "2026-12-13T12:11:58Z"
+            }
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 16673701736,
+          "name": "dwd-baseline-stage2a-3.12",
+          "digest": "sha256:fc58af6a426e1299eca86b0812751b32fb463aab395bb017b73049855d76d843",
+          "size_in_bytes": 136662,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-stage2a/49107922932-dwd-baseline-stage2a-3.12.zip",
+          "full_regression": {
+            "source_commit": "3c25a56d483c9b1c80a2b3ec3bb6a7a8c3d3ef0b",
+            "python": "3.12.16",
+            "run": 1171,
+            "passed": 1096,
+            "failures": 74,
+            "errors": 1,
+            "skipped": 0,
+            "full_regression_green": false
+          },
+          "unexpected_problem_ids": [
+            "test_dwd_baseline_preservation.SourceGuardTests.test_all_original_files_are_preserved"
+          ],
+          "missing_historical_open_ids": [],
+          "resolved_33_version_ids": [
+            "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime",
+            "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin",
+            "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions",
+            "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized",
+            "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized",
+            "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions",
+            "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized",
+            "test_p5_aviation_implementation.P5AviationImplementationTest.test_version_surfaces_are_010138_loader141",
+            "test_p5_aviation_provider_contact_diagnostics_hotfix.P5AviationProviderContactDiagnosticsHotfixTest.test_version_surfaces_are_010139_loader142",
+            "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_12_version_surfaces_are_010138_loader141",
+            "test_p5_bio_implementation.P5BioImplementationTest.test_version_synced_for_backend_and_lab",
+            "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_15_build_lab_loader_are_exactly_synchronized",
+            "test_p5_civil_implementation.P5CivilImplementationTest.test_version_surfaces_are_010140_loader143",
+            "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_12_version_surfaces_are_010140_loader143",
+            "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized",
+            "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized",
+            "test_p5_security_implementation.P5SecurityImplementationTest.test_version_surfaces_are_synchronized",
+            "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_12_all_build_surfaces_synchronized",
+            "test_p5_space_astronomy_phase_hotfix.P5SpaceAstronomyPhaseHotfixTest.test_version_surfaces_are_010137_loader140",
+            "test_p5_space_diagnostics_hotfix.P5SpaceDiagnosticsHotfixTest.test_build_surfaces_are_010136_loader139",
+            "test_p5_space_implementation.P5SpaceImplementationTest.test_build_lab_and_loader_are_version_synchronized",
+            "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_13_version_surfaces_are_synchronized"
+          ],
+          "preservation_group_counts": [
+            24,
+            11,
+            10,
+            18,
+            6,
+            15,
+            11
+          ],
+          "preservation_ok_groups": 7,
+          "preservation_failure": false
+        },
+        {
+          "id": 16673378653,
+          "name": "dwd-baseline-stage2a-3.13",
+          "digest": "sha256:4ac10eef871668c18b6f12a3d750d66c72c5b0331a5c62e6c78336321e670453",
+          "size_in_bytes": 136905,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-stage2a/49107922932-dwd-baseline-stage2a-3.13.zip",
+          "full_regression": {
+            "source_commit": "3c25a56d483c9b1c80a2b3ec3bb6a7a8c3d3ef0b",
+            "python": "3.13.18",
+            "run": 1171,
+            "passed": 1096,
+            "failures": 74,
+            "errors": 1,
+            "skipped": 0,
+            "full_regression_green": false
+          },
+          "unexpected_problem_ids": [
+            "test_dwd_baseline_preservation.SourceGuardTests.test_all_original_files_are_preserved"
+          ],
+          "missing_historical_open_ids": [],
+          "resolved_33_version_ids": [
+            "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime",
+            "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin",
+            "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions",
+            "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized",
+            "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized",
+            "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions",
+            "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized",
+            "test_p5_aviation_implementation.P5AviationImplementationTest.test_version_surfaces_are_010138_loader141",
+            "test_p5_aviation_provider_contact_diagnostics_hotfix.P5AviationProviderContactDiagnosticsHotfixTest.test_version_surfaces_are_010139_loader142",
+            "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_12_version_surfaces_are_010138_loader141",
+            "test_p5_bio_implementation.P5BioImplementationTest.test_version_synced_for_backend_and_lab",
+            "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_15_build_lab_loader_are_exactly_synchronized",
+            "test_p5_civil_implementation.P5CivilImplementationTest.test_version_surfaces_are_010140_loader143",
+            "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_12_version_surfaces_are_010140_loader143",
+            "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized",
+            "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized",
+            "test_p5_security_implementation.P5SecurityImplementationTest.test_version_surfaces_are_synchronized",
+            "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_12_all_build_surfaces_synchronized",
+            "test_p5_space_astronomy_phase_hotfix.P5SpaceAstronomyPhaseHotfixTest.test_version_surfaces_are_010137_loader140",
+            "test_p5_space_diagnostics_hotfix.P5SpaceDiagnosticsHotfixTest.test_build_surfaces_are_010136_loader139",
+            "test_p5_space_implementation.P5SpaceImplementationTest.test_build_lab_and_loader_are_version_synchronized",
+            "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_13_version_surfaces_are_synchronized"
+          ],
+          "preservation_group_counts": [
+            24,
+            11,
+            10,
+            18,
+            6,
+            15,
+            11
+          ],
+          "preservation_ok_groups": 7,
+          "preservation_failure": false
+        }
+      ]
+    },
+    {
+      "id": 49107922893,
+      "name": "WeatherRouter Public DEV - Pruefung",
+      "head_sha": "3c25a56d483c9b1c80a2b3ec3bb6a7a8c3d3ef0b",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107922893",
+      "final_code_run": false,
+      "jobs": [
+        {
+          "id": 151060736521,
+          "name": "validate (3.12)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107922893/job/151060736521",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:11:25Z",
+              "completed_at": "2026-12-13T12:11:26Z"
+            },
+            {
+              "name": "Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:11:26Z",
+              "completed_at": "2026-12-13T12:11:27Z"
+            },
+            {
+              "name": "Python einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:11:27Z",
+              "completed_at": "2026-12-13T12:11:27Z"
+            },
+            {
+              "name": "Node.js einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:11:27Z",
+              "completed_at": "2026-12-13T12:11:28Z"
+            },
+            {
+              "name": "Install pinned Moon dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:11:28Z",
+              "completed_at": "2026-12-13T12:11:32Z"
+            },
+            {
+              "name": "Moon Engine and WebSocket tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:11:32Z",
+              "completed_at": "2026-12-13T12:11:35Z"
+            },
+            {
+              "name": "Oeffentlichen Dateibestand pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-13T12:11:35Z",
+              "completed_at": "2026-12-13T12:11:35Z"
+            },
+            {
+              "name": "Python-Tests",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 8,
+              "started_at": "2026-12-13T12:11:35Z",
+              "completed_at": "2026-12-13T12:11:49Z"
+            },
+            {
+              "name": "WeatherRouter-Struktur pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9,
+              "started_at": "2026-12-13T12:11:49Z",
+              "completed_at": "2026-12-13T12:11:49Z"
+            },
+            {
+              "name": "JavaScript-Syntax pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-12-13T12:11:49Z",
+              "completed_at": "2026-12-13T12:11:49Z"
+            },
+            {
+              "name": "Git-Export-Oberflaeche pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 11,
+              "started_at": "2026-12-13T12:11:49Z",
+              "completed_at": "2026-12-13T12:11:50Z"
+            },
+            {
+              "name": "CI-Protokolle archivieren",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12,
+              "started_at": "2026-12-13T12:11:50Z",
+              "completed_at": "2026-12-13T12:11:50Z"
+            },
+            {
+              "name": "Post Node.js einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 22,
+              "started_at": "2026-12-13T12:11:50Z",
+              "completed_at": "2026-12-13T12:11:50Z"
+            },
+            {
+              "name": "Post Python einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 23,
+              "started_at": "2026-12-13T12:11:50Z",
+              "completed_at": "2026-12-13T12:11:50Z"
+            },
+            {
+              "name": "Post Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 24,
+              "started_at": "2026-12-13T12:11:50Z",
+              "completed_at": "2026-12-13T12:11:51Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 25,
+              "started_at": "2026-12-13T12:11:51Z",
+              "completed_at": "2026-12-13T12:11:51Z"
+            }
+          ]
+        },
+        {
+          "id": 151060736793,
+          "name": "validate (3.13)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107922893/job/151060736793",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:11:26Z",
+              "completed_at": "2026-12-13T12:11:26Z"
+            },
+            {
+              "name": "Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:11:26Z",
+              "completed_at": "2026-12-13T12:11:27Z"
+            },
+            {
+              "name": "Python einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:11:27Z",
+              "completed_at": "2026-12-13T12:11:28Z"
+            },
+            {
+              "name": "Node.js einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:11:28Z",
+              "completed_at": "2026-12-13T12:11:28Z"
+            },
+            {
+              "name": "Install pinned Moon dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:11:28Z",
+              "completed_at": "2026-12-13T12:11:34Z"
+            },
+            {
+              "name": "Moon Engine and WebSocket tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:11:34Z",
+              "completed_at": "2026-12-13T12:11:36Z"
+            },
+            {
+              "name": "Oeffentlichen Dateibestand pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-13T12:11:36Z",
+              "completed_at": "2026-12-13T12:11:36Z"
+            },
+            {
+              "name": "Python-Tests",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 8,
+              "started_at": "2026-12-13T12:11:36Z",
+              "completed_at": "2026-12-13T12:11:51Z"
+            },
+            {
+              "name": "WeatherRouter-Struktur pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9,
+              "started_at": "2026-12-13T12:11:51Z",
+              "completed_at": "2026-12-13T12:11:51Z"
+            },
+            {
+              "name": "JavaScript-Syntax pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-12-13T12:11:51Z",
+              "completed_at": "2026-12-13T12:11:51Z"
+            },
+            {
+              "name": "Git-Export-Oberflaeche pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 11,
+              "started_at": "2026-12-13T12:11:51Z",
+              "completed_at": "2026-12-13T12:11:51Z"
+            },
+            {
+              "name": "CI-Protokolle archivieren",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12,
+              "started_at": "2026-12-13T12:11:51Z",
+              "completed_at": "2026-12-13T12:11:52Z"
+            },
+            {
+              "name": "Post Node.js einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 22,
+              "started_at": "2026-12-13T12:11:52Z",
+              "completed_at": "2026-12-13T12:11:52Z"
+            },
+            {
+              "name": "Post Python einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 23,
+              "started_at": "2026-12-13T12:11:52Z",
+              "completed_at": "2026-12-13T12:11:52Z"
+            },
+            {
+              "name": "Post Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 24,
+              "started_at": "2026-12-13T12:11:52Z",
+              "completed_at": "2026-12-13T12:11:53Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 25,
+              "started_at": "2026-12-13T12:11:53Z",
+              "completed_at": "2026-12-13T12:11:53Z"
+            }
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 16673732290,
+          "name": "weather-router-public-ci-3.12",
+          "digest": "sha256:ef7dd2751268a0869848365bb71c5b897de19e72ceac89f023e598f57f0ba09c",
+          "size_in_bytes": 127755,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-stage2a/49107922893-weather-router-public-ci-3.12.zip",
+          "problem_ids": [
+            {
+              "result": "ERROR",
+              "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_every_provider_has_concrete_consumer_contract"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_every_internal_capability_has_coverage_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_observation_semantics.ObservationSemanticsContractTest.test_every_internal_capability_has_observation_kind"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_observation_semantics.ObservationSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p2_snow_implementation.P2SnowImplementationTest.test_runtime_map_equals_contract_mirror"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p2_uv_implementation.P2UvImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_hail_implementation.P3HailImplementationTest.test_public_contract_count_and_candidate_set_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_design_and_runtime_keep_public_contract_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_lightning_implementation.P3LightningImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_supercell_implementation.P3SupercellImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_thunder_implementation.P3ThunderImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_tornado_implementation.P3TornadoImplementationTest.test_public_contract_count_and_map_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_warn_implementation.P3WarnImplementationTest.test_runtime_and_contract_maps_stay_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_glofas_is_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_nina_is_official_warning_and_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_id_was_added"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_quake_inventory.P4QuakeInventoryContractTest.test_provider_defaults_are_inventory_truth"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tropical_inventory.P4TropicalInventoryContractTest.test_gdacs_tc_is_disaster_awareness_not_primary_authority"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_public_id_exists"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_public_map_is_synchronized_and_count_stays_226"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_provider_roles"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_gvp_is_weekly_report_role_only"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_implementation.P5AviationImplementationTest.test_public_catalog_remains_227_with_three_aviation_ids"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_inventory.P5AviationInventoryContractTest.test_single_aviation_provider_is_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_01_catalog_remains_227_with_exact_three_aviation_ids"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_11_runtime_and_draft_maps_remain_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_implementation.P5BioImplementationTest.test_specialized_provider_and_catalog_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_opt_in_and_dynamic_admin_query_are_kept_separate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_scope_preserves_88_existing_single_rasters"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_exact_provider_identity_and_opt_in_gate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_schema_and_exact_baseline_counts"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_01_public_count_stays_227_and_biological_88"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_02_provider_opt_in_and_correct_domain"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_implementation.P5CivilImplementationTest.test_public_catalog_remains_227_and_aggregate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_inventory.P5CivilInventoryContractTest.test_all_four_candidates_are_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_01_exact_public_catalog_shape"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_03_all_civil_sources_remain_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_07_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_11_provider_remains_opt_in_pollen_domain"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_police_provider_remains_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_public_contract_and_candidate_stay_stable"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_01_catalog_227"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_04_opt_in_only"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_11_draft_mirror_kept"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_aurora_time_semantics_preserve_observation_and_forecast_time"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_public_catalog_is_227_with_one_aurora_grid_intent"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_inventory.P5SpaceInventoryContractTest.test_current_space_provider_set_and_defaults"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_01_catalog_is_227_and_existing_space_contracts_are_preserved"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_06_observation_and_forecast_time_remain_separate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_classification.P6010IslandClassificationTest.test_complete_and_no_unclassified_public_route"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_each_public_route_has_actual_candidate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_schema_and_current_scope"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_exact_provider_coverage"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_030_orphan_graph.P6030OrphanGraphTest.test_exact_internal_public_and_provider_sets"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_every_internal_capability_has_physical_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_explicit_pilot_quantities_match_normalized_contract"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_resource_types.ResourceTypeContractTest.test_every_internal_capability_has_exactly_one_resource_type"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_resource_types.ResourceTypeContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_diagnostics_responsive.RoutingDiagnosticsResponsiveTest.test_git_export_is_first_quick_action_and_marks_current_trace"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_invariants.RoutingInvariantTest.test_every_candidate_has_topic_and_resource_compatible_public_mapping"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_invariants.RoutingInvariantTest.test_machine_audit_and_runtime_mapping_are_structurally_synchronized"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_source_semantics.SourceSemanticsContractTest.test_every_internal_capability_has_source_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_source_semantics.SourceSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_time_semantics.TimeSemanticsContractTest.test_every_internal_capability_has_time_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_time_semantics.TimeSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_topic_taxonomy.TopicTaxonomyContractTest.test_every_internal_capability_has_valid_topic_assignment"
+            }
+          ],
+          "unexpected_problem_ids": [],
+          "missing_historical_open_ids": [],
+          "run_count": [
+            1171
+          ],
+          "failure_summary": [
+            "FAILED (failures=73, errors=1)"
+          ]
+        },
+        {
+          "id": 16673204215,
+          "name": "weather-router-public-ci-3.13",
+          "digest": "sha256:46715b063d7f7f833b4f8dd6716b551f2d8f458152254ba1a1793cfd0c967c8c",
+          "size_in_bytes": 127975,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-stage2a/49107922893-weather-router-public-ci-3.13.zip",
+          "problem_ids": [
+            {
+              "result": "ERROR",
+              "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_every_provider_has_concrete_consumer_contract"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_every_internal_capability_has_coverage_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_observation_semantics.ObservationSemanticsContractTest.test_every_internal_capability_has_observation_kind"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_observation_semantics.ObservationSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p2_snow_implementation.P2SnowImplementationTest.test_runtime_map_equals_contract_mirror"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p2_uv_implementation.P2UvImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_hail_implementation.P3HailImplementationTest.test_public_contract_count_and_candidate_set_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_design_and_runtime_keep_public_contract_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_lightning_implementation.P3LightningImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_supercell_implementation.P3SupercellImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_thunder_implementation.P3ThunderImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_tornado_implementation.P3TornadoImplementationTest.test_public_contract_count_and_map_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_warn_implementation.P3WarnImplementationTest.test_runtime_and_contract_maps_stay_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_glofas_is_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_nina_is_official_warning_and_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_id_was_added"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_quake_inventory.P4QuakeInventoryContractTest.test_provider_defaults_are_inventory_truth"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tropical_inventory.P4TropicalInventoryContractTest.test_gdacs_tc_is_disaster_awareness_not_primary_authority"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_public_id_exists"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_public_map_is_synchronized_and_count_stays_226"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_provider_roles"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_gvp_is_weekly_report_role_only"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_implementation.P5AviationImplementationTest.test_public_catalog_remains_227_with_three_aviation_ids"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_inventory.P5AviationInventoryContractTest.test_single_aviation_provider_is_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_01_catalog_remains_227_with_exact_three_aviation_ids"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_11_runtime_and_draft_maps_remain_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_implementation.P5BioImplementationTest.test_specialized_provider_and_catalog_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_opt_in_and_dynamic_admin_query_are_kept_separate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_scope_preserves_88_existing_single_rasters"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_exact_provider_identity_and_opt_in_gate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_schema_and_exact_baseline_counts"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_01_public_count_stays_227_and_biological_88"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_02_provider_opt_in_and_correct_domain"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_implementation.P5CivilImplementationTest.test_public_catalog_remains_227_and_aggregate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_inventory.P5CivilInventoryContractTest.test_all_four_candidates_are_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_01_exact_public_catalog_shape"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_03_all_civil_sources_remain_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_07_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_11_provider_remains_opt_in_pollen_domain"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_police_provider_remains_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_public_contract_and_candidate_stay_stable"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_01_catalog_227"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_04_opt_in_only"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_11_draft_mirror_kept"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_aurora_time_semantics_preserve_observation_and_forecast_time"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_public_catalog_is_227_with_one_aurora_grid_intent"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_inventory.P5SpaceInventoryContractTest.test_current_space_provider_set_and_defaults"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_01_catalog_is_227_and_existing_space_contracts_are_preserved"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_06_observation_and_forecast_time_remain_separate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_classification.P6010IslandClassificationTest.test_complete_and_no_unclassified_public_route"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_each_public_route_has_actual_candidate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_schema_and_current_scope"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_exact_provider_coverage"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_030_orphan_graph.P6030OrphanGraphTest.test_exact_internal_public_and_provider_sets"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_every_internal_capability_has_physical_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_explicit_pilot_quantities_match_normalized_contract"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_resource_types.ResourceTypeContractTest.test_every_internal_capability_has_exactly_one_resource_type"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_resource_types.ResourceTypeContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_diagnostics_responsive.RoutingDiagnosticsResponsiveTest.test_git_export_is_first_quick_action_and_marks_current_trace"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_invariants.RoutingInvariantTest.test_every_candidate_has_topic_and_resource_compatible_public_mapping"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_invariants.RoutingInvariantTest.test_machine_audit_and_runtime_mapping_are_structurally_synchronized"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_source_semantics.SourceSemanticsContractTest.test_every_internal_capability_has_source_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_source_semantics.SourceSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_time_semantics.TimeSemanticsContractTest.test_every_internal_capability_has_time_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_time_semantics.TimeSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_topic_taxonomy.TopicTaxonomyContractTest.test_every_internal_capability_has_valid_topic_assignment"
+            }
+          ],
+          "unexpected_problem_ids": [],
+          "missing_historical_open_ids": [],
+          "run_count": [
+            1171
+          ],
+          "failure_summary": [
+            "FAILED (failures=73, errors=1)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49108186389,
+      "name": "DWD Baseline Stage 2A - Preservation and investigation",
+      "head_sha": "f7ed43eeed7c6e1875bae4b371bce75644b90406",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49108186389",
+      "final_code_run": true,
+      "jobs": [
+        {
+          "id": 151061581745,
+          "name": "preservation (3.13)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49108186389/job/151061581745",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:14:16Z",
+              "completed_at": "2026-12-13T12:14:17Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:14:17Z",
+              "completed_at": "2026-12-13T12:14:18Z"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:14:18Z",
+              "completed_at": "2026-12-13T12:14:18Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:14:18Z",
+              "completed_at": "2026-12-13T12:14:19Z"
+            },
+            {
+              "name": "Run python -m pip install astronomy-engine==2.1.19 timezonefinder==8.2.0 voluptuous==0.16.0 tzdata",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:14:19Z",
+              "completed_at": "2026-12-13T12:14:25Z"
+            },
+            {
+              "name": "Frozen source and executable preservation (not the full regression)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:14:25Z",
+              "completed_at": "2026-12-13T12:14:30Z"
+            },
+            {
+              "name": "Preserve the full regression outcome without suppressing failures",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 7,
+              "started_at": "2026-12-13T12:14:30Z",
+              "completed_at": "2026-12-13T12:14:44Z"
+            },
+            {
+              "name": "Reproduce read-only semantic counterprobes (no repair approval)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8,
+              "started_at": "2026-12-13T12:14:44Z",
+              "completed_at": "2026-12-13T12:14:44Z"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-12-13T12:14:44Z",
+              "completed_at": "2026-12-13T12:14:46Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16,
+              "started_at": "2026-12-13T12:14:46Z",
+              "completed_at": "2026-12-13T12:14:46Z"
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 17,
+              "started_at": "2026-12-13T12:14:46Z",
+              "completed_at": "2026-12-13T12:14:46Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 18,
+              "started_at": "2026-12-13T12:14:46Z",
+              "completed_at": "2026-12-13T12:14:46Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 19,
+              "started_at": "2026-12-13T12:14:46Z",
+              "completed_at": "2026-12-13T12:14:46Z"
+            }
+          ]
+        },
+        {
+          "id": 151061581952,
+          "name": "preservation (3.12)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49108186389/job/151061581952",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:14:15Z",
+              "completed_at": "2026-12-13T12:14:16Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:14:16Z",
+              "completed_at": "2026-12-13T12:14:18Z"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:14:18Z",
+              "completed_at": "2026-12-13T12:14:18Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:14:18Z",
+              "completed_at": "2026-12-13T12:14:18Z"
+            },
+            {
+              "name": "Run python -m pip install astronomy-engine==2.1.19 timezonefinder==8.2.0 voluptuous==0.16.0 tzdata",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:14:18Z",
+              "completed_at": "2026-12-13T12:14:23Z"
+            },
+            {
+              "name": "Frozen source and executable preservation (not the full regression)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:14:23Z",
+              "completed_at": "2026-12-13T12:14:27Z"
+            },
+            {
+              "name": "Preserve the full regression outcome without suppressing failures",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 7,
+              "started_at": "2026-12-13T12:14:27Z",
+              "completed_at": "2026-12-13T12:14:39Z"
+            },
+            {
+              "name": "Reproduce read-only semantic counterprobes (no repair approval)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8,
+              "started_at": "2026-12-13T12:14:39Z",
+              "completed_at": "2026-12-13T12:14:39Z"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-12-13T12:14:39Z",
+              "completed_at": "2026-12-13T12:14:40Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 16,
+              "started_at": "2026-12-13T12:14:40Z",
+              "completed_at": "2026-12-13T12:14:40Z"
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 17,
+              "started_at": "2026-12-13T12:14:40Z",
+              "completed_at": "2026-12-13T12:14:40Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 18,
+              "started_at": "2026-12-13T12:14:40Z",
+              "completed_at": "2026-12-13T12:14:40Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 19,
+              "started_at": "2026-12-13T12:14:40Z",
+              "completed_at": "2026-12-13T12:14:40Z"
+            }
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 16673452638,
+          "name": "dwd-baseline-stage2a-3.12",
+          "digest": "sha256:7abc692d8eaa72657c966269c3446db3699a6be0e47611d48e8b20b9c10f09e9",
+          "size_in_bytes": 136407,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-stage2a/49108186389-dwd-baseline-stage2a-3.12.zip",
+          "full_regression": {
+            "source_commit": "f7ed43eeed7c6e1875bae4b371bce75644b90406",
+            "python": "3.12.16",
+            "run": 1171,
+            "passed": 1097,
+            "failures": 73,
+            "errors": 1,
+            "skipped": 0,
+            "full_regression_green": false
+          },
+          "unexpected_problem_ids": [],
+          "missing_historical_open_ids": [],
+          "resolved_33_version_ids": [
+            "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime",
+            "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin",
+            "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions",
+            "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized",
+            "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized",
+            "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions",
+            "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized",
+            "test_p5_aviation_implementation.P5AviationImplementationTest.test_version_surfaces_are_010138_loader141",
+            "test_p5_aviation_provider_contact_diagnostics_hotfix.P5AviationProviderContactDiagnosticsHotfixTest.test_version_surfaces_are_010139_loader142",
+            "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_12_version_surfaces_are_010138_loader141",
+            "test_p5_bio_implementation.P5BioImplementationTest.test_version_synced_for_backend_and_lab",
+            "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_15_build_lab_loader_are_exactly_synchronized",
+            "test_p5_civil_implementation.P5CivilImplementationTest.test_version_surfaces_are_010140_loader143",
+            "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_12_version_surfaces_are_010140_loader143",
+            "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized",
+            "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized",
+            "test_p5_security_implementation.P5SecurityImplementationTest.test_version_surfaces_are_synchronized",
+            "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_12_all_build_surfaces_synchronized",
+            "test_p5_space_astronomy_phase_hotfix.P5SpaceAstronomyPhaseHotfixTest.test_version_surfaces_are_010137_loader140",
+            "test_p5_space_diagnostics_hotfix.P5SpaceDiagnosticsHotfixTest.test_build_surfaces_are_010136_loader139",
+            "test_p5_space_implementation.P5SpaceImplementationTest.test_build_lab_and_loader_are_version_synchronized",
+            "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_13_version_surfaces_are_synchronized"
+          ],
+          "preservation_group_counts": [
+            24,
+            11,
+            10,
+            18,
+            6,
+            15,
+            11
+          ],
+          "preservation_ok_groups": 7,
+          "preservation_failure": false
+        },
+        {
+          "id": 16673332892,
+          "name": "dwd-baseline-stage2a-3.13",
+          "digest": "sha256:5db06d2ac578d849d8a03ab35df67b20ef30d6c638ec76edc1dbe3f2937996dd",
+          "size_in_bytes": 136637,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-stage2a/49108186389-dwd-baseline-stage2a-3.13.zip",
+          "full_regression": {
+            "source_commit": "f7ed43eeed7c6e1875bae4b371bce75644b90406",
+            "python": "3.13.18",
+            "run": 1171,
+            "passed": 1097,
+            "failures": 73,
+            "errors": 1,
+            "skipped": 0,
+            "full_regression_green": false
+          },
+          "unexpected_problem_ids": [],
+          "missing_historical_open_ids": [],
+          "resolved_33_version_ids": [
+            "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime",
+            "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped",
+            "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact",
+            "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin",
+            "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions",
+            "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized",
+            "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+            "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized",
+            "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+            "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions",
+            "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized",
+            "test_p5_aviation_implementation.P5AviationImplementationTest.test_version_surfaces_are_010138_loader141",
+            "test_p5_aviation_provider_contact_diagnostics_hotfix.P5AviationProviderContactDiagnosticsHotfixTest.test_version_surfaces_are_010139_loader142",
+            "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_12_version_surfaces_are_010138_loader141",
+            "test_p5_bio_implementation.P5BioImplementationTest.test_version_synced_for_backend_and_lab",
+            "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_15_build_lab_loader_are_exactly_synchronized",
+            "test_p5_civil_implementation.P5CivilImplementationTest.test_version_surfaces_are_010140_loader143",
+            "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_12_version_surfaces_are_010140_loader143",
+            "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized",
+            "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized",
+            "test_p5_security_implementation.P5SecurityImplementationTest.test_version_surfaces_are_synchronized",
+            "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_12_all_build_surfaces_synchronized",
+            "test_p5_space_astronomy_phase_hotfix.P5SpaceAstronomyPhaseHotfixTest.test_version_surfaces_are_010137_loader140",
+            "test_p5_space_diagnostics_hotfix.P5SpaceDiagnosticsHotfixTest.test_build_surfaces_are_010136_loader139",
+            "test_p5_space_implementation.P5SpaceImplementationTest.test_build_lab_and_loader_are_version_synchronized",
+            "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_13_version_surfaces_are_synchronized"
+          ],
+          "preservation_group_counts": [
+            24,
+            11,
+            10,
+            18,
+            6,
+            15,
+            11
+          ],
+          "preservation_ok_groups": 7,
+          "preservation_failure": false
+        }
+      ]
+    },
+    {
+      "id": 49108186360,
+      "name": "WeatherRouter Public DEV - Pruefung",
+      "head_sha": "f7ed43eeed7c6e1875bae4b371bce75644b90406",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49108186360",
+      "final_code_run": true,
+      "jobs": [
+        {
+          "id": 151061581710,
+          "name": "validate (3.12)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49108186360/job/151061581710",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:14:15Z",
+              "completed_at": "2026-12-13T12:14:16Z"
+            },
+            {
+              "name": "Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:14:16Z",
+              "completed_at": "2026-12-13T12:14:17Z"
+            },
+            {
+              "name": "Python einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:14:17Z",
+              "completed_at": "2026-12-13T12:14:18Z"
+            },
+            {
+              "name": "Node.js einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:14:18Z",
+              "completed_at": "2026-12-13T12:14:18Z"
+            },
+            {
+              "name": "Install pinned Moon dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:14:18Z",
+              "completed_at": "2026-12-13T12:14:23Z"
+            },
+            {
+              "name": "Moon Engine and WebSocket tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:14:23Z",
+              "completed_at": "2026-12-13T12:14:25Z"
+            },
+            {
+              "name": "Oeffentlichen Dateibestand pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-13T12:14:25Z",
+              "completed_at": "2026-12-13T12:14:25Z"
+            },
+            {
+              "name": "Python-Tests",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 8,
+              "started_at": "2026-12-13T12:14:25Z",
+              "completed_at": "2026-12-13T12:14:38Z"
+            },
+            {
+              "name": "WeatherRouter-Struktur pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9,
+              "started_at": "2026-12-13T12:14:38Z",
+              "completed_at": "2026-12-13T12:14:38Z"
+            },
+            {
+              "name": "JavaScript-Syntax pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-12-13T12:14:38Z",
+              "completed_at": "2026-12-13T12:14:38Z"
+            },
+            {
+              "name": "Git-Export-Oberflaeche pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 11,
+              "started_at": "2026-12-13T12:14:38Z",
+              "completed_at": "2026-12-13T12:14:38Z"
+            },
+            {
+              "name": "CI-Protokolle archivieren",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12,
+              "started_at": "2026-12-13T12:14:38Z",
+              "completed_at": "2026-12-13T12:14:39Z"
+            },
+            {
+              "name": "Post Node.js einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 22,
+              "started_at": "2026-12-13T12:14:39Z",
+              "completed_at": "2026-12-13T12:14:39Z"
+            },
+            {
+              "name": "Post Python einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 23,
+              "started_at": "2026-12-13T12:14:39Z",
+              "completed_at": "2026-12-13T12:14:39Z"
+            },
+            {
+              "name": "Post Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 24,
+              "started_at": "2026-12-13T12:14:39Z",
+              "completed_at": "2026-12-13T12:14:39Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 25,
+              "started_at": "2026-12-13T12:14:39Z",
+              "completed_at": "2026-12-13T12:14:39Z"
+            }
+          ]
+        },
+        {
+          "id": 151061582019,
+          "name": "validate (3.13)",
+          "conclusion": "failure",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49108186360/job/151061582019",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-13T12:14:15Z",
+              "completed_at": "2026-12-13T12:14:16Z"
+            },
+            {
+              "name": "Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-13T12:14:16Z",
+              "completed_at": "2026-12-13T12:14:18Z"
+            },
+            {
+              "name": "Python einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-13T12:14:18Z",
+              "completed_at": "2026-12-13T12:14:18Z"
+            },
+            {
+              "name": "Node.js einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-13T12:14:18Z",
+              "completed_at": "2026-12-13T12:14:18Z"
+            },
+            {
+              "name": "Install pinned Moon dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-13T12:14:18Z",
+              "completed_at": "2026-12-13T12:14:24Z"
+            },
+            {
+              "name": "Moon Engine and WebSocket tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-13T12:14:24Z",
+              "completed_at": "2026-12-13T12:14:25Z"
+            },
+            {
+              "name": "Oeffentlichen Dateibestand pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-13T12:14:25Z",
+              "completed_at": "2026-12-13T12:14:25Z"
+            },
+            {
+              "name": "Python-Tests",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 8,
+              "started_at": "2026-12-13T12:14:25Z",
+              "completed_at": "2026-12-13T12:14:33Z"
+            },
+            {
+              "name": "WeatherRouter-Struktur pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 9,
+              "started_at": "2026-12-13T12:14:33Z",
+              "completed_at": "2026-12-13T12:14:33Z"
+            },
+            {
+              "name": "JavaScript-Syntax pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-12-13T12:14:33Z",
+              "completed_at": "2026-12-13T12:14:34Z"
+            },
+            {
+              "name": "Git-Export-Oberflaeche pruefen",
+              "status": "completed",
+              "conclusion": "failure",
+              "number": 11,
+              "started_at": "2026-12-13T12:14:34Z",
+              "completed_at": "2026-12-13T12:14:34Z"
+            },
+            {
+              "name": "CI-Protokolle archivieren",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12,
+              "started_at": "2026-12-13T12:14:34Z",
+              "completed_at": "2026-12-13T12:14:35Z"
+            },
+            {
+              "name": "Post Node.js einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 22,
+              "started_at": "2026-12-13T12:14:35Z",
+              "completed_at": "2026-12-13T12:14:35Z"
+            },
+            {
+              "name": "Post Python einrichten",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 23,
+              "started_at": "2026-12-13T12:14:35Z",
+              "completed_at": "2026-12-13T12:14:35Z"
+            },
+            {
+              "name": "Post Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 24,
+              "started_at": "2026-12-13T12:14:35Z",
+              "completed_at": "2026-12-13T12:14:35Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 25,
+              "started_at": "2026-12-13T12:14:35Z",
+              "completed_at": "2026-12-13T12:14:35Z"
+            }
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 16673767594,
+          "name": "weather-router-public-ci-3.12",
+          "digest": "sha256:fb7ae653c3929b2280669064094f16b1580abb68aef7c9871fd9df5265ed5b1f",
+          "size_in_bytes": 127752,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-stage2a/49108186360-weather-router-public-ci-3.12.zip",
+          "problem_ids": [
+            {
+              "result": "ERROR",
+              "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_every_provider_has_concrete_consumer_contract"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_every_internal_capability_has_coverage_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_observation_semantics.ObservationSemanticsContractTest.test_every_internal_capability_has_observation_kind"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_observation_semantics.ObservationSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p2_snow_implementation.P2SnowImplementationTest.test_runtime_map_equals_contract_mirror"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p2_uv_implementation.P2UvImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_hail_implementation.P3HailImplementationTest.test_public_contract_count_and_candidate_set_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_design_and_runtime_keep_public_contract_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_lightning_implementation.P3LightningImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_supercell_implementation.P3SupercellImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_thunder_implementation.P3ThunderImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_tornado_implementation.P3TornadoImplementationTest.test_public_contract_count_and_map_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_warn_implementation.P3WarnImplementationTest.test_runtime_and_contract_maps_stay_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_glofas_is_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_nina_is_official_warning_and_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_id_was_added"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_quake_inventory.P4QuakeInventoryContractTest.test_provider_defaults_are_inventory_truth"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tropical_inventory.P4TropicalInventoryContractTest.test_gdacs_tc_is_disaster_awareness_not_primary_authority"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_public_id_exists"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_public_map_is_synchronized_and_count_stays_226"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_provider_roles"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_gvp_is_weekly_report_role_only"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_implementation.P5AviationImplementationTest.test_public_catalog_remains_227_with_three_aviation_ids"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_inventory.P5AviationInventoryContractTest.test_single_aviation_provider_is_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_01_catalog_remains_227_with_exact_three_aviation_ids"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_11_runtime_and_draft_maps_remain_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_implementation.P5BioImplementationTest.test_specialized_provider_and_catalog_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_opt_in_and_dynamic_admin_query_are_kept_separate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_scope_preserves_88_existing_single_rasters"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_exact_provider_identity_and_opt_in_gate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_schema_and_exact_baseline_counts"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_01_public_count_stays_227_and_biological_88"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_02_provider_opt_in_and_correct_domain"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_implementation.P5CivilImplementationTest.test_public_catalog_remains_227_and_aggregate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_inventory.P5CivilInventoryContractTest.test_all_four_candidates_are_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_01_exact_public_catalog_shape"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_03_all_civil_sources_remain_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_07_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_11_provider_remains_opt_in_pollen_domain"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_police_provider_remains_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_public_contract_and_candidate_stay_stable"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_01_catalog_227"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_04_opt_in_only"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_11_draft_mirror_kept"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_aurora_time_semantics_preserve_observation_and_forecast_time"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_public_catalog_is_227_with_one_aurora_grid_intent"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_inventory.P5SpaceInventoryContractTest.test_current_space_provider_set_and_defaults"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_01_catalog_is_227_and_existing_space_contracts_are_preserved"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_06_observation_and_forecast_time_remain_separate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_classification.P6010IslandClassificationTest.test_complete_and_no_unclassified_public_route"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_each_public_route_has_actual_candidate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_schema_and_current_scope"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_exact_provider_coverage"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_030_orphan_graph.P6030OrphanGraphTest.test_exact_internal_public_and_provider_sets"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_every_internal_capability_has_physical_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_explicit_pilot_quantities_match_normalized_contract"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_resource_types.ResourceTypeContractTest.test_every_internal_capability_has_exactly_one_resource_type"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_resource_types.ResourceTypeContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_diagnostics_responsive.RoutingDiagnosticsResponsiveTest.test_git_export_is_first_quick_action_and_marks_current_trace"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_invariants.RoutingInvariantTest.test_every_candidate_has_topic_and_resource_compatible_public_mapping"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_invariants.RoutingInvariantTest.test_machine_audit_and_runtime_mapping_are_structurally_synchronized"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_source_semantics.SourceSemanticsContractTest.test_every_internal_capability_has_source_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_source_semantics.SourceSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_time_semantics.TimeSemanticsContractTest.test_every_internal_capability_has_time_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_time_semantics.TimeSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_topic_taxonomy.TopicTaxonomyContractTest.test_every_internal_capability_has_valid_topic_assignment"
+            }
+          ],
+          "unexpected_problem_ids": [],
+          "missing_historical_open_ids": [],
+          "run_count": [
+            1171
+          ],
+          "failure_summary": [
+            "FAILED (failures=73, errors=1)"
+          ]
+        },
+        {
+          "id": 16673762660,
+          "name": "weather-router-public-ci-3.13",
+          "digest": "sha256:73934a458ca4237178a82d013e2232cb5dfaf5971a2b8f7fa2976ab128526b3a",
+          "size_in_bytes": 127977,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-stage2a/49108186360-weather-router-public-ci-3.13.zip",
+          "problem_ids": [
+            {
+              "result": "ERROR",
+              "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_every_provider_has_concrete_consumer_contract"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_every_internal_capability_has_coverage_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_observation_semantics.ObservationSemanticsContractTest.test_every_internal_capability_has_observation_kind"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_observation_semantics.ObservationSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p2_snow_implementation.P2SnowImplementationTest.test_runtime_map_equals_contract_mirror"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p2_uv_implementation.P2UvImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_hail_implementation.P3HailImplementationTest.test_public_contract_count_and_candidate_set_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_design_and_runtime_keep_public_contract_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_lightning_implementation.P3LightningImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_supercell_implementation.P3SupercellImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_thunder_implementation.P3ThunderImplementationTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_tornado_implementation.P3TornadoImplementationTest.test_public_contract_count_and_map_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_warn_implementation.P3WarnImplementationTest.test_runtime_and_contract_maps_stay_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_glofas_is_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_nina_is_official_warning_and_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_id_was_added"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_quake_inventory.P4QuakeInventoryContractTest.test_provider_defaults_are_inventory_truth"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tropical_inventory.P4TropicalInventoryContractTest.test_gdacs_tc_is_disaster_awareness_not_primary_authority"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_public_id_exists"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_public_map_is_synchronized_and_count_stays_226"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_provider_roles"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_gvp_is_weekly_report_role_only"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_implementation.P5AviationImplementationTest.test_public_catalog_remains_227_with_three_aviation_ids"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_inventory.P5AviationInventoryContractTest.test_single_aviation_provider_is_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_01_catalog_remains_227_with_exact_three_aviation_ids"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_11_runtime_and_draft_maps_remain_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_implementation.P5BioImplementationTest.test_specialized_provider_and_catalog_are_unchanged"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_opt_in_and_dynamic_admin_query_are_kept_separate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_scope_preserves_88_existing_single_rasters"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_exact_provider_identity_and_opt_in_gate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_schema_and_exact_baseline_counts"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_01_public_count_stays_227_and_biological_88"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_02_provider_opt_in_and_correct_domain"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_implementation.P5CivilImplementationTest.test_public_catalog_remains_227_and_aggregate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_inventory.P5CivilInventoryContractTest.test_all_four_candidates_are_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_01_exact_public_catalog_shape"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_03_all_civil_sources_remain_default_disabled"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_07_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_11_provider_remains_opt_in_pollen_domain"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_police_provider_remains_opt_in"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_public_contract_and_candidate_stay_stable"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_01_catalog_227"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_04_opt_in_only"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_11_draft_mirror_kept"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_aurora_time_semantics_preserve_observation_and_forecast_time"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_public_catalog_is_227_with_one_aurora_grid_intent"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_inventory.P5SpaceInventoryContractTest.test_current_space_provider_set_and_defaults"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_01_catalog_is_227_and_existing_space_contracts_are_preserved"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_06_observation_and_forecast_time_remain_separate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_classification.P6010IslandClassificationTest.test_complete_and_no_unclassified_public_route"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_each_public_route_has_actual_candidate"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_schema_and_current_scope"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_exact_provider_coverage"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_p6_030_orphan_graph.P6030OrphanGraphTest.test_exact_internal_public_and_provider_sets"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_every_internal_capability_has_physical_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_explicit_pilot_quantities_match_normalized_contract"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_resource_types.ResourceTypeContractTest.test_every_internal_capability_has_exactly_one_resource_type"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_resource_types.ResourceTypeContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_diagnostics_responsive.RoutingDiagnosticsResponsiveTest.test_git_export_is_first_quick_action_and_marks_current_trace"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_invariants.RoutingInvariantTest.test_every_candidate_has_topic_and_resource_compatible_public_mapping"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_routing_invariants.RoutingInvariantTest.test_machine_audit_and_runtime_mapping_are_structurally_synchronized"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_source_semantics.SourceSemanticsContractTest.test_every_internal_capability_has_source_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_source_semantics.SourceSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_time_semantics.TimeSemanticsContractTest.test_every_internal_capability_has_time_semantics"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_time_semantics.TimeSemanticsContractTest.test_runtime_and_contract_maps_match"
+            },
+            {
+              "result": "FAIL",
+              "id": "test_topic_taxonomy.TopicTaxonomyContractTest.test_every_internal_capability_has_valid_topic_assignment"
+            }
+          ],
+          "unexpected_problem_ids": [],
+          "missing_historical_open_ids": [],
+          "run_count": [
+            1171
+          ],
+          "failure_summary": [
+            "FAILED (failures=73, errors=1)"
+          ]
+        }
+      ]
+    }
+  ]
+}

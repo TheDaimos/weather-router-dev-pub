@@ -3060,5 +3060,15 @@
       "status": "separat sichtbar gemacht durch synthetische Gegenprobe; kein zusätzlicher Pythonfehler, kein Test übersprungen",
       "repair_authorized": false
     }
-  ]
+  ],
+  "final_tested_code_commit": "f7ed43eeed7c6e1875bae4b371bce75644b90406",
+  "final_local_and_ci_py312_py313_counts": {
+    "run": 1171,
+    "passed": 1097,
+    "failures": 73,
+    "errors": 1,
+    "skipped": 0
+  },
+  "final_new_python_problem_ids": [],
+  "new_failures_in_intermediate_gate_rounds_documented_in": "STAGE2A-CI-RESULTS.json"
 }
