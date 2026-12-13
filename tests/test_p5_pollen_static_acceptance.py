@@ -6,6 +6,7 @@ import json
 import re
 from pathlib import Path
 import unittest
+from wr_public_version_contract import assert_current_version_surfaces
 
 ROOT = Path(__file__).resolve().parents[1]
 DESIGN = ROOT / "docs" / "p5_pollen_intent_design.v1.json"
@@ -139,16 +140,10 @@ class P5PollenStaticAcceptance(unittest.TestCase):
         self.assertIs(entry["default_enabled"], False)
 
     def test_12_versions_are_exactly_synchronized(self):
-        backend = re.search(r'DEV_BUILD_VERSION: Final = "([^"]+)"', self.const).group(1)
-        loader_rev = re.search(r'DEV_LOADER_REV: Final = "([^"]+)"', self.const).group(1)
-        lab = re.search(r'WR_LAB_BUILD_VERSION = "([^"]+)"', self.lab).group(1)
-        loader_build = re.search(r'WR_LAB_BUILD_VERSION = "([^"]+)"', self.loader).group(1)
-        loader = re.search(r'LOADER_REV = "([^"]+)"', self.loader).group(1)
-        self.assertRegex(backend, r"^0\.10\.\d+$")
-        self.assertRegex(loader_rev, r"^0\.10-loader-\d+$")
-        self.assertEqual(backend, lab)
-        self.assertEqual(backend, loader_build)
-        self.assertEqual(loader_rev, loader)
+        component = ROOT / "custom_components/weather_router"
+        build, generation = assert_current_version_surfaces(self, self.const,
+            (component / "frontend/weather-router-lab.js").read_text(encoding="utf-8"),
+            (component / "frontend/weather-router-lab-dev-loader.js").read_text(encoding="utf-8"))
 
 if __name__ == "__main__":
     unittest.main()

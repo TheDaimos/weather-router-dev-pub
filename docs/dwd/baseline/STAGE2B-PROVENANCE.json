@@ -1,0 +1,323 @@
+{
+  "creator": "Christian Köhler",
+  "owner_semantic_approval_proven": false,
+  "public_history": [
+    {
+      "commit": "b34bc4c610155dbceaeed14431838dfc2cf15e79",
+      "subject": "Public DEV: initial WeatherRouter candidate",
+      "files": {
+        "custom_components/weather_router/consumer_capability_map.json": {
+          "git_blob": "1c38373d382609e5a32aa5386bf4c05ab54369c3",
+          "sha256": "1d4f60d918e937322e624edab08b30449c0d4d5cfb3d248d77895c96f58f1081",
+          "counts": {
+            "providers": 38,
+            "internal": 280,
+            "public": 227
+          },
+          "opera_public_ids": []
+        },
+        "contracts/consumer_v1/capability-map.draft.json": {
+          "git_blob": "1c38373d382609e5a32aa5386bf4c05ab54369c3",
+          "sha256": "1d4f60d918e937322e624edab08b30449c0d4d5cfb3d248d77895c96f58f1081",
+          "counts": {
+            "providers": 38,
+            "internal": 280,
+            "public": 227
+          },
+          "opera_public_ids": []
+        },
+        "custom_components/weather_router/providers/registry.json": {
+          "git_blob": "3854f6c04028ed3c0d5ca699b53d55ecfd510151",
+          "sha256": "a165a642faf8bb9734b64b2f814d11dae681426126bc5fa9dff21ae3e40c5a26",
+          "default_enabled": {
+            "open_meteo": true,
+            "open_meteo_pollen": false,
+            "rainviewer": true,
+            "dwd": true,
+            "nasa_gibs": true,
+            "eumetview": true,
+            "met_norway": true,
+            "noaa_nws": true,
+            "noaa_swpc": true,
+            "nasa_iss": true,
+            "nasa_moon": true,
+            "met_norway_astronomy": false,
+            "fmi": true,
+            "smhi": true,
+            "eccc_geomet": true,
+            "jma": true,
+            "ecmwf_open_data": true,
+            "nhc_tropical_cyclones": true,
+            "noaa_tsunami": true,
+            "bmkg_tsunami": true,
+            "bom_tsunami": true,
+            "usgs_earthquakes": true,
+            "smithsonian_volcanoes": true,
+            "usgs_volcanoes": true,
+            "gdacs": false,
+            "glofas": false,
+            "usgs_seismic_events": false,
+            "bbk_mowas": false,
+            "bbk_police": false,
+            "aviation_weather": false,
+            "nina_supplementary": false,
+            "gbif_biodiversity": false,
+            "fmi_lightning": false,
+            "eumetsat_mtg_li": false,
+            "noaa_goes_glm": false,
+            "eccc_lightning": false
+          }
+        },
+        "custom_components/weather_router/const.py": {
+          "git_blob": "0437d29fd6db39cb5fe76a93d1cca295175aeb9e",
+          "sha256": "1b0cb762afedaf176b077959c03809270c3d891bc8a5baa1302a8d651550c377"
+        },
+        "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js": {
+          "git_blob": "fc142c2ffa8167129f4ab9a1b09c2d2df84d0e86",
+          "sha256": "51691f2018b32ce9c747fb2ae73702abe0110549aa7c2b637fe76838e8978609"
+        }
+      }
+    },
+    {
+      "commit": "598a6fde2fb4ac703a600c57cdf94905b729baf5",
+      "subject": "ci(wr): mirror approved OPERA-only consumer and UTC contract corrections",
+      "files": {
+        "custom_components/weather_router/consumer_capability_map.json": {
+          "git_blob": "5bf9e37b453930b97f45f40bcbad79ac8b8f4465",
+          "sha256": "e91a43a9e23eeefa08177332663c877817b354ddb30ba74239edf92f7d43ea43",
+          "counts": {
+            "providers": 39,
+            "internal": 282,
+            "public": 229
+          },
+          "opera_public_ids": [
+            "weather.opera.rate_discovery",
+            "weather.opera.dbzh_discovery"
+          ]
+        },
+        "contracts/consumer_v1/capability-map.draft.json": {
+          "git_blob": "1c38373d382609e5a32aa5386bf4c05ab54369c3",
+          "sha256": "1d4f60d918e937322e624edab08b30449c0d4d5cfb3d248d77895c96f58f1081",
+          "counts": {
+            "providers": 38,
+            "internal": 280,
+            "public": 227
+          },
+          "opera_public_ids": []
+        },
+        "custom_components/weather_router/providers/registry.json": {
+          "git_blob": "3854f6c04028ed3c0d5ca699b53d55ecfd510151",
+          "sha256": "a165a642faf8bb9734b64b2f814d11dae681426126bc5fa9dff21ae3e40c5a26",
+          "default_enabled": {
+            "open_meteo": true,
+            "open_meteo_pollen": false,
+            "rainviewer": true,
+            "dwd": true,
+            "nasa_gibs": true,
+            "eumetview": true,
+            "met_norway": true,
+            "noaa_nws": true,
+            "noaa_swpc": true,
+            "nasa_iss": true,
+            "nasa_moon": true,
+            "met_norway_astronomy": false,
+            "fmi": true,
+            "smhi": true,
+            "eccc_geomet": true,
+            "jma": true,
+            "ecmwf_open_data": true,
+            "nhc_tropical_cyclones": true,
+            "noaa_tsunami": true,
+            "bmkg_tsunami": true,
+            "bom_tsunami": true,
+            "usgs_earthquakes": true,
+            "smithsonian_volcanoes": true,
+            "usgs_volcanoes": true,
+            "gdacs": false,
+            "glofas": false,
+            "usgs_seismic_events": false,
+            "bbk_mowas": false,
+            "bbk_police": false,
+            "aviation_weather": false,
+            "nina_supplementary": false,
+            "gbif_biodiversity": false,
+            "fmi_lightning": false,
+            "eumetsat_mtg_li": false,
+            "noaa_goes_glm": false,
+            "eccc_lightning": false
+          }
+        },
+        "custom_components/weather_router/const.py": {
+          "git_blob": "07f709f2b9d7b96fb5620bd5646cd6f88d7a144b",
+          "sha256": "fe9463acb4662a65071f235a033f61b2f0d84dc20e1b05c37cd05ebd966ba620"
+        },
+        "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js": {
+          "git_blob": "fc142c2ffa8167129f4ab9a1b09c2d2df84d0e86",
+          "sha256": "51691f2018b32ce9c747fb2ae73702abe0110549aa7c2b637fe76838e8978609"
+        }
+      }
+    },
+    {
+      "commit": "13d0bf1d95aff43fc4ed6300e9540946008dea3a",
+      "subject": "sync: WeatherRouter 1.0.0 FINAL source snapshot",
+      "files": {
+        "custom_components/weather_router/consumer_capability_map.json": {
+          "git_blob": "4eb2f50e377d75283ded5b9ee4cfdb41a34111b7",
+          "sha256": "906a81ded1b31cb3c2117961521530b4fc074c55adb87dd754bf25451bd0171f",
+          "counts": {
+            "providers": 39,
+            "internal": 283,
+            "public": 230
+          },
+          "opera_public_ids": [
+            "weather.opera.rate_discovery",
+            "weather.opera.dbzh_discovery",
+            "weather.opera.rate_history"
+          ]
+        },
+        "contracts/consumer_v1/capability-map.draft.json": {
+          "git_blob": "1c38373d382609e5a32aa5386bf4c05ab54369c3",
+          "sha256": "1d4f60d918e937322e624edab08b30449c0d4d5cfb3d248d77895c96f58f1081",
+          "counts": {
+            "providers": 38,
+            "internal": 280,
+            "public": 227
+          },
+          "opera_public_ids": []
+        },
+        "custom_components/weather_router/providers/registry.json": {
+          "git_blob": "c8476a4c0a919e5d777eeffdc13dfbbd14068ac0",
+          "sha256": "531a078845e9a6cbc1e06c6697264dd5f66b5f20196266b52e72fd87798e92c1",
+          "default_enabled": {
+            "open_meteo": true,
+            "open_meteo_pollen": true,
+            "rainviewer": true,
+            "dwd": true,
+            "nasa_gibs": true,
+            "eumetview": true,
+            "met_norway": true,
+            "noaa_nws": true,
+            "noaa_swpc": true,
+            "nasa_iss": true,
+            "nasa_moon": true,
+            "met_norway_astronomy": true,
+            "fmi": true,
+            "smhi": true,
+            "eccc_geomet": true,
+            "jma": true,
+            "ecmwf_open_data": true,
+            "nhc_tropical_cyclones": true,
+            "noaa_tsunami": true,
+            "bmkg_tsunami": true,
+            "bom_tsunami": true,
+            "usgs_earthquakes": true,
+            "smithsonian_volcanoes": true,
+            "usgs_volcanoes": true,
+            "gdacs": true,
+            "glofas": true,
+            "usgs_seismic_events": true,
+            "bbk_mowas": true,
+            "bbk_police": true,
+            "aviation_weather": true,
+            "nina_supplementary": true,
+            "gbif_biodiversity": true,
+            "fmi_lightning": true,
+            "eumetsat_mtg_li": true,
+            "noaa_goes_glm": true,
+            "eccc_lightning": true,
+            "opera": true
+          }
+        },
+        "custom_components/weather_router/const.py": {
+          "git_blob": "b1076b9789f9735472fcd8aaf2035d7a486b56a4",
+          "sha256": "17f8c96be4ab1f12aa48962a4f55019f4465c8d65cf8038b96c225cbfef28c44"
+        },
+        "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js": {
+          "git_blob": "e21d47a09ce025090b62cecda746e3131972422e",
+          "sha256": "2977f832a6d7b475e0e0a3f07a9cfc120f43e8fde6714ad3d3bee91ccc91cfe3"
+        }
+      }
+    },
+    {
+      "commit": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+      "subject": "ci: restore HACS and distribution metadata for WR 1.0.3 package",
+      "files": {
+        "custom_components/weather_router/consumer_capability_map.json": {
+          "git_blob": "4eb2f50e377d75283ded5b9ee4cfdb41a34111b7",
+          "sha256": "906a81ded1b31cb3c2117961521530b4fc074c55adb87dd754bf25451bd0171f",
+          "counts": {
+            "providers": 39,
+            "internal": 283,
+            "public": 230
+          },
+          "opera_public_ids": [
+            "weather.opera.rate_discovery",
+            "weather.opera.dbzh_discovery",
+            "weather.opera.rate_history"
+          ]
+        },
+        "contracts/consumer_v1/capability-map.draft.json": {
+          "git_blob": "1c38373d382609e5a32aa5386bf4c05ab54369c3",
+          "sha256": "1d4f60d918e937322e624edab08b30449c0d4d5cfb3d248d77895c96f58f1081",
+          "counts": {
+            "providers": 38,
+            "internal": 280,
+            "public": 227
+          },
+          "opera_public_ids": []
+        },
+        "custom_components/weather_router/providers/registry.json": {
+          "git_blob": "c8476a4c0a919e5d777eeffdc13dfbbd14068ac0",
+          "sha256": "531a078845e9a6cbc1e06c6697264dd5f66b5f20196266b52e72fd87798e92c1",
+          "default_enabled": {
+            "open_meteo": true,
+            "open_meteo_pollen": true,
+            "rainviewer": true,
+            "dwd": true,
+            "nasa_gibs": true,
+            "eumetview": true,
+            "met_norway": true,
+            "noaa_nws": true,
+            "noaa_swpc": true,
+            "nasa_iss": true,
+            "nasa_moon": true,
+            "met_norway_astronomy": true,
+            "fmi": true,
+            "smhi": true,
+            "eccc_geomet": true,
+            "jma": true,
+            "ecmwf_open_data": true,
+            "nhc_tropical_cyclones": true,
+            "noaa_tsunami": true,
+            "bmkg_tsunami": true,
+            "bom_tsunami": true,
+            "usgs_earthquakes": true,
+            "smithsonian_volcanoes": true,
+            "usgs_volcanoes": true,
+            "gdacs": true,
+            "glofas": true,
+            "usgs_seismic_events": true,
+            "bbk_mowas": true,
+            "bbk_police": true,
+            "aviation_weather": true,
+            "nina_supplementary": true,
+            "gbif_biodiversity": true,
+            "fmi_lightning": true,
+            "eumetsat_mtg_li": true,
+            "noaa_goes_glm": true,
+            "eccc_lightning": true,
+            "opera": true
+          }
+        },
+        "custom_components/weather_router/const.py": {
+          "git_blob": "483effa89c3b16070f92f70e679aa58e475fe279",
+          "sha256": "94f139e16f467da7c23563185b2c24d0205f660b9576d90a03e73442f293f274"
+        },
+        "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js": {
+          "git_blob": "e21d47a09ce025090b62cecda746e3131972422e",
+          "sha256": "2977f832a6d7b475e0e0a3f07a9cfc120f43e8fde6714ad3d3bee91ccc91cfe3"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "creator": "Christian Köhler",
+  "basis": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+  "approval_of_semantics": false,
+  "runtime_repair_performed": false,
+  "counts": {
+    "providers": 39,
+    "internal": 283,
+    "public": 230,
+    "numeric": 199,
+    "non_numeric": 84
+  },
+  "map_differences": [
+    {
+      "path": [
+        "candidate_semantics",
+        "opera/opera_dbzh_discovery"
+      ],
+      "runtime": {
+        "data_origin": "official_original_object_catalog",
+        "measurement_method": "metadata_discovery_only",
+        "observation_kind": "observation",
+        "quantity": null,
+        "unit": null
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "candidate_semantics",
+        "opera/opera_rate_discovery"
+      ],
+      "runtime": {
+        "data_origin": "official_original_object_catalog",
+        "measurement_method": "metadata_discovery_only",
+        "observation_kind": "observation",
+        "quantity": null,
+        "unit": null
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "candidate_semantics",
+        "opera/opera_rate_history"
+      ],
+      "runtime": {
+        "data_origin": "official_original_object_catalog",
+        "measurement_method": "metadata_discovery_only",
+        "observation_kind": "observation",
+        "quantity": null,
+        "unit": null
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "capability_coverage_semantics",
+        "providers",
+        "opera"
+      ],
+      "runtime": {
+        "opera_rate_discovery": {
+          "coverage_scope": "unknown",
+          "coverage_evidence": "unknown",
+          "routing_authority": "none",
+          "coordinate_space": "earth",
+          "endpoint_reachability_is_coverage": false
+        },
+        "opera_dbzh_discovery": {
+          "coverage_scope": "unknown",
+          "coverage_evidence": "unknown",
+          "routing_authority": "none",
+          "coordinate_space": "earth",
+          "endpoint_reachability_is_coverage": false
+        },
+        "opera_rate_history": {
+          "coverage_scope": "unknown",
+          "coverage_evidence": "unknown",
+          "routing_authority": "none",
+          "coordinate_space": "earth",
+          "endpoint_reachability_is_coverage": false
+        }
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "capability_observation_semantics",
+        "providers",
+        "opera"
+      ],
+      "runtime": {
+        "opera_rate_discovery": {
+          "observation_kind": "observation"
+        },
+        "opera_dbzh_discovery": {
+          "observation_kind": "observation"
+        },
+        "opera_rate_history": {
+          "observation_kind": "observation"
+        }
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "capability_physical_semantics",
+        "providers",
+        "opera"
+      ],
+      "runtime": {
+        "opera_rate_discovery": {
+          "numeric": false,
+          "quantity": null,
+          "unit_source": "not_applicable"
+        },
+        "opera_dbzh_discovery": {
+          "numeric": false,
+          "quantity": null,
+          "unit_source": "not_applicable"
+        },
+        "opera_rate_history": {
+          "numeric": false,
+          "quantity": null,
+          "unit_source": "not_applicable"
+        }
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "capability_resource_types",
+        "providers",
+        "opera"
+      ],
+      "runtime": {
+        "opera_rate_discovery": "value",
+        "opera_dbzh_discovery": "value",
+        "opera_rate_history": "value"
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "capability_source_semantics",
+        "providers",
+        "opera"
+      ],
+      "runtime": {
+        "opera_rate_discovery": {
+          "data_origin": "official_original_object_catalog",
+          "measurement_method": "metadata_discovery_only"
+        },
+        "opera_dbzh_discovery": {
+          "data_origin": "official_original_object_catalog",
+          "measurement_method": "metadata_discovery_only"
+        },
+        "opera_rate_history": {
+          "data_origin": "official_original_object_catalog",
+          "measurement_method": "metadata_discovery_only"
+        }
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "capability_time_semantics",
+        "providers",
+        "opera"
+      ],
+      "runtime": {
+        "opera_rate_discovery": {
+          "request_time_mode": "latest",
+          "data_time": "not_applicable",
+          "valid_time": "not_applicable",
+          "forecast_reference_time": "not_applicable",
+          "interval_start": "not_applicable",
+          "interval_end": "not_applicable",
+          "accumulation_period": "not_applicable",
+          "frame_cadence": "not_applicable",
+          "freshness_policy": "not_applicable"
+        },
+        "opera_dbzh_discovery": {
+          "request_time_mode": "latest",
+          "data_time": "not_applicable",
+          "valid_time": "not_applicable",
+          "forecast_reference_time": "not_applicable",
+          "interval_start": "not_applicable",
+          "interval_end": "not_applicable",
+          "accumulation_period": "not_applicable",
+          "frame_cadence": "not_applicable",
+          "freshness_policy": "not_applicable"
+        },
+        "opera_rate_history": {
+          "request_time_mode": "latest",
+          "data_time": "not_applicable",
+          "valid_time": "not_applicable",
+          "forecast_reference_time": "not_applicable",
+          "interval_start": "not_applicable",
+          "interval_end": "not_applicable",
+          "accumulation_period": "not_applicable",
+          "frame_cadence": "not_applicable",
+          "freshness_policy": "not_applicable"
+        }
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "capability_topic_assignments",
+        "providers",
+        "opera"
+      ],
+      "runtime": {
+        "opera_rate_discovery": {
+          "topics": [
+            "precipitation"
+          ],
+          "classification": "topic_mapped"
+        },
+        "opera_dbzh_discovery": {
+          "topics": [
+            "precipitation"
+          ],
+          "classification": "topic_mapped"
+        },
+        "opera_rate_history": {
+          "topics": [
+            "precipitation"
+          ],
+          "classification": "topic_mapped"
+        }
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "providers",
+        "opera"
+      ],
+      "runtime": {
+        "opera_rate_discovery": [
+          "weather.opera.rate_discovery"
+        ],
+        "opera_dbzh_discovery": [
+          "weather.opera.dbzh_discovery"
+        ],
+        "opera_rate_history": [
+          "weather.opera.rate_history"
+        ]
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "public_capabilities",
+        "weather.opera.dbzh_discovery"
+      ],
+      "runtime": {
+        "family": "radar",
+        "phenomena": [
+          "precipitation"
+        ],
+        "strategy": "single",
+        "note": "EUMETNET OPERA original object diagnostic only; no scientific raster, tile or precipitation measurements authorized.",
+        "resource_types": [
+          "value"
+        ]
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "public_capabilities",
+        "weather.opera.rate_discovery"
+      ],
+      "runtime": {
+        "family": "radar",
+        "phenomena": [
+          "precipitation"
+        ],
+        "strategy": "single",
+        "note": "EUMETNET OPERA original object diagnostic only; no scientific raster, tile or precipitation measurements authorized.",
+        "resource_types": [
+          "value"
+        ]
+      },
+      "mirror": null
+    },
+    {
+      "path": [
+        "public_capabilities",
+        "weather.opera.rate_history"
+      ],
+      "runtime": {
+        "family": "radar",
+        "phenomena": [
+          "precipitation"
+        ],
+        "strategy": "single",
+        "note": "EUMETNET OPERA historical HDF5 metadata diagnostic only; no live raster, tile, or precipitation measurement authorization.",
+        "resource_types": [
+          "value"
+        ]
+      },
+      "mirror": null
+    }
+  ],
+  "removed_public_ids_from_mirror": [],
+  "physical_pilot_counterexamples": [
+    {
+      "ref": "opera/opera_rate_discovery",
+      "explicit": {
+        "data_origin": "official_original_object_catalog",
+        "measurement_method": "metadata_discovery_only",
+        "observation_kind": "observation",
+        "quantity": null,
+        "unit": null
+      },
+      "normalized": {
+        "numeric": false,
+        "quantity": null,
+        "unit_source": "not_applicable"
+      },
+      "old_test_requires_numeric": true
+    },
+    {
+      "ref": "opera/opera_dbzh_discovery",
+      "explicit": {
+        "data_origin": "official_original_object_catalog",
+        "measurement_method": "metadata_discovery_only",
+        "observation_kind": "observation",
+        "quantity": null,
+        "unit": null
+      },
+      "normalized": {
+        "numeric": false,
+        "quantity": null,
+        "unit_source": "not_applicable"
+      },
+      "old_test_requires_numeric": true
+    },
+    {
+      "ref": "opera/opera_rate_history",
+      "explicit": {
+        "data_origin": "official_original_object_catalog",
+        "measurement_method": "metadata_discovery_only",
+        "observation_kind": "observation",
+        "quantity": null,
+        "unit": null
+      },
+      "normalized": {
+        "numeric": false,
+        "quantity": null,
+        "unit_source": "not_applicable"
+      },
+      "old_test_requires_numeric": true
+    }
+  ],
+  "p6_missing": {
+    "inventory_public": [
+      "weather.opera.dbzh_discovery",
+      "weather.opera.rate_discovery",
+      "weather.opera.rate_history"
+    ],
+    "classification_public": [
+      "weather.opera.dbzh_discovery",
+      "weather.opera.rate_discovery",
+      "weather.opera.rate_history"
+    ],
+    "utility_providers": [
+      "opera"
+    ],
+    "orphan_internal": [
+      "opera/opera_dbzh_discovery",
+      "opera/opera_rate_discovery",
+      "opera/opera_rate_history"
+    ],
+    "orphan_public": [
+      "weather.opera.dbzh_discovery",
+      "weather.opera.rate_discovery",
+      "weather.opera.rate_history"
+    ]
+  },
+  "registry_current_defaults": {
+    "open_meteo": true,
+    "open_meteo_pollen": true,
+    "rainviewer": true,
+    "dwd": true,
+    "nasa_gibs": true,
+    "eumetview": true,
+    "met_norway": true,
+    "noaa_nws": true,
+    "noaa_swpc": true,
+    "nasa_iss": true,
+    "nasa_moon": true,
+    "met_norway_astronomy": true,
+    "fmi": true,
+    "smhi": true,
+    "eccc_geomet": true,
+    "jma": true,
+    "ecmwf_open_data": true,
+    "nhc_tropical_cyclones": true,
+    "noaa_tsunami": true,
+    "bmkg_tsunami": true,
+    "bom_tsunami": true,
+    "usgs_earthquakes": true,
+    "smithsonian_volcanoes": true,
+    "usgs_volcanoes": true,
+    "gdacs": true,
+    "glofas": true,
+    "usgs_seismic_events": true,
+    "bbk_mowas": true,
+    "bbk_police": true,
+    "aviation_weather": true,
+    "nina_flood": true,
+    "nina_katwarn": true,
+    "nina_biwapp": true,
+    "gbif_biodiversity": true,
+    "fmi_lightning": true,
+    "eumetsat_mtg_li": true,
+    "noaa_goes_glm": true,
+    "eccc_lightning": true,
+    "opera": true
+  },
+  "provider_time_counterprobes": [
+    {
+      "field": "data_time",
+      "input": "2026-01-01T10:00:00Z",
+      "iso": "2026-01-01T10:00:00Z",
+      "role": "observed_at",
+      "status": "normalized",
+      "reason": null
+    },
+    {
+      "field": "data_time",
+      "input": "2026-01-01T12:00:00+02:00",
+      "iso": "2026-01-01T10:00:00Z",
+      "role": "observed_at",
+      "status": "normalized",
+      "reason": null
+    },
+    {
+      "field": "data_time",
+      "input": "2026-01-01T10:00:00",
+      "iso": null,
+      "role": "observed_at",
+      "status": "rejected",
+      "reason": "invalid_timestamp"
+    },
+    {
+      "field": "data_time",
+      "input": "broken",
+      "iso": null,
+      "role": "observed_at",
+      "status": "rejected",
+      "reason": "invalid_timestamp"
+    },
+    {
+      "field": "data_time",
+      "input": null,
+      "iso": null,
+      "role": "observed_at",
+      "status": "unknown",
+      "reason": "missing_source_time"
+    },
+    {
+      "field": "valid_time",
+      "input": "2026-01-01T10:00:00Z",
+      "iso": "2026-01-01T10:00:00Z",
+      "role": "valid_at",
+      "status": "normalized",
+      "reason": null
+    },
+    {
+      "field": "valid_time",
+      "input": "2026-01-01T12:00:00+02:00",
+      "iso": "2026-01-01T10:00:00Z",
+      "role": "valid_at",
+      "status": "normalized",
+      "reason": null
+    },
+    {
+      "field": "valid_time",
+      "input": "2026-01-01T10:00:00",
+      "iso": null,
+      "role": "valid_at",
+      "status": "rejected",
+      "reason": "invalid_timestamp"
+    },
+    {
+      "field": "valid_time",
+      "input": "broken",
+      "iso": null,
+      "role": "valid_at",
+      "status": "rejected",
+      "reason": "invalid_timestamp"
+    },
+    {
+      "field": "valid_time",
+      "input": null,
+      "iso": null,
+      "role": "valid_at",
+      "status": "unknown",
+      "reason": "missing_source_time"
+    }
+  ],
+  "export_counterprobe": {
+    "creator": "Christian Köhler",
+    "synthetic": true,
+    "real_git_export": false,
+    "repair_authorized": false,
+    "cases": [
+      {
+        "capability": "weather.radar.precipitation",
+        "displayed": "206",
+        "unregistered": false,
+        "exported": "206",
+        "calls": 1,
+        "statuses": [
+          "Git-Status wird geprüft …",
+          "Nach Git exportiert · synthetic/trace.json"
+        ],
+        "trace_unchanged": true
+      },
+      {
+        "capability": "weather.radar.precipitation",
+        "displayed": "206",
+        "unregistered": false,
+        "exported": "206",
+        "calls": 1,
+        "statuses": [
+          "Git-Status wird geprüft …",
+          "Nach Git exportiert · synthetic/trace.json"
+        ],
+        "trace_unchanged": true
+      },
+      {
+        "capability": "weather.radar.precipitation",
+        "displayed": "206",
+        "unregistered": false,
+        "exported": "206",
+        "calls": 1,
+        "statuses": [
+          "Git-Status wird geprüft …",
+          "Nach Git exportiert · synthetic/trace.json"
+        ],
+        "trace_unchanged": true
+      },
+      {
+        "capability": "weather.unknown.test",
+        "displayed": "NEU",
+        "unregistered": true,
+        "exported": "NEU",
+        "calls": 1,
+        "statuses": [
+          "Git-Status wird geprüft …",
+          "Nach Git exportiert · synthetic/trace.json"
+        ],
+        "trace_unchanged": true
+      },
+      {
+        "capability": "weather.unknown.test",
+        "displayed": null,
+        "unregistered": false,
+        "exported": null,
+        "calls": 1,
+        "statuses": [
+          "Git-Status wird geprüft …",
+          "Nach Git exportiert · synthetic/trace.json"
+        ],
+        "trace_unchanged": true
+      },
+      {
+        "capability": "weather.radar.precipitation",
+        "displayed": "206",
+        "unregistered": false,
+        "exported": null,
+        "calls": 0,
+        "statuses": [
+          "Nicht exportiert: manuelle Auswahl weather.satellite.visible stimmt nicht mit dem aktuellen Trace weather.radar.precipitation überein. Erst „Resolve testen“ ausführen."
+        ],
+        "trace_unchanged": true
+      }
+    ],
+    "header": [
+      {
+        "trace": "current",
+        "label": "✓ Export2Git",
+        "highlighted": true
+      },
+      {
+        "trace": "different",
+        "label": "Export2Git",
+        "highlighted": false
+      }
+    ]
+  },
+  "source_hashes": {
+    "custom_components/weather_router/consumer_capability_map.json": "906a81ded1b31cb3c2117961521530b4fc074c55adb87dd754bf25451bd0171f",
+    "contracts/consumer_v1/capability-map.draft.json": "1d4f60d918e937322e624edab08b30449c0d4d5cfb3d248d77895c96f58f1081",
+    "custom_components/weather_router/providers/registry.json": "531a078845e9a6cbc1e06c6697264dd5f66b5f20196266b52e72fd87798e92c1",
+    "custom_components/weather_router/time_normalization.py": "cdc5a474b0ca753688e4bbde99d3fe6c243363417b009e618396202f87e81baf"
+  }
+}

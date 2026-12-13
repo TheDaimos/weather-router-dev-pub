@@ -6,6 +6,7 @@ import importlib.util
 import json
 from pathlib import Path
 import unittest
+from wr_public_version_contract import assert_current_version_surfaces
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -209,8 +210,10 @@ class P3TornadoImplementationTest(unittest.TestCase):
             self.assertIn(marker, self.diagnostic_source)
 
     def test_runtime_version_is_bumped(self) -> None:
-        self.assertRegex(self.const_source, r'DEV_BUILD_VERSION: Final = "0\.10\.\d+"')
-        self.assertRegex(self.const_source, r'DEV_LOADER_REV: Final = "0\.10-loader-\d+"')
+        component = ROOT / "custom_components/weather_router"
+        build, generation = assert_current_version_surfaces(self, self.const_source,
+            (component / "frontend/weather-router-lab.js").read_text(encoding="utf-8"),
+            (component / "frontend/weather-router-lab-dev-loader.js").read_text(encoding="utf-8"))
 
     def test_no_provider_priority_or_confirmed_tornado_promotion(self) -> None:
         raw = (

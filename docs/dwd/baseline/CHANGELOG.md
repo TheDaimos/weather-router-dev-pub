@@ -17,3 +17,10 @@
 bestehender Tests/Verträge/Workflows unverändert. Keine Produktversionsänderung,
 Migration, Installation, Änderung von main/Tags/Releases oder privater Quellimport.
 Stufe 2 und DWD 2a.2 bleiben gesperrt/zurückgestellt.
+
+## 13.12.2026 – kontrollierte Stufe 2A und Untersuchung 2B
+
+- Bestätigten Übergabestand e06cac6 zusätzlich gesichert und aus Bundle/ZIP/LFS wiederhergestellt; überprüftes externes Betreiberpaket vorbereitet, physische Kopie offen.
+- 33 Versionsidentitäten über Manifest-/Backend-/Lab-/Loaderkonsistenz repariert, 21 einzelne eingefrorene Testdateiausnahmen; Runtime und Verträge unverändert.
+- 11 negative Versions-/Ausnahmeprüfungen und 10 fachliche Gegenproben ergänzt.
+- Sämtliche 74 offenen Identitäten und 14 Map-Pfade untersucht; R1..R8 zur gesonderten Freigabe vorgelegt. Öffentliche CI und finaler Code-Commitnachweis folgen im Abschlussbericht.

@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import unittest
+from wr_public_version_contract import assert_current_version_surfaces
 
 ROOT = Path(__file__).resolve().parents[1]
 DESIGN_PATH = ROOT / "docs" / "p4_tsunami_intent_design.v1.json"
@@ -214,18 +215,12 @@ class P4TsunamiStaticAcceptanceTest(unittest.TestCase):
             self.assertNotIn(forbidden, runtime)
 
     def test_backend_lab_loader_are_synchronized(self):
-        build = re.search(r'DEV_BUILD_VERSION: Final = "([^"]+)"', self.const)
-        loader_rev = re.search(r'DEV_LOADER_REV: Final = "([^"]+)"', self.const)
-        lab_build = re.search(r'WR_LAB_BUILD_VERSION = "([^"]+)"', self.lab)
-        loader_build = re.search(r'WR_LAB_BUILD_VERSION = "([^"]+)"', self.loader)
-        loader_frontend_rev = re.search(r'LOADER_REV = "([^"]+)"', self.loader)
-        for match in (build, loader_rev, lab_build, loader_build, loader_frontend_rev):
-            self.assertIsNotNone(match)
-        self.assertEqual(build.group(1), lab_build.group(1))
-        self.assertEqual(build.group(1), loader_build.group(1))
-        self.assertEqual(loader_rev.group(1), loader_frontend_rev.group(1))
-        self.assertGreaterEqual(int(build.group(1).rsplit(".", 1)[1]), 129)
-        self.assertGreaterEqual(int(loader_rev.group(1).rsplit("-", 1)[1]), 132)
+        component = ROOT / "custom_components/weather_router"
+        build, generation = assert_current_version_surfaces(self, self.const,
+            (component / "frontend/weather-router-lab.js").read_text(encoding="utf-8"),
+            (component / "frontend/weather-router-lab-dev-loader.js").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(build, (0, 10, 129))
+        self.assertGreaterEqual(generation, 132)
 
 
 if __name__ == "__main__":

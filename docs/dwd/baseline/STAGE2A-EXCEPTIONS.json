@@ -1,0 +1,334 @@
+{
+  "creator": "Christian Köhler",
+  "stage": "2A / S2-02",
+  "baseline": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+  "handoff": "e06cac62400f097ff6a85da6291f826aedcdfb96",
+  "runtime_repairs_authorized": false,
+  "exceptions": [
+    {
+      "path": "tests/wr_public_version_contract.py",
+      "original_git_blob": "5cfc275531e9c66faec6708c45e88aa83e3f8168",
+      "approved_git_blob": "eb8fecdf19b8666476848fe70d5255bb24e97217",
+      "approved_sha256": "91e78b3e5a1a05f0cf4e43cd2a97428eee57d837e3ae750efc1cffa2082000b3",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped",
+        "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact",
+        "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped",
+        "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact",
+        "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped",
+        "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime",
+        "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped",
+        "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact",
+        "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+        "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin",
+        "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions",
+        "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized",
+        "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+        "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+        "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized",
+        "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+        "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions",
+        "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized",
+        "test_p5_aviation_implementation.P5AviationImplementationTest.test_version_surfaces_are_010138_loader141",
+        "test_p5_aviation_provider_contact_diagnostics_hotfix.P5AviationProviderContactDiagnosticsHotfixTest.test_version_surfaces_are_010139_loader142",
+        "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_12_version_surfaces_are_010138_loader141",
+        "test_p5_bio_implementation.P5BioImplementationTest.test_version_synced_for_backend_and_lab",
+        "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_15_build_lab_loader_are_exactly_synchronized",
+        "test_p5_civil_implementation.P5CivilImplementationTest.test_version_surfaces_are_010140_loader143",
+        "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_12_version_surfaces_are_010140_loader143",
+        "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized",
+        "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized",
+        "test_p5_security_implementation.P5SecurityImplementationTest.test_version_surfaces_are_synchronized",
+        "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_12_all_build_surfaces_synchronized",
+        "test_p5_space_astronomy_phase_hotfix.P5SpaceAstronomyPhaseHotfixTest.test_version_surfaces_are_010137_loader140",
+        "test_p5_space_diagnostics_hotfix.P5SpaceDiagnosticsHotfixTest.test_build_surfaces_are_010136_loader139",
+        "test_p5_space_implementation.P5SpaceImplementationTest.test_build_lab_and_loader_are_version_synchronized",
+        "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_13_version_surfaces_are_synchronized"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py"
+    },
+    {
+      "path": "tests/test_p3_hail_implementation.py",
+      "original_git_blob": "f5ea7a9f9a141346f10e17cad78fa34954b42c01",
+      "approved_git_blob": "d8bbecf22e804e67e1fdb14f38148a9dc30bbc2a",
+      "approved_sha256": "47b862aa022e5636eb090df77f366c0c189ca892ae540cd0444ac845090068c4",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "90e847d99d01a9870a7aa0b1868556372290edca9b98cc2f44bbde740f6a9946"
+    },
+    {
+      "path": "tests/test_p3_hail_static_acceptance.py",
+      "original_git_blob": "7b25d5216400ef9f0e382da85dfbb134deb0d4c6",
+      "approved_git_blob": "fc7de45d748b2296c9d21147941804dbf06842ee",
+      "approved_sha256": "15379fcadd024f78fef32c88a518a8aaa34b2f410dcb2591c3e25fa68a67f7c3",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "a673592c4649e263c0cf4b460a04cdb794543fe945993094433fa8d64cb8b2d5"
+    },
+    {
+      "path": "tests/test_p3_supercell_implementation.py",
+      "original_git_blob": "7e7cff9ba763ffe51e250aede267664a4f7b545b",
+      "approved_git_blob": "ff5c5378922cd36dd7b7dc3992d38507a2cbbab0",
+      "approved_sha256": "36ba8392c94550bd028800fdb71487283f4d2134775d97d15e20754ed0b3d91a",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "84abc02a1cadf11d2a789ac1cd866322ae3995ef7cd2b3f2fb1f213c6901eb90"
+    },
+    {
+      "path": "tests/test_p3_supercell_static_acceptance.py",
+      "original_git_blob": "b777bc72fe76a6e9613c529cfe0347fe43dfabed",
+      "approved_git_blob": "276f93933d17a68a0b68e15b9191077b9997fdc6",
+      "approved_sha256": "54dd025838212f2d86669e737e8bee33ec9e5957f73645ddc9fb3997991cb1cd",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "7cb7341174890037945b4e603fb2f3fe70fac80deedfaf8a9f54e22e549fde70"
+    },
+    {
+      "path": "tests/test_p3_tornado_implementation.py",
+      "original_git_blob": "235e1f643bb130a81bef9d4d7a0d785bfc78f013",
+      "approved_git_blob": "96164e8a44a85a79138e487bfcd67ed92b8ca4ff",
+      "approved_sha256": "fe148fe3648b63fe92fa738cb7d63c434c6ffebd5a6ad9fd9d3360284589b03b",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "da3e4983723bb9da1feaeb15f3c56295500ff00d9ca20c3d76b876dfb2b857f7"
+    },
+    {
+      "path": "tests/test_p3_warn_implementation.py",
+      "original_git_blob": "09816abc447f2f15e68d4e548a4db7cb34d4f64b",
+      "approved_git_blob": "7fe15461a527d094e9de25d090930bad5c61ffaf",
+      "approved_sha256": "0728a988a28bcafe6b527bc1a5b299ed3e0edaade6290f5fc7c94de650f42022",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "6cc5ca1fefe9e2d1002c8d686887d97f1ba8b79a0c9ed09e8a4e2df41e0a1467"
+    },
+    {
+      "path": "tests/test_p3_windhaz_implementation.py",
+      "original_git_blob": "8887e56583c20775094299425d578b2834840572",
+      "approved_git_blob": "6119ac9dc26b491a320838534f0dc0bd368de6c1",
+      "approved_sha256": "12601a41ddc27f5df691d80186fa4764c2f14552d91b553753e8136b99dd0759",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "3b698921fb0e33ba1445f50057d6871fc96196523c064d9dbd38ab106617f149"
+    },
+    {
+      "path": "tests/test_p3_windhaz_static_acceptance.py",
+      "original_git_blob": "32635612ebaa8b3da1f28e959ba1b214ac916f04",
+      "approved_git_blob": "5db3cc7199fba5fa836f842e4039a1a51c406067",
+      "approved_sha256": "49f1f6dcaeaa1200ce4855e782b0106abd8c362ef4900be7d15ef44559b347f3",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "96fa7a2216896402b9bb1b78bf9827680b79186098e8a780e0ebbceb4cfbf211"
+    },
+    {
+      "path": "tests/test_p4_flood_implementation.py",
+      "original_git_blob": "ceed7035b172f2957893eab0cb1f768dc9fdf549",
+      "approved_git_blob": "74fc909c1f558f445e26477109291af78c0200ee",
+      "approved_sha256": "3a687ed4d016a9efc6cf44838f35efe67c641512832e3fd24a0481d5126dfb8a",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "ffe30152e91ad3516c3ddac245352a8f01c71c01d6ad6a1ab2e0e57dbd4029a8"
+    },
+    {
+      "path": "tests/test_p4_flood_static_acceptance.py",
+      "original_git_blob": "e36f44e1b3f7e767b5654334c895b2e10810bc6f",
+      "approved_git_blob": "fc6d87897e249963e105baa3b904f5c6d898b112",
+      "approved_sha256": "9dead672931e5f7295d75ceb203ce669042381a14d70f73c94f78f8e2e196b7b",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "dc3e37b3a38b5f20158706c389dc5fe7e4ccf7ab5eb7560c7b2d94b6577ebfdd"
+    },
+    {
+      "path": "tests/test_p4_quake_implementation.py",
+      "original_git_blob": "22b5d9fc3ca64ad25395147ce0129912e23e9c99",
+      "approved_git_blob": "e1f174c21e4e7a1ecefec33577775b023e970454",
+      "approved_sha256": "e5474ce9164a02bf857d08e48070ac1fefa4692002c8ffdd1a0eeb0d652c35bb",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "5be3b4e3c27dcaddcbbc2a16d8115a5af1b270ec524da15d75b4353bcc7f250d"
+    },
+    {
+      "path": "tests/test_p4_quake_static_acceptance.py",
+      "original_git_blob": "abb32b2b0be05af46e33d4879672eab55e61adf5",
+      "approved_git_blob": "83ce0b526c5a4a4ee02aa0e117cc3c5d8548195c",
+      "approved_sha256": "d4eeb7d705bcfcb28c43c9a998b2c7eba72cf57d53b89bf880139cd6e044281b",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "4cc84e3fc0a5bb7321e2aefa3af761915973d1b2168f0459c072ad1b6e2c9371"
+    },
+    {
+      "path": "tests/test_p4_tropical_implementation.py",
+      "original_git_blob": "0979ee1d5f6c9504f74c9364e581bbcdf80092a9",
+      "approved_git_blob": "5f8f1133dc4b9dda61d29a6ad090349df9310ec6",
+      "approved_sha256": "052365c61fdb0da64144947bb69dea81a9370012382b38ef24638be48af2c291",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "5c96f9b235ec79a2a0410ea234b9a95b29f4c2e2fa085c2cd3909d572aa7a009"
+    },
+    {
+      "path": "tests/test_p4_tropical_static_acceptance.py",
+      "original_git_blob": "303bf4ad4021466c3b5f4fe0826c7a3364a9f914",
+      "approved_git_blob": "df3f81205d6dd9ca493f210760779709049acac9",
+      "approved_sha256": "1998d595baee5a979e92433335829cc75b45f8e4c49d59b3db24086f23720cd4",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "796b3688041dbe6f14aa8176af8b6792fc0441aa0fa68d3be911537f841baa3e"
+    },
+    {
+      "path": "tests/test_p4_tsunami_implementation.py",
+      "original_git_blob": "b516f0566e05a4c8ad1e8e3bd514928db0b6c5a1",
+      "approved_git_blob": "a02d014c9850ae4e553b409ac25ed0fa3b1a5bf3",
+      "approved_sha256": "ebbebc42bf27b66e148e51a0ef3fcd31ce5f8d03ab63c00ffbcec19695b9cca6",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "73e851f870e80f3a8dd107521162945415b2ef4302025958196c9bafcf9013f4"
+    },
+    {
+      "path": "tests/test_p4_tsunami_static_acceptance.py",
+      "original_git_blob": "45d21ee4e790492ac981371b6bd387b8c45b7849",
+      "approved_git_blob": "4d248a6a8d6d6975fb5f3bedbd6dcb37c242400a",
+      "approved_sha256": "2671191a9e0febd554dca04002c0fdf6126be28e7eeb254ae5329736abde61e4",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "d313335fbf102b9d30119b779203d4fed300bc42b05fc9134a356df934555543"
+    },
+    {
+      "path": "tests/test_p4_volcano_implementation.py",
+      "original_git_blob": "9083c41768099c42b39c069407fdfec434f01c20",
+      "approved_git_blob": "a41345bf0b235631120729c271fb3ec95f45d628",
+      "approved_sha256": "881f99122b9600ed491076620daebea08f73667e76f6f3948b191a8709581630",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "c7038da82b2be3a631d81fd23fb9740d2f4cc3706e55e1b84a236c67d5a9cff3"
+    },
+    {
+      "path": "tests/test_p4_volcano_static_acceptance.py",
+      "original_git_blob": "5eafa680bdfbbc0b6fbdeb8bac7af841aced6613",
+      "approved_git_blob": "87e7271dab22bf90f967e9457dfc2aeb7216959c",
+      "approved_sha256": "467b95d00bc7d266c6ac1fded8fd7ca2c50181259b10fd8fe5bede73ed8fcbbd",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "fff4a1c7badde243ff98dab885dd9dee7909c3e54841deb75209f9286405e350"
+    },
+    {
+      "path": "tests/test_p5_pollen_implementation.py",
+      "original_git_blob": "19860d1df8bf9d424f2db57468388d8d4c3289ca",
+      "approved_git_blob": "f9f58db2e7d0d92f85dc8067f8465e55ae8f9737",
+      "approved_sha256": "f6bafce41c82e2a5aec17ad57208b3aab18ce6b7341ee7abe60463d3b6d56216",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "87980552fd0644d88d7faf98d990a163947644486cd8b977087110d429f4c1bd"
+    },
+    {
+      "path": "tests/test_p5_pollen_static_acceptance.py",
+      "original_git_blob": "2a85672fd5ae79b061f52302a920bbc3cc6f0633",
+      "approved_git_blob": "52342ec8ee6411ded104b362844cdda466451878",
+      "approved_sha256": "aea45771b5947da4669b5bb83c9cebf5a3d09de46c57830331b0c99c837ff8ae",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, 13.12.2026, WR-DWD-BASELINE-01 Stufe 2A / S2-02",
+      "reason": "Nur manifestbasierte Versions- und Loaderidentitätsprüfung; Runtime, Verträge und fachliche Assertions unverändert.",
+      "replaces_problem_ids": [
+        "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized"
+      ],
+      "countertests": "tests/test_dwd_baseline_versions.py; tests/test_dwd_baseline_preservation.py",
+      "non_version_ast_sha256": "d84c1a1662d254ad72f03c7de3bc2591a000363b8624ef610a3f219c9ba713c0"
+    }
+  ]
+}

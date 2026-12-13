@@ -1,0 +1,3064 @@
+{
+  "creator": "Christian Köhler",
+  "basis": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+  "handoff": "e06cac62400f097ff6a85da6291f826aedcdfb96",
+  "resolved_version_ids": 33,
+  "remaining_ids": 74,
+  "new_python_problem_ids": [],
+  "groups": {
+    "R2-CATALOG-COUNTS": 23,
+    "R1-MAP-14": 27,
+    "R3-PROVIDER-DEFAULTS": 14,
+    "R4-GVP-USER-AGENT": 2,
+    "R5-AURORA-TIME": 2,
+    "R2-P6-INVENTORIES": 4,
+    "R6-PHYSICAL-PILOT": 1,
+    "R7-EXPORT-BUTTON": 1
+  },
+  "items": [
+    {
+      "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_every_internal_capability_has_coverage_semantics",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_coverage_semantics.py",
+          "line": 53,
+          "function": "test_every_internal_capability_has_coverage_semantics"
+        }
+      ],
+      "source_file": "tests/test_coverage_semantics.py",
+      "method_line": 32,
+      "method_ast_sha256": "d4a64008ad2efa8f305030a40ddeae9cd18e0f9e5a9b7d129d81961a9161198d",
+      "assertions": [
+        {
+          "line": 36,
+          "source": "self.assertEqual(\n            contract[\"schema\"],\n            \"weather_router.consumer.capability_coverage_semantics.v1\",\n        )"
+        },
+        {
+          "line": 40,
+          "source": "self.assertEqual(set(assignments), set(providers))"
+        },
+        {
+          "line": 53,
+          "source": "self.assertEqual(count, 280)"
+        },
+        {
+          "line": 44,
+          "source": "self.assertEqual(set(assignments[provider_id]), set(capabilities), provider_id)"
+        },
+        {
+          "line": 47,
+          "source": "self.assertIn(item[\"coverage_scope\"], contract[\"coverage_scopes\"])"
+        },
+        {
+          "line": 48,
+          "source": "self.assertIn(item[\"coverage_evidence\"], contract[\"coverage_evidence\"])"
+        },
+        {
+          "line": 49,
+          "source": "self.assertIn(item[\"routing_authority\"], contract[\"routing_authorities\"])"
+        },
+        {
+          "line": 50,
+          "source": "self.assertIn(item[\"coordinate_space\"], contract[\"coordinate_spaces\"])"
+        },
+        {
+          "line": 51,
+          "source": "self.assertIs(item[\"endpoint_reachability_is_coverage\"], False)"
+        }
+      ]
+    },
+    {
+      "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_coverage_semantics.py",
+          "line": 30,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "source_file": "tests/test_coverage_semantics.py",
+      "method_line": 29,
+      "method_ast_sha256": "d0d38ecb4218932e2bfada5375233da76a2dd63d2429cceb9c85f60e2f30b5b2",
+      "assertions": [
+        {
+          "line": 30,
+          "source": "self.assertEqual(self.payload, self.contract)"
+        }
+      ]
+    },
+    {
+      "id": "test_observation_semantics.ObservationSemanticsContractTest.test_every_internal_capability_has_observation_kind",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_observation_semantics.py",
+          "line": 58,
+          "function": "test_every_internal_capability_has_observation_kind"
+        }
+      ],
+      "source_file": "tests/test_observation_semantics.py",
+      "method_line": 39,
+      "method_ast_sha256": "4601bb2914c5b125a7406c1f25e847f30d249a85c37a0cfcf75dffb1f3516caf",
+      "assertions": [
+        {
+          "line": 43,
+          "source": "self.assertEqual(\n            contract[\"schema\"],\n            \"weather_router.consumer.capability_observation_semantics.v1\",\n        )"
+        },
+        {
+          "line": 47,
+          "source": "self.assertEqual(set(contract[\"allowed_observation_kinds\"]), EXPECTED_KINDS)"
+        },
+        {
+          "line": 48,
+          "source": "self.assertEqual(set(assignments), set(providers))"
+        },
+        {
+          "line": 58,
+          "source": "self.assertEqual(count, 280)"
+        },
+        {
+          "line": 52,
+          "source": "self.assertEqual(set(assignments[provider_id]), set(capabilities), provider_id)"
+        },
+        {
+          "line": 55,
+          "source": "self.assertIn(kind, EXPECTED_KINDS, f\"{provider_id}/{capability_id}\")"
+        },
+        {
+          "line": 56,
+          "source": "self.assertNotEqual(kind, \"unspecified\")"
+        }
+      ]
+    },
+    {
+      "id": "test_observation_semantics.ObservationSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_observation_semantics.py",
+          "line": 37,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "source_file": "tests/test_observation_semantics.py",
+      "method_line": 36,
+      "method_ast_sha256": "d0d38ecb4218932e2bfada5375233da76a2dd63d2429cceb9c85f60e2f30b5b2",
+      "assertions": [
+        {
+          "line": 37,
+          "source": "self.assertEqual(self.payload, self.contract)"
+        }
+      ]
+    },
+    {
+      "id": "test_p2_snow_implementation.P2SnowImplementationTest.test_runtime_map_equals_contract_mirror",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p2_snow_implementation.py",
+          "line": 61,
+          "function": "test_runtime_map_equals_contract_mirror"
+        }
+      ],
+      "source_file": "tests/test_p2_snow_implementation.py",
+      "method_line": 60,
+      "method_ast_sha256": "dabc572e37c90ea50db7f1874d2e8516cacb0c75d74a0150bb272651e0965cda",
+      "assertions": [
+        {
+          "line": 61,
+          "source": "self.assertEqual(self.mapping, self.mirror)"
+        }
+      ]
+    },
+    {
+      "id": "test_p2_uv_implementation.P2UvImplementationTest.test_runtime_and_contract_maps_match",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p2_uv_implementation.py",
+          "line": 48,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "source_file": "tests/test_p2_uv_implementation.py",
+      "method_line": 47,
+      "method_ast_sha256": "10a324bf1d16a960a6cb7db857587e79222ef7fbc1e28b65962e7dd1bae43d57",
+      "assertions": [
+        {
+          "line": 48,
+          "source": "self.assertEqual(self.mapping, self.contract)"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_hail_implementation.P3HailImplementationTest.test_public_contract_count_and_candidate_set_remain_unchanged",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_hail_implementation.py",
+          "line": 60,
+          "function": "test_public_contract_count_and_candidate_set_remain_unchanged"
+        }
+      ],
+      "source_file": "tests/test_p3_hail_implementation.py",
+      "method_line": 59,
+      "method_ast_sha256": "3811e4cf954bc65a549e415dea2caf1c892399d3b49b99a248fa41f511e9543f",
+      "assertions": [
+        {
+          "line": 60,
+          "source": "self.assertEqual(self.mapping, self.contract)"
+        },
+        {
+          "line": 61,
+          "source": "self.assertGreaterEqual(len(self.mapping[\"public_capabilities\"]), 226)"
+        },
+        {
+          "line": 62,
+          "source": "self.assertFalse(\n            any(\"hail\" in item.casefold() for item in self.mapping[\"public_capabilities\"])\n        )"
+        },
+        {
+          "line": 70,
+          "source": "self.assertEqual(\n            actual,\n            [\n                \"dwd/official_weather_warnings\",\n                \"noaa_nws/official_weather_alerts\",\n            ],\n        )"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_design_and_runtime_keep_public_contract_unchanged",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_hail_static_acceptance.py",
+          "line": 78,
+          "function": "test_design_and_runtime_keep_public_contract_unchanged"
+        }
+      ],
+      "source_file": "tests/test_p3_hail_static_acceptance.py",
+      "method_line": 77,
+      "method_ast_sha256": "732cf25f4e9023785d715046fe36aa24e2f10394ba3869ae1e269308d4a089eb",
+      "assertions": [
+        {
+          "line": 78,
+          "source": "self.assertEqual(self.mapping, self.contract_mapping)"
+        },
+        {
+          "line": 79,
+          "source": "self.assertGreaterEqual(len(self.mapping[\"public_capabilities\"]), 226)"
+        },
+        {
+          "line": 80,
+          "source": "self.assertEqual(self.design[\"public_capabilities_added\"], 0)"
+        },
+        {
+          "line": 81,
+          "source": "self.assertEqual(\n            self.mapping[\"public_capabilities\"][\"weather.warning.official\"][\"strategy\"],\n            \"aggregate\",\n        )"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p3_lightning_implementation.P3LightningImplementationTest.test_runtime_and_contract_maps_match",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_lightning_implementation.py",
+          "line": 46,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "source_file": "tests/test_p3_lightning_implementation.py",
+      "method_line": 45,
+      "method_ast_sha256": "10a324bf1d16a960a6cb7db857587e79222ef7fbc1e28b65962e7dd1bae43d57",
+      "assertions": [
+        {
+          "line": 46,
+          "source": "self.assertEqual(self.mapping, self.contract)"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_supercell_implementation.P3SupercellImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_supercell_implementation.py",
+          "line": 76,
+          "function": "test_public_contract_and_warning_candidates_remain_unchanged"
+        }
+      ],
+      "source_file": "tests/test_p3_supercell_implementation.py",
+      "method_line": 75,
+      "method_ast_sha256": "68c8dd60ac022b82b59a257e29b2aacee0f4bbd79fa10e3468a955710d7e7bf8",
+      "assertions": [
+        {
+          "line": 76,
+          "source": "self.assertEqual(self.mapping, self.contract)"
+        },
+        {
+          "line": 77,
+          "source": "self.assertGreaterEqual(len(self.mapping[\"public_capabilities\"]), 226)"
+        },
+        {
+          "line": 83,
+          "source": "self.assertEqual(\n            actual,\n            [\n                \"dwd/official_weather_warnings\",\n                \"noaa_nws/official_weather_alerts\",\n            ],\n        )"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_supercell_static_acceptance.py",
+          "line": 78,
+          "function": "test_public_contract_and_candidate_set_are_unchanged"
+        }
+      ],
+      "source_file": "tests/test_p3_supercell_static_acceptance.py",
+      "method_line": 77,
+      "method_ast_sha256": "ca7fe623ddd65a1d51d685969c422f778cdf6fe81dc4bdd0d5fc1340ccfcb989",
+      "assertions": [
+        {
+          "line": 78,
+          "source": "self.assertEqual(self.mapping, self.contract_mapping)"
+        },
+        {
+          "line": 79,
+          "source": "self.assertGreaterEqual(len(self.mapping[\"public_capabilities\"]), 226)"
+        },
+        {
+          "line": 80,
+          "source": "self.assertEqual(self.design[\"public_capabilities_added\"], 0)"
+        },
+        {
+          "line": 82,
+          "source": "self.assertEqual(warning[\"strategy\"], \"aggregate\")"
+        },
+        {
+          "line": 83,
+          "source": "self.assertIn(\"supercell\", warning[\"hazard_types\"])"
+        },
+        {
+          "line": 89,
+          "source": "self.assertEqual(\n            actual,\n            [\"dwd/official_weather_warnings\", \"noaa_nws/official_weather_alerts\"],\n        )"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p3_thunder_implementation.P3ThunderImplementationTest.test_runtime_and_contract_maps_match",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_thunder_implementation.py",
+          "line": 50,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "source_file": "tests/test_p3_thunder_implementation.py",
+      "method_line": 49,
+      "method_ast_sha256": "10a324bf1d16a960a6cb7db857587e79222ef7fbc1e28b65962e7dd1bae43d57",
+      "assertions": [
+        {
+          "line": 50,
+          "source": "self.assertEqual(self.mapping, self.contract)"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_tornado_implementation.P3TornadoImplementationTest.test_public_contract_count_and_map_remain_unchanged",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_tornado_implementation.py",
+          "line": 50,
+          "function": "test_public_contract_count_and_map_remain_unchanged"
+        }
+      ],
+      "source_file": "tests/test_p3_tornado_implementation.py",
+      "method_line": 49,
+      "method_ast_sha256": "af7be1e43ad7bdd613560028a9208919c35013bc3b66b2f8e660ba8c03dae9ff",
+      "assertions": [
+        {
+          "line": 50,
+          "source": "self.assertEqual(self.mapping, self.contract)"
+        },
+        {
+          "line": 51,
+          "source": "self.assertGreaterEqual(len(self.mapping[\"public_capabilities\"]), 226)"
+        },
+        {
+          "line": 52,
+          "source": "self.assertNotIn(\"weather.tornado\", self.mapping[\"public_capabilities\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p3_warn_implementation.P3WarnImplementationTest.test_runtime_and_contract_maps_stay_identical",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_warn_implementation.py",
+          "line": 61,
+          "function": "test_runtime_and_contract_maps_stay_identical"
+        }
+      ],
+      "source_file": "tests/test_p3_warn_implementation.py",
+      "method_line": 60,
+      "method_ast_sha256": "d6a6616e4a399826df85b9208fc4d8728dd1c58636c8292328eea85a6146c4cf",
+      "assertions": [
+        {
+          "line": 61,
+          "source": "self.assertEqual(self.mapping, self.contract)"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_windhaz_implementation.py",
+          "line": 76,
+          "function": "test_public_contract_and_warning_candidates_remain_unchanged"
+        }
+      ],
+      "source_file": "tests/test_p3_windhaz_implementation.py",
+      "method_line": 75,
+      "method_ast_sha256": "68c8dd60ac022b82b59a257e29b2aacee0f4bbd79fa10e3468a955710d7e7bf8",
+      "assertions": [
+        {
+          "line": 76,
+          "source": "self.assertEqual(self.mapping, self.contract)"
+        },
+        {
+          "line": 77,
+          "source": "self.assertGreaterEqual(len(self.mapping[\"public_capabilities\"]), 226)"
+        },
+        {
+          "line": 83,
+          "source": "self.assertEqual(\n            actual,\n            [\n                \"dwd/official_weather_warnings\",\n                \"noaa_nws/official_weather_alerts\",\n            ],\n        )"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_windhaz_static_acceptance.py",
+          "line": 78,
+          "function": "test_public_contract_and_candidate_set_are_unchanged"
+        }
+      ],
+      "source_file": "tests/test_p3_windhaz_static_acceptance.py",
+      "method_line": 77,
+      "method_ast_sha256": "d4ee6ae595882bdcf7ec910575397f9a65c454185475582c61fe309ea09944c9",
+      "assertions": [
+        {
+          "line": 78,
+          "source": "self.assertEqual(self.mapping, self.contract_mapping)"
+        },
+        {
+          "line": 79,
+          "source": "self.assertGreaterEqual(len(self.mapping[\"public_capabilities\"]), 226)"
+        },
+        {
+          "line": 80,
+          "source": "self.assertEqual(self.design[\"public_capabilities_added\"], 0)"
+        },
+        {
+          "line": 82,
+          "source": "self.assertEqual(warning[\"strategy\"], \"aggregate\")"
+        },
+        {
+          "line": 88,
+          "source": "self.assertEqual(\n            actual,\n            [\"dwd/official_weather_warnings\", \"noaa_nws/official_weather_alerts\"],\n        )"
+        }
+      ]
+    },
+    {
+      "id": "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_glofas_is_opt_in",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_flood_inventory.py",
+          "line": 135,
+          "function": "test_glofas_is_opt_in"
+        }
+      ],
+      "source_file": "tests/test_p4_flood_inventory.py",
+      "method_line": 133,
+      "method_ast_sha256": "b7a87e5e65e4739eefb8d6b0fa307684b8765d478c6cffc92ce65db6f14841fa",
+      "assertions": [
+        {
+          "line": 135,
+          "source": "self.assertFalse(entry[\"default_enabled\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_nina_is_official_warning_and_opt_in",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_flood_inventory.py",
+          "line": 110,
+          "function": "test_nina_is_official_warning_and_opt_in"
+        }
+      ],
+      "source_file": "tests/test_p4_flood_inventory.py",
+      "method_line": 106,
+      "method_ast_sha256": "bf347c675e4fad0318d70e571965032d844f91725ad76c191ceb7afb907f5801",
+      "assertions": [
+        {
+          "line": 107,
+          "source": "self.assertIn('source_class = \"official_warning\"', self.nina)"
+        },
+        {
+          "line": 108,
+          "source": "self.assertIn('coverage = \"Deutschland\"', self.nina)"
+        },
+        {
+          "line": 110,
+          "source": "self.assertFalse(entry[\"default_enabled\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_id_was_added",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_flood_static_acceptance.py",
+          "line": 89,
+          "function": "test_public_map_is_synchronized_and_no_new_id_was_added"
+        }
+      ],
+      "source_file": "tests/test_p4_flood_static_acceptance.py",
+      "method_line": 88,
+      "method_ast_sha256": "d5c0b18f6e666c9e6e8e6b31e30a4bf8525569ec86033e459437d0c9f76b4fb7",
+      "assertions": [
+        {
+          "line": 89,
+          "source": "self.assertEqual(self.mapping, self.contract_mapping)"
+        },
+        {
+          "line": 90,
+          "source": "self.assertGreaterEqual(len(self.mapping[\"public_capabilities\"]), 226)"
+        },
+        {
+          "line": 91,
+          "source": "self.assertEqual(self.design[\"public_capabilities_added\"], 0)"
+        }
+      ]
+    },
+    {
+      "id": "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions",
+      "historical_result": "error",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p4_quake_inventory.P4QuakeInventoryContractTest.test_provider_defaults_are_inventory_truth",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_quake_inventory.py",
+          "line": 118,
+          "function": "test_provider_defaults_are_inventory_truth"
+        }
+      ],
+      "source_file": "tests/test_p4_quake_inventory.py",
+      "method_line": 115,
+      "method_ast_sha256": "467e939e89ffc53244f5de709659c4f6dbce97160468f5f4cb5b4771cc0b9d2c",
+      "assertions": [
+        {
+          "line": 117,
+          "source": "self.assertTrue(entries[\"usgs_earthquakes\"][\"default_enabled\"])"
+        },
+        {
+          "line": 118,
+          "source": "self.assertFalse(entries[\"usgs_seismic_events\"][\"default_enabled\"])"
+        },
+        {
+          "line": 119,
+          "source": "self.assertFalse(entries[\"gdacs\"][\"default_enabled\"])"
+        },
+        {
+          "line": 120,
+          "source": "self.assertTrue(entries[\"bmkg_tsunami\"][\"default_enabled\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized",
+      "historical_result": "error",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p4_tropical_inventory.P4TropicalInventoryContractTest.test_gdacs_tc_is_disaster_awareness_not_primary_authority",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_tropical_inventory.py",
+          "line": 104,
+          "function": "test_gdacs_tc_is_disaster_awareness_not_primary_authority"
+        }
+      ],
+      "source_file": "tests/test_p4_tropical_inventory.py",
+      "method_line": 98,
+      "method_ast_sha256": "a5405ff1cc975d9c0e80c5288da31846657bb6b5c122de144acf415d0c529e59",
+      "assertions": [
+        {
+          "line": 99,
+          "source": "self.assertIn('\"TC\": \"tropical_cyclone\"', self.gdacs)"
+        },
+        {
+          "line": 101,
+          "source": "self.assertTrue(path[\"aggregator\"])"
+        },
+        {
+          "line": 102,
+          "source": "self.assertFalse(path[\"primary_warning_authority\"])"
+        },
+        {
+          "line": 104,
+          "source": "self.assertFalse(entry[\"default_enabled\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_public_id_exists",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_tropical_static_acceptance.py",
+          "line": 88,
+          "function": "test_public_map_is_synchronized_and_no_new_public_id_exists"
+        }
+      ],
+      "source_file": "tests/test_p4_tropical_static_acceptance.py",
+      "method_line": 87,
+      "method_ast_sha256": "d7c92c492db8d09bb6eeb20f61b1051caa4b202e52c45da788d3d1403508ddeb",
+      "assertions": [
+        {
+          "line": 88,
+          "source": "self.assertEqual(self.mapping, self.contract_mapping)"
+        },
+        {
+          "line": 89,
+          "source": "self.assertGreaterEqual(len(self.mapping[\"public_capabilities\"]), 226)"
+        },
+        {
+          "line": 90,
+          "source": "self.assertEqual(self.design[\"public_capabilities_added\"], 0)"
+        }
+      ]
+    },
+    {
+      "id": "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized",
+      "historical_result": "error",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_public_map_is_synchronized_and_count_stays_226",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_tsunami_static_acceptance.py",
+          "line": 86,
+          "function": "test_public_map_is_synchronized_and_count_stays_226"
+        }
+      ],
+      "source_file": "tests/test_p4_tsunami_static_acceptance.py",
+      "method_line": 85,
+      "method_ast_sha256": "cbf77c4b26d87b537399d998a82e26cb8e6d96e07f48f5071b7d77f8c3edd0e5",
+      "assertions": [
+        {
+          "line": 86,
+          "source": "self.assertEqual(self.mapping, self.contract_mapping)"
+        },
+        {
+          "line": 87,
+          "source": "self.assertGreaterEqual(len(self.mapping[\"public_capabilities\"]), 226)"
+        },
+        {
+          "line": 88,
+          "source": "self.assertEqual(self.design[\"public_capabilities_added\"], 0)"
+        }
+      ]
+    },
+    {
+      "id": "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_provider_roles",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R4-GVP-USER-AGENT",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_volcano_implementation.py",
+          "line": 68,
+          "function": "test_provider_roles"
+        }
+      ],
+      "source_file": "tests/test_p4_volcano_implementation.py",
+      "method_line": 60,
+      "method_ast_sha256": "ad1dd0aae9eedbb961bc4043aab667873284d8ce7cc069da4d7976f0c42a0fd7",
+      "assertions": [
+        {
+          "line": 61,
+          "source": "self.assertIn('\"weekly_volcanic_activity_report_event\"', self.gvp)"
+        },
+        {
+          "line": 62,
+          "source": "self.assertIn('\"official_volcano_status_event\"', self.hans)"
+        },
+        {
+          "line": 63,
+          "source": "self.assertIn('\"disaster_awareness_volcanic_event\"', self.gdacs)"
+        },
+        {
+          "line": 64,
+          "source": "self.assertIn('\"seismic_catalog_volcanic_event\"', self.seismic)"
+        },
+        {
+          "line": 65,
+          "source": "self.assertIn(\"wr-0.10.132-gvp-http-identification-1\", self.gvp)"
+        },
+        {
+          "line": 68,
+          "source": "self.assertIn(\n            '\"User-Agent\": \"WeatherRouter/0.10 (+https://github.com/TheDaimos/weather-router-dev-pub)\"',\n            self.gvp,\n        )"
+        },
+        {
+          "line": 72,
+          "source": "self.assertNotIn('\"volcano_semantics\"', self.aviation)"
+        },
+        {
+          "line": 67,
+          "source": "self.assertIn(\"wr-0.10.131-volcano-semantics-1\", source)"
+        }
+      ]
+    },
+    {
+      "id": "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions",
+      "historical_result": "error",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_gvp_is_weekly_report_role_only",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R4-GVP-USER-AGENT",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_volcano_static_acceptance.py",
+          "line": 105,
+          "function": "test_gvp_is_weekly_report_role_only"
+        }
+      ],
+      "source_file": "tests/test_p4_volcano_static_acceptance.py",
+      "method_line": 103,
+      "method_ast_sha256": "66af333ab78c5068e962a763550ee828286ce98f0803e5a7a1f2ae3029a946e0",
+      "assertions": [
+        {
+          "line": 104,
+          "source": "self.assertIn('wr-0.10.132-gvp-http-identification-1', self.gvp)"
+        },
+        {
+          "line": 105,
+          "source": "self.assertIn(\n            '\"User-Agent\": \"WeatherRouter/0.10 (+https://github.com/TheDaimos/weather-router-dev-pub)\"',\n            self.gvp,\n        )"
+        },
+        {
+          "line": 109,
+          "source": "self.assertIn('\"weekly_volcanic_activity_report_event\"', self.gvp)"
+        },
+        {
+          "line": 110,
+          "source": "self.assertIn(\"report_type=kind\", self.gvp)"
+        },
+        {
+          "line": 111,
+          "source": "self.assertIn(\"report_categories=categories\", self.gvp)"
+        },
+        {
+          "line": 112,
+          "source": "self.assertNotIn('\"official_volcano_status_event\"', self.gvp)"
+        },
+        {
+          "line": 113,
+          "source": "self.assertNotIn('\"disaster_awareness_volcanic_event\"', self.gvp)"
+        },
+        {
+          "line": 114,
+          "source": "self.assertNotIn('\"seismic_catalog_volcanic_event\"', self.gvp)"
+        }
+      ]
+    },
+    {
+      "id": "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized",
+      "historical_result": "error",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_aviation_implementation.P5AviationImplementationTest.test_public_catalog_remains_227_with_three_aviation_ids",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_implementation.py",
+          "line": 60,
+          "function": "test_public_catalog_remains_227_with_three_aviation_ids"
+        }
+      ],
+      "source_file": "tests/test_p5_aviation_implementation.py",
+      "method_line": 59,
+      "method_ast_sha256": "d70841f3fee389151d6564585e82157780d9240af3398bcdf73e4e000b709ffc",
+      "assertions": [
+        {
+          "line": 60,
+          "source": "self.assertEqual(len(MAPPING[\"public_capabilities\"]), 227)"
+        },
+        {
+          "line": 65,
+          "source": "self.assertEqual(\n            ids,\n            [\n                \"aviation.airmet.us\",\n                \"aviation.gairmet.us\",\n                \"aviation.sigmet.international\",\n            ],\n        )"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_aviation_implementation.P5AviationImplementationTest.test_version_surfaces_are_010138_loader141",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_aviation_inventory.P5AviationInventoryContractTest.test_single_aviation_provider_is_default_disabled",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_inventory.py",
+          "line": 45,
+          "function": "test_single_aviation_provider_is_default_disabled"
+        }
+      ],
+      "source_file": "tests/test_p5_aviation_inventory.py",
+      "method_line": 41,
+      "method_ast_sha256": "aaa1a3a9eba97ec673a5e02019a9ca4b8f9a8589f3360fa49662fea6a6f23e1b",
+      "assertions": [
+        {
+          "line": 43,
+          "source": "self.assertEqual(entry[\"class\"], \"AviationWeatherProvider\")"
+        },
+        {
+          "line": 44,
+          "source": "self.assertEqual(entry[\"domains\"], [\"aviation\"])"
+        },
+        {
+          "line": 45,
+          "source": "self.assertFalse(entry[\"default_enabled\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_aviation_provider_contact_diagnostics_hotfix.P5AviationProviderContactDiagnosticsHotfixTest.test_version_surfaces_are_010139_loader142",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_01_catalog_remains_227_with_exact_three_aviation_ids",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_static_acceptance.py",
+          "line": 44,
+          "function": "test_01_catalog_remains_227_with_exact_three_aviation_ids"
+        }
+      ],
+      "source_file": "tests/test_p5_aviation_static_acceptance.py",
+      "method_line": 43,
+      "method_ast_sha256": "1b105322dfb03def2752bab49b82bb7bd162eda85ef60e60357433394aae61c0",
+      "assertions": [
+        {
+          "line": 44,
+          "source": "self.assertEqual(len(self.mapping[\"public_capabilities\"]), 227)"
+        },
+        {
+          "line": 49,
+          "source": "self.assertEqual(\n            ids,\n            [\n                \"aviation.airmet.us\",\n                \"aviation.gairmet.us\",\n                \"aviation.sigmet.international\",\n            ],\n        )"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_11_runtime_and_draft_maps_remain_identical",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_static_acceptance.py",
+          "line": 140,
+          "function": "test_11_runtime_and_draft_maps_remain_identical"
+        }
+      ],
+      "source_file": "tests/test_p5_aviation_static_acceptance.py",
+      "method_line": 139,
+      "method_ast_sha256": "abe827966d9ab34cbc0c81f70d0135bcda6952ac5657e9abe88ec631d7fd8e97",
+      "assertions": [
+        {
+          "line": 140,
+          "source": "self.assertEqual(self.mapping, self.draft)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_12_version_surfaces_are_010138_loader141",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_bio_implementation.P5BioImplementationTest.test_specialized_provider_and_catalog_are_unchanged",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_implementation.py",
+          "line": 46,
+          "function": "test_specialized_provider_and_catalog_are_unchanged"
+        }
+      ],
+      "source_file": "tests/test_p5_bio_implementation.py",
+      "method_line": 45,
+      "method_ast_sha256": "22053357f6ccfc81dc0b401e73d7aec592c0dffbc4afbd148cb6f7022ea03663",
+      "assertions": [
+        {
+          "line": 46,
+          "source": "self.assertEqual(len(MAPPING[\"public_capabilities\"]), 227)"
+        },
+        {
+          "line": 48,
+          "source": "self.assertEqual(len(mapped), 88)"
+        },
+        {
+          "line": 49,
+          "source": "self.assertIn('id = \"gbif_biodiversity\"', PROVIDER)"
+        },
+        {
+          "line": 50,
+          "source": "self.assertIn('async def async_get_map_layer(', PROVIDER)"
+        },
+        {
+          "line": 51,
+          "source": "self.assertIn('result = await fetch(hass, candidate.capability.id)', API)"
+        },
+        {
+          "line": 52,
+          "source": "self.assertIn('elif mode == \"image_sequence\":', API)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_bio_implementation.P5BioImplementationTest.test_version_synced_for_backend_and_lab",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_opt_in_and_dynamic_admin_query_are_kept_separate",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_intent_design.py",
+          "line": 81,
+          "function": "test_opt_in_and_dynamic_admin_query_are_kept_separate"
+        }
+      ],
+      "source_file": "tests/test_p5_bio_intent_design.py",
+      "method_line": 75,
+      "method_ast_sha256": "9e27f39b3a06adb2f23dde1789fab8f42c4a69ce28ec68accb0ab4119bd760b6",
+      "assertions": [
+        {
+          "line": 77,
+          "source": "self.assertFalse(contract[\"default_enabled\"])"
+        },
+        {
+          "line": 78,
+          "source": "self.assertEqual(contract[\"provider\"], \"gbif_biodiversity\")"
+        },
+        {
+          "line": 80,
+          "source": "self.assertEqual(len(rows), 1)"
+        },
+        {
+          "line": 81,
+          "source": "self.assertFalse(rows[0][\"default_enabled\"])"
+        },
+        {
+          "line": 82,
+          "source": "self.assertTrue(DESIGN[\"behavior\"][\"keep_existing_domain_opt_in\"])"
+        },
+        {
+          "line": 83,
+          "source": "self.assertTrue(DESIGN[\"behavior\"][\"keep_deny_only_profiles\"])"
+        },
+        {
+          "line": 84,
+          "source": "self.assertTrue(DESIGN[\"behavior\"][\"keep_admin_dynamic_taxon_nonpublic\"])"
+        },
+        {
+          "line": 85,
+          "source": "self.assertNotIn(\"dynamic_taxon_search\", MAPPING[\"providers\"][\"gbif_biodiversity\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_scope_preserves_88_existing_single_rasters",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_intent_design.py",
+          "line": 36,
+          "function": "test_scope_preserves_88_existing_single_rasters"
+        }
+      ],
+      "source_file": "tests/test_p5_bio_intent_design.py",
+      "method_line": 31,
+      "method_ast_sha256": "ee61634b4b5c05ed0cf2e3ecd3cee8552e412e5c4ba5c3c57639e13ee74c325e",
+      "assertions": [
+        {
+          "line": 32,
+          "source": "self.assertEqual(DESIGN[\"schema\"], \"weather_router.p5_bio_intent_design.v1\")"
+        },
+        {
+          "line": 34,
+          "source": "self.assertEqual(target[\"public_capability_count\"], 227)"
+        },
+        {
+          "line": 35,
+          "source": "self.assertEqual(target[\"biological_public_capability_count\"], 88)"
+        },
+        {
+          "line": 36,
+          "source": "self.assertEqual(len(MAPPING[\"public_capabilities\"]), 227)"
+        },
+        {
+          "line": 38,
+          "source": "self.assertEqual(contract[\"family\"], \"biological_occurrence_density\")"
+        },
+        {
+          "line": 39,
+          "source": "self.assertEqual(contract[\"strategy\"], \"single\")"
+        },
+        {
+          "line": 40,
+          "source": "self.assertEqual(contract[\"resource_type\"], \"raster_tile\")"
+        },
+        {
+          "line": 41,
+          "source": "self.assertEqual(contract[\"new_public_capability_count\"], 0)"
+        },
+        {
+          "line": 42,
+          "source": "self.assertFalse(contract[\"new_shared_intent\"])"
+        },
+        {
+          "line": 43,
+          "source": "self.assertEqual(len(INVENTORY[\"taxa\"]), 88)"
+        },
+        {
+          "line": 45,
+          "source": "self.assertEqual(\n                MAPPING[\"providers\"][\"gbif_biodiversity\"][item[\"capability_id\"]],\n                [item[\"public_id\"]],\n            )"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_exact_provider_identity_and_opt_in_gate",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_inventory.py",
+          "line": 54,
+          "function": "test_exact_provider_identity_and_opt_in_gate"
+        }
+      ],
+      "source_file": "tests/test_p5_bio_inventory.py",
+      "method_line": 50,
+      "method_ast_sha256": "dc53a4707fbbf3739b4c70097e3dd3633f27fe0d23fbe35cdfe84682253b32a4",
+      "assertions": [
+        {
+          "line": 54,
+          "source": "self.assertEqual(\n            rows,\n            [{\n                \"module\": \"gbif_biodiversity\",\n                \"class\": \"GbifBiodiversityProvider\",\n                \"domains\": [\"biological_hazards\"],\n                \"default_enabled\": False,\n            }],\n        )"
+        },
+        {
+          "line": 63,
+          "source": "self.assertEqual(INVENTORY[\"provider\"][\"id\"], GBIF_PROVIDER_ID)"
+        },
+        {
+          "line": 64,
+          "source": "self.assertEqual(\n            INVENTORY[\"provider\"][\"display_name\"],\n            \"GBIF · Biologische Vorkommen\",\n        )"
+        },
+        {
+          "line": 68,
+          "source": "self.assertFalse(INVENTORY[\"provider\"][\"default_enabled\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_schema_and_exact_baseline_counts",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_inventory.py",
+          "line": 47,
+          "function": "test_schema_and_exact_baseline_counts"
+        }
+      ],
+      "source_file": "tests/test_p5_bio_inventory.py",
+      "method_line": 37,
+      "method_ast_sha256": "0cc47a2a7ed124a9971281efc4b61a7d4a0503f8fdb9252d8ff98aa12175be7a",
+      "assertions": [
+        {
+          "line": 38,
+          "source": "self.assertEqual(INVENTORY[\"schema_version\"], 1)"
+        },
+        {
+          "line": 39,
+          "source": "self.assertEqual(INVENTORY[\"stage\"], \"P5-BIO-10\")"
+        },
+        {
+          "line": 40,
+          "source": "self.assertEqual(CATALOG[\"schema_version\"], 1)"
+        },
+        {
+          "line": 41,
+          "source": "self.assertEqual(CATALOG[\"from_year\"], 2000)"
+        },
+        {
+          "line": 42,
+          "source": "self.assertEqual(INVENTORY[\"catalog\"][\"from_year\"], 2000)"
+        },
+        {
+          "line": 43,
+          "source": "self.assertEqual(INVENTORY[\"catalog\"][\"count\"], 88)"
+        },
+        {
+          "line": 44,
+          "source": "self.assertEqual(INVENTORY[\"public_contract\"][\"count\"], 88)"
+        },
+        {
+          "line": 45,
+          "source": "self.assertEqual(len(INVENTORY[\"taxa\"]), 88)"
+        },
+        {
+          "line": 46,
+          "source": "self.assertEqual(len(CATALOG[\"taxa\"]), 88)"
+        },
+        {
+          "line": 47,
+          "source": "self.assertEqual(len(MAPPING[\"public_capabilities\"]), 227)"
+        },
+        {
+          "line": 48,
+          "source": "self.assertEqual(INVENTORY[\"runtime\"][\"public_capabilities_total\"], 227)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_01_public_count_stays_227_and_biological_88",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_static_acceptance.py",
+          "line": 33,
+          "function": "test_01_public_count_stays_227_and_biological_88"
+        }
+      ],
+      "source_file": "tests/test_p5_bio_static_acceptance.py",
+      "method_line": 31,
+      "method_ast_sha256": "48f49a6f59b6655fc1c7efcc762f0ee8f53b46cc4242cff85f7766a1ce17e7f1",
+      "assertions": [
+        {
+          "line": 33,
+          "source": "self.assertEqual(len(public), 227)"
+        },
+        {
+          "line": 34,
+          "source": "self.assertEqual(\n            len([k for k in public if k.startswith(\"biological_hazards.\")]), 88\n        )"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_02_provider_opt_in_and_correct_domain",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_static_acceptance.py",
+          "line": 43,
+          "function": "test_02_provider_opt_in_and_correct_domain"
+        }
+      ],
+      "source_file": "tests/test_p5_bio_static_acceptance.py",
+      "method_line": 38,
+      "method_ast_sha256": "e52b1d310dcf096171ed72fc93faf20d91c7bfe3802ba621d992a8f5d2edfb4b",
+      "assertions": [
+        {
+          "line": 40,
+          "source": "self.assertEqual(len(providers), 1)"
+        },
+        {
+          "line": 41,
+          "source": "self.assertEqual(providers[0][\"module\"], \"gbif_biodiversity\")"
+        },
+        {
+          "line": 42,
+          "source": "self.assertEqual(providers[0][\"domains\"], [\"biological_hazards\"])"
+        },
+        {
+          "line": 43,
+          "source": "self.assertFalse(providers[0][\"default_enabled\"])"
+        },
+        {
+          "line": 44,
+          "source": "self.assertIn('\"biological_hazards\": \"Biologische Gefahren & Wildtiere\"', CONST)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_15_build_lab_loader_are_exactly_synchronized",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_civil_implementation.P5CivilImplementationTest.test_public_catalog_remains_227_and_aggregate",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_implementation.py",
+          "line": 82,
+          "function": "test_public_catalog_remains_227_and_aggregate"
+        }
+      ],
+      "source_file": "tests/test_p5_civil_implementation.py",
+      "method_line": 81,
+      "method_ast_sha256": "6024d95012699522dfc13891624a711fbafc5ac3017a7d0b725f919b1af72f47",
+      "assertions": [
+        {
+          "line": 82,
+          "source": "self.assertEqual(len(MAPPING[\"public_capabilities\"]), 227)"
+        },
+        {
+          "line": 84,
+          "source": "self.assertEqual(public[\"strategy\"], \"aggregate\")"
+        },
+        {
+          "line": 85,
+          "source": "self.assertEqual(public[\"resource_types\"], [\"hazard_feed\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_civil_implementation.P5CivilImplementationTest.test_version_surfaces_are_010140_loader143",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_civil_inventory.P5CivilInventoryContractTest.test_all_four_candidates_are_default_disabled",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_inventory.py",
+          "line": 66,
+          "function": "test_all_four_candidates_are_default_disabled"
+        }
+      ],
+      "source_file": "tests/test_p5_civil_inventory.py",
+      "method_line": 53,
+      "method_ast_sha256": "aee201f0f91205cedb54949876093a58b34948afff0fb0237c13b04d8dae0393",
+      "assertions": [
+        {
+          "line": 64,
+          "source": "self.assertEqual(len(by_class), 4)"
+        },
+        {
+          "line": 66,
+          "source": "self.assertFalse(item[\"default_enabled\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_01_exact_public_catalog_shape",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_static_acceptance.py",
+          "line": 44,
+          "function": "test_01_exact_public_catalog_shape"
+        }
+      ],
+      "source_file": "tests/test_p5_civil_static_acceptance.py",
+      "method_line": 43,
+      "method_ast_sha256": "5bbcd0b003e3e33bc2d9619366a25838654ed3b3848136205594db51e94cb529",
+      "assertions": [
+        {
+          "line": 44,
+          "source": "self.assertEqual(len(MAPPING[\"public_capabilities\"]), 227)"
+        },
+        {
+          "line": 49,
+          "source": "self.assertEqual(ids, [\"civil_protection.warning.official\"])"
+        },
+        {
+          "line": 51,
+          "source": "self.assertEqual(public[\"strategy\"], \"aggregate\")"
+        },
+        {
+          "line": 52,
+          "source": "self.assertEqual(public[\"resource_types\"], [\"hazard_feed\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_03_all_civil_sources_remain_default_disabled",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_static_acceptance.py",
+          "line": 78,
+          "function": "test_03_all_civil_sources_remain_default_disabled"
+        }
+      ],
+      "source_file": "tests/test_p5_civil_static_acceptance.py",
+      "method_line": 68,
+      "method_ast_sha256": "b18b3c726a16dc5af2a3f4d6f8552f8f7ab1c5ac209a4a8d74eae1d337b48731",
+      "assertions": [
+        {
+          "line": 76,
+          "source": "self.assertEqual(len(rows), 4)"
+        },
+        {
+          "line": 78,
+          "source": "self.assertFalse(row[\"default_enabled\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_static_acceptance.py",
+          "line": 148,
+          "function": "test_11_runtime_and_draft_maps_are_identical"
+        }
+      ],
+      "source_file": "tests/test_p5_civil_static_acceptance.py",
+      "method_line": 147,
+      "method_ast_sha256": "5c93b9c43d36922a7209d10e7fb3cd49440d07a49c46b04f2acf26666bc697a4",
+      "assertions": [
+        {
+          "line": 148,
+          "source": "self.assertEqual(MAPPING, DRAFT)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_12_version_surfaces_are_010140_loader143",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized",
+      "historical_result": "error",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_07_runtime_and_draft_maps_are_identical",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_pollen_static_acceptance.py",
+          "line": 115,
+          "function": "test_07_runtime_and_draft_maps_are_identical"
+        }
+      ],
+      "source_file": "tests/test_p5_pollen_static_acceptance.py",
+      "method_line": 114,
+      "method_ast_sha256": "6838eebd86c64af72503b1e2414c6700f9c6b9faea200eaad10e193a883080e3",
+      "assertions": [
+        {
+          "line": 115,
+          "source": "self.assertEqual(self.runtime, self.draft)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_11_provider_remains_opt_in_pollen_domain",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_pollen_static_acceptance.py",
+          "line": 140,
+          "function": "test_11_provider_remains_opt_in_pollen_domain"
+        }
+      ],
+      "source_file": "tests/test_p5_pollen_static_acceptance.py",
+      "method_line": 137,
+      "method_ast_sha256": "a0fd12be2c61c26cecefd98a8b753da36bc00b0d79b1dd1ac8c855850c28b28d",
+      "assertions": [
+        {
+          "line": 139,
+          "source": "self.assertEqual(entry[\"domains\"], [\"pollen\"])"
+        },
+        {
+          "line": 140,
+          "source": "self.assertIs(entry[\"default_enabled\"], False)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized",
+      "historical_result": "error",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_police_provider_remains_opt_in",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_implementation.py",
+          "line": 30,
+          "function": "test_police_provider_remains_opt_in"
+        }
+      ],
+      "source_file": "tests/test_p5_security_implementation.py",
+      "method_line": 28,
+      "method_ast_sha256": "4878d6e7630f1ddc02fcd2fd697491a6bfd1e836642301eb98a043bb92932204",
+      "assertions": [
+        {
+          "line": 30,
+          "source": "self.assertFalse(row[\"default_enabled\"])"
+        },
+        {
+          "line": 31,
+          "source": "self.assertEqual(row[\"domains\"], [\"security\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_public_contract_and_candidate_stay_stable",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_implementation.py",
+          "line": 22,
+          "function": "test_public_contract_and_candidate_stay_stable"
+        }
+      ],
+      "source_file": "tests/test_p5_security_implementation.py",
+      "method_line": 21,
+      "method_ast_sha256": "48681ed1bf93a495af1ac1dbb1d46ea8236218bc33c356eb5c147b2e4fd31dcc",
+      "assertions": [
+        {
+          "line": 22,
+          "source": "self.assertEqual(len(MAP[\"public_capabilities\"]), 227)"
+        },
+        {
+          "line": 23,
+          "source": "self.assertEqual(MAP[\"providers\"][\"bbk_police\"][\"police_public_safety_warnings_germany\"], [\"security.public_warning.official\"])"
+        },
+        {
+          "line": 25,
+          "source": "self.assertEqual(public[\"resource_types\"], [\"hazard_feed\"])"
+        },
+        {
+          "line": 26,
+          "source": "self.assertEqual(public[\"hazard_types\"], [\"public_safety\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_version_surfaces_are_synchronized",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_01_catalog_227",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_static_acceptance.py",
+          "line": 23,
+          "function": "test_01_catalog_227"
+        }
+      ],
+      "source_file": "tests/test_p5_security_static_acceptance.py",
+      "method_line": 22,
+      "method_ast_sha256": "9388348246fa760aef9a3d9e91978177b6329c4b88f0b5809e2d07eb9e53acf5",
+      "assertions": [
+        {
+          "line": 23,
+          "source": "self.assertEqual(len(MAP[\"public_capabilities\"]), 227)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_04_opt_in_only",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_static_acceptance.py",
+          "line": 39,
+          "function": "test_04_opt_in_only"
+        }
+      ],
+      "source_file": "tests/test_p5_security_static_acceptance.py",
+      "method_line": 36,
+      "method_ast_sha256": "9df66fb47eccbe1cf4623ce72a068f81876c9264910b1911fdde70d3e444422d",
+      "assertions": [
+        {
+          "line": 38,
+          "source": "self.assertEqual(len(match), 1)"
+        },
+        {
+          "line": 39,
+          "source": "self.assertFalse(match[0][\"default_enabled\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_11_draft_mirror_kept",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_static_acceptance.py",
+          "line": 80,
+          "function": "test_11_draft_mirror_kept"
+        }
+      ],
+      "source_file": "tests/test_p5_security_static_acceptance.py",
+      "method_line": 79,
+      "method_ast_sha256": "eb6d0a92b9786ff0db6ffe5579604730688f69aff859bd2b8133d19535955ae3",
+      "assertions": [
+        {
+          "line": 80,
+          "source": "self.assertEqual(MAP[\"public_capabilities\"], DRAFT[\"public_capabilities\"])"
+        },
+        {
+          "line": 81,
+          "source": "self.assertEqual(MAP[\"providers\"], DRAFT[\"providers\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_12_all_build_surfaces_synchronized",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_space_astronomy_phase_hotfix.P5SpaceAstronomyPhaseHotfixTest.test_version_surfaces_are_010137_loader140",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_space_diagnostics_hotfix.P5SpaceDiagnosticsHotfixTest.test_build_surfaces_are_010136_loader139",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_aurora_time_semantics_preserve_observation_and_forecast_time",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R5-AURORA-TIME",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_implementation.py",
+          "line": 93,
+          "function": "test_aurora_time_semantics_preserve_observation_and_forecast_time"
+        }
+      ],
+      "source_file": "tests/test_p5_space_implementation.py",
+      "method_line": 84,
+      "method_ast_sha256": "0a13cf55690302cb57b48164027979259aa3145f7ede79a5bfe71c93959c27b2",
+      "assertions": [
+        {
+          "line": 88,
+          "source": "self.assertEqual(time[\"data_time\"], \"optional_runtime\")"
+        },
+        {
+          "line": 89,
+          "source": "self.assertEqual(time[\"valid_time\"], \"optional_runtime\")"
+        },
+        {
+          "line": 90,
+          "source": "self.assertIn('\"Observation Time\"', self.swpc)"
+        },
+        {
+          "line": 91,
+          "source": "self.assertIn('\"Forecast Time\"', self.swpc)"
+        },
+        {
+          "line": 92,
+          "source": "self.assertIn('\"valid_time\": forecast_time', self.swpc)"
+        },
+        {
+          "line": 93,
+          "source": "self.assertIn('valid_time = _iso_time(result.get(\"valid_time\"))', self.consumer_api)"
+        },
+        {
+          "line": 94,
+          "source": "self.assertIn('\"valid_time\": valid_time', self.consumer_api)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_build_lab_and_loader_are_version_synchronized",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_public_catalog_is_227_with_one_aurora_grid_intent",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_implementation.py",
+          "line": 36,
+          "function": "test_public_catalog_is_227_with_one_aurora_grid_intent"
+        }
+      ],
+      "source_file": "tests/test_p5_space_implementation.py",
+      "method_line": 35,
+      "method_ast_sha256": "25eaae17405a32e87c0a19c39feeccfbd01d14cd988f78eb0fd384dc24a8e655",
+      "assertions": [
+        {
+          "line": 36,
+          "source": "self.assertEqual(len(self.mapping[\"public_capabilities\"]), 227)"
+        },
+        {
+          "line": 38,
+          "source": "self.assertEqual(contract[\"family\"], \"aurora\")"
+        },
+        {
+          "line": 39,
+          "source": "self.assertEqual(contract[\"phenomena\"], [\"aurora\"])"
+        },
+        {
+          "line": 40,
+          "source": "self.assertEqual(contract[\"resource_types\"], [\"data_file\"])"
+        },
+        {
+          "line": 41,
+          "source": "self.assertEqual(contract[\"strategy\"], \"single\")"
+        },
+        {
+          "line": 42,
+          "source": "self.assertIn(\"aurora\", self.mapping[\"phenomena\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_runtime_and_draft_maps_are_identical",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_implementation.py",
+          "line": 45,
+          "function": "test_runtime_and_draft_maps_are_identical"
+        }
+      ],
+      "source_file": "tests/test_p5_space_implementation.py",
+      "method_line": 44,
+      "method_ast_sha256": "c2bb4e39746383101aec4a005687c3b471e111f5907d26ce777f82e08e7533e4",
+      "assertions": [
+        {
+          "line": 45,
+          "source": "self.assertEqual(self.mapping, self.draft)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_space_inventory.P5SpaceInventoryContractTest.test_current_space_provider_set_and_defaults",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R3-PROVIDER-DEFAULTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_inventory.py",
+          "line": 52,
+          "function": "test_current_space_provider_set_and_defaults"
+        }
+      ],
+      "source_file": "tests/test_p5_space_inventory.py",
+      "method_line": 42,
+      "method_ast_sha256": "875ed8068c6a067be67c49122edf5f97406bfc7ddb08e1b9411eb051ec7a8aca",
+      "assertions": [
+        {
+          "line": 51,
+          "source": "self.assertIn(provider, entries)"
+        },
+        {
+          "line": 52,
+          "source": "self.assertEqual(entries[provider][\"default_enabled\"], enabled)"
+        },
+        {
+          "line": 53,
+          "source": "self.assertIn(\"space\", entries[provider][\"domains\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_01_catalog_is_227_and_existing_space_contracts_are_preserved",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_static_acceptance.py",
+          "line": 46,
+          "function": "test_01_catalog_is_227_and_existing_space_contracts_are_preserved"
+        }
+      ],
+      "source_file": "tests/test_p5_space_static_acceptance.py",
+      "method_line": 45,
+      "method_ast_sha256": "d3474a6a00009b33d50b208882fd57aa6dd2173f3e42e2672f2921f180235342",
+      "assertions": [
+        {
+          "line": 46,
+          "source": "self.assertEqual(len(self.mapping[\"public_capabilities\"]), 227)"
+        },
+        {
+          "line": 51,
+          "source": "self.assertEqual(len(space_ids), 33)"
+        },
+        {
+          "line": 52,
+          "source": "self.assertIn(\"space.aurora.probability.grid\", space_ids)"
+        },
+        {
+          "line": 53,
+          "source": "self.assertEqual(self.design[\"preserve_existing_space_public_capabilities\"], 32)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_06_observation_and_forecast_time_remain_separate",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R5-AURORA-TIME",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_static_acceptance.py",
+          "line": 107,
+          "function": "test_06_observation_and_forecast_time_remain_separate"
+        }
+      ],
+      "source_file": "tests/test_p5_space_static_acceptance.py",
+      "method_line": 98,
+      "method_ast_sha256": "9d713dcf9389e16920ecff4815613c43836e442bafce190b79980c2dbf88d597",
+      "assertions": [
+        {
+          "line": 102,
+          "source": "self.assertEqual(time[\"data_time\"], \"optional_runtime\")"
+        },
+        {
+          "line": 103,
+          "source": "self.assertEqual(time[\"valid_time\"], \"optional_runtime\")"
+        },
+        {
+          "line": 104,
+          "source": "self.assertEqual(time[\"forecast_reference_time\"], \"optional_runtime\")"
+        },
+        {
+          "line": 105,
+          "source": "self.assertIn('\"data_time\": observation_time', self.swpc)"
+        },
+        {
+          "line": 106,
+          "source": "self.assertIn('\"valid_time\": forecast_time', self.swpc)"
+        },
+        {
+          "line": 107,
+          "source": "self.assertIn('valid_time = _iso_time(result.get(\"valid_time\"))', self.consumer_api)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_static_acceptance.py",
+          "line": 151,
+          "function": "test_11_runtime_and_draft_maps_are_identical"
+        }
+      ],
+      "source_file": "tests/test_p5_space_static_acceptance.py",
+      "method_line": 150,
+      "method_ast_sha256": "8cb7da0fed2ff86a4b64448bb19e99eb280d86b84ee4dbc1e98ad3243c198024",
+      "assertions": [
+        {
+          "line": 151,
+          "source": "self.assertEqual(self.mapping, self.draft)"
+        }
+      ]
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_13_version_surfaces_are_synchronized",
+      "historical_result": "failure",
+      "stage1_category": 1,
+      "status": "resolved_by_authorized_manifest_version_assertion",
+      "proposal": "S2-02",
+      "additional_version_assertion_failures": []
+    },
+    {
+      "id": "test_p6_010_island_classification.P6010IslandClassificationTest.test_complete_and_no_unclassified_public_route",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_010_island_classification.py",
+          "line": 28,
+          "function": "test_complete_and_no_unclassified_public_route"
+        }
+      ],
+      "source_file": "tests/test_p6_010_island_classification.py",
+      "method_line": 24,
+      "method_ast_sha256": "74e864b03aaa56ea8ecd3f7add09ebd123c9e93b7a8e0c2e1f53617e99342984",
+      "assertions": [
+        {
+          "line": 27,
+          "source": "self.assertEqual(self.classification[\"schema\"], \"weather_router.p6_010_island_classification.v1\")"
+        },
+        {
+          "line": 28,
+          "source": "self.assertEqual(self.classification[\"summary\"][\"total_public\"], total)"
+        },
+        {
+          "line": 29,
+          "source": "self.assertEqual(len(rows), total)"
+        },
+        {
+          "line": 30,
+          "source": "self.assertEqual(len(self.by_id), len(rows), \"duplicate decision ID\")"
+        },
+        {
+          "line": 31,
+          "source": "self.assertEqual(set(self.by_id), set(self.contract[\"public_capabilities\"]))"
+        },
+        {
+          "line": 32,
+          "source": "self.assertEqual(self.classification[\"summary\"][\"pending\"], 0)"
+        },
+        {
+          "line": 33,
+          "source": "self.assertEqual(self.classification[\"summary\"][\"unmapped\"], 0)"
+        }
+      ]
+    },
+    {
+      "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_each_public_route_has_actual_candidate",
+      "historical_result": "failure",
+      "stage1_category": 6,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-P6-INVENTORIES",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_010_island_inventory.py",
+          "line": 35,
+          "function": "test_each_public_route_has_actual_candidate"
+        }
+      ],
+      "source_file": "tests/test_p6_010_island_inventory.py",
+      "method_line": 27,
+      "method_ast_sha256": "6971ad0e8ce09e800c9c5498dc17a09b77bc6a14035d6c284cafc22c8457b257",
+      "assertions": [
+        {
+          "line": 35,
+          "source": "self.assertEqual(set(recorded), set(contract[\"public_capabilities\"]))"
+        },
+        {
+          "line": 36,
+          "source": "self.assertEqual(set(reverse), set(recorded))"
+        },
+        {
+          "line": 40,
+          "source": "self.assertEqual(actual, expected, public_id)"
+        },
+        {
+          "line": 41,
+          "source": "self.assertEqual(item[\"candidate_count\"], len(expected), public_id)"
+        },
+        {
+          "line": 42,
+          "source": "self.assertGreater(item[\"candidate_count\"], 0, public_id)"
+        }
+      ]
+    },
+    {
+      "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_schema_and_current_scope",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_010_island_inventory.py",
+          "line": 23,
+          "function": "test_schema_and_current_scope"
+        }
+      ],
+      "source_file": "tests/test_p6_010_island_inventory.py",
+      "method_line": 19,
+      "method_ast_sha256": "4076e45fe3cd0debc3785e70ceaabcb9cd973e8112f2a6875298c3c34fa890b7",
+      "assertions": [
+        {
+          "line": 21,
+          "source": "self.assertEqual(report[\"schema\"], \"weather_router.p6_010_island_inventory.v1\")"
+        },
+        {
+          "line": 22,
+          "source": "self.assertEqual(report[\"status\"], \"PARTIAL_CLASSIFICATION_P6_010_ACTIVE\")"
+        },
+        {
+          "line": 23,
+          "source": "self.assertEqual(report[\"summary\"][\"core_providers\"], len(self.source[\"providers\"]))"
+        },
+        {
+          "line": 24,
+          "source": "self.assertEqual(report[\"summary\"][\"current_public_capabilities\"], len(self.source[\"public_capabilities\"]))"
+        },
+        {
+          "line": 25,
+          "source": "self.assertEqual(len(report[\"entries\"]), len(self.source[\"public_capabilities\"]))"
+        }
+      ]
+    },
+    {
+      "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_every_provider_has_concrete_consumer_contract",
+      "historical_result": "error",
+      "stage1_category": 6,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-P6-INVENTORIES",
+      "repair_authorized": false,
+      "result": "error",
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_020_provider_utility.py",
+          "line": 32,
+          "function": "test_every_provider_has_concrete_consumer_contract"
+        }
+      ],
+      "source_file": "tests/test_p6_020_provider_utility.py",
+      "method_line": 29,
+      "method_ast_sha256": "ae61088db04be1abb97edb4b5e3b9831a00af2b0ba305683cc0ca7269448d619",
+      "assertions": [
+        {
+          "line": 33,
+          "source": "self.assertEqual(row[\"decision\"],\"keep_public_contract\")"
+        },
+        {
+          "line": 34,
+          "source": "self.assertFalse(row[\"removal_recommended\"])"
+        },
+        {
+          "line": 35,
+          "source": "self.assertGreater(len(row[\"consumer_need\"]),18,provider)"
+        },
+        {
+          "line": 36,
+          "source": "self.assertGreater(len(row[\"public_targets\"]),0,provider)"
+        },
+        {
+          "line": 37,
+          "source": "self.assertEqual(row[\"core_internal_capabilities\"],len(capabilities))"
+        },
+        {
+          "line": 40,
+          "source": "self.assertEqual(actual,pairs,provider)"
+        },
+        {
+          "line": 41,
+          "source": "self.assertEqual(len(row[\"public_routes\"]),len(pairs),provider)"
+        },
+        {
+          "line": 42,
+          "source": "self.assertEqual(set(row[\"public_targets\"]),{pair[1] for pair in pairs},provider)"
+        },
+        {
+          "line": 44,
+          "source": "self.assertIn(target,public,provider)"
+        }
+      ]
+    },
+    {
+      "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_exact_provider_coverage",
+      "historical_result": "failure",
+      "stage1_category": 6,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-P6-INVENTORIES",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_020_provider_utility.py",
+          "line": 23,
+          "function": "test_exact_provider_coverage"
+        }
+      ],
+      "source_file": "tests/test_p6_020_provider_utility.py",
+      "method_line": 19,
+      "method_ast_sha256": "a28bb4e9813e984b2de18715e74bd4202707fb012cad3166f2a96c6e7e2ef77b",
+      "assertions": [
+        {
+          "line": 22,
+          "source": "self.assertEqual(len(records),len(by_id),\"provider duplicated\")"
+        },
+        {
+          "line": 23,
+          "source": "self.assertEqual(set(by_id),set(self.mapping[\"providers\"]))"
+        },
+        {
+          "line": 24,
+          "source": "self.assertEqual(self.review[\"summary\"][\"core_provider_count\"],len(records))"
+        },
+        {
+          "line": 25,
+          "source": "self.assertEqual(self.review[\"summary\"][\"with_public_contract\"],len(records))"
+        },
+        {
+          "line": 26,
+          "source": "self.assertEqual(self.review[\"summary\"][\"without_public_contract\"],[])"
+        },
+        {
+          "line": 27,
+          "source": "self.assertEqual(self.review[\"summary\"][\"removal_recommended\"],0)"
+        }
+      ]
+    },
+    {
+      "id": "test_p6_030_orphan_graph.P6030OrphanGraphTest.test_exact_internal_public_and_provider_sets",
+      "historical_result": "failure",
+      "stage1_category": 6,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-P6-INVENTORIES",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_030_orphan_graph.py",
+          "line": 30,
+          "function": "test_exact_internal_public_and_provider_sets"
+        }
+      ],
+      "source_file": "tests/test_p6_030_orphan_graph.py",
+      "method_line": 21,
+      "method_ast_sha256": "16ee6a0778796dcfb1d6322c2e8478c9642fb4c5831af90e6a011dce1c1ae0c1",
+      "assertions": [
+        {
+          "line": 28,
+          "source": "self.assertEqual(len(internal),len(self.audit[\"internal_nodes\"]))"
+        },
+        {
+          "line": 29,
+          "source": "self.assertEqual(len(public),len(self.audit[\"public_nodes\"]))"
+        },
+        {
+          "line": 30,
+          "source": "self.assertEqual(set(internal),set(registry))"
+        },
+        {
+          "line": 31,
+          "source": "self.assertEqual(set(public),set(contract[\"public_capabilities\"]))"
+        },
+        {
+          "line": 32,
+          "source": "self.assertEqual(self.audit[\"summary\"][\"core_providers\"],len(contract[\"providers\"]))"
+        },
+        {
+          "line": 33,
+          "source": "self.assertEqual(self.audit[\"summary\"][\"routing_edges\"],\n                         sum(len(c[2]) for c in registry.values()))"
+        }
+      ]
+    },
+    {
+      "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_every_internal_capability_has_physical_semantics",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_physical_semantics.py",
+          "line": 61,
+          "function": "test_every_internal_capability_has_physical_semantics"
+        }
+      ],
+      "source_file": "tests/test_physical_semantics.py",
+      "method_line": 28,
+      "method_ast_sha256": "e66af065a3071a56240940ada9c1ff94329c2f1bfdfb717e6469d7622e490584",
+      "assertions": [
+        {
+          "line": 33,
+          "source": "self.assertEqual(\n            physical[\"schema\"],\n            \"weather_router.consumer.capability_physical_semantics.v1\",\n        )"
+        },
+        {
+          "line": 37,
+          "source": "self.assertEqual(\n            set(physical[\"unit_sources\"]),\n            {\"provider_capability\", \"not_applicable\"},\n        )"
+        },
+        {
+          "line": 41,
+          "source": "self.assertEqual(set(assignments), set(providers))"
+        },
+        {
+          "line": 60,
+          "source": "self.assertEqual(numeric, 199)"
+        },
+        {
+          "line": 61,
+          "source": "self.assertEqual(non_numeric, 81)"
+        },
+        {
+          "line": 62,
+          "source": "self.assertEqual(numeric + non_numeric, 280)"
+        },
+        {
+          "line": 46,
+          "source": "self.assertEqual(set(assignments[provider_id]), set(capabilities), provider_id)"
+        },
+        {
+          "line": 51,
+          "source": "self.assertIsInstance(item[\"quantity\"], str)"
+        },
+        {
+          "line": 52,
+          "source": "self.assertTrue(item[\"quantity\"])"
+        },
+        {
+          "line": 53,
+          "source": "self.assertNotEqual(item[\"quantity\"], \"unspecified\")"
+        },
+        {
+          "line": 54,
+          "source": "self.assertEqual(item[\"unit_source\"], \"provider_capability\")"
+        },
+        {
+          "line": 57,
+          "source": "self.assertIsNone(item[\"quantity\"])"
+        },
+        {
+          "line": 58,
+          "source": "self.assertEqual(item[\"unit_source\"], \"not_applicable\")"
+        }
+      ]
+    },
+    {
+      "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_explicit_pilot_quantities_match_normalized_contract",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R6-PHYSICAL-PILOT",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_physical_semantics.py",
+          "line": 70,
+          "function": "test_explicit_pilot_quantities_match_normalized_contract"
+        }
+      ],
+      "source_file": "tests/test_physical_semantics.py",
+      "method_line": 64,
+      "method_ast_sha256": "dfa34f25fe1144a2fb14d8fdf7ee483c7d90b1e90fe6059244ab80990f1a3a42",
+      "assertions": [
+        {
+          "line": 70,
+          "source": "self.assertTrue(normalized[\"numeric\"], key)"
+        },
+        {
+          "line": 71,
+          "source": "self.assertEqual(item[\"quantity\"], normalized[\"quantity\"], key)"
+        }
+      ]
+    },
+    {
+      "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_physical_semantics.py",
+          "line": 26,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "source_file": "tests/test_physical_semantics.py",
+      "method_line": 25,
+      "method_ast_sha256": "d0d38ecb4218932e2bfada5375233da76a2dd63d2429cceb9c85f60e2f30b5b2",
+      "assertions": [
+        {
+          "line": 26,
+          "source": "self.assertEqual(self.payload, self.contract)"
+        }
+      ]
+    },
+    {
+      "id": "test_resource_types.ResourceTypeContractTest.test_every_internal_capability_has_exactly_one_resource_type",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_resource_types.py",
+          "line": 57,
+          "function": "test_every_internal_capability_has_exactly_one_resource_type"
+        }
+      ],
+      "source_file": "tests/test_resource_types.py",
+      "method_line": 38,
+      "method_ast_sha256": "9cdfa34509318f3e726d3fdaf991fc48c2c6bfa1a2cc4f7c8b72597492af1d7a",
+      "assertions": [
+        {
+          "line": 41,
+          "source": "self.assertEqual(\n            contract[\"schema\"],\n            \"weather_router.consumer.capability_resource_types.v1\",\n        )"
+        },
+        {
+          "line": 45,
+          "source": "self.assertEqual(set(contract[\"allowed_resource_types\"]), ALLOWED)"
+        },
+        {
+          "line": 47,
+          "source": "self.assertEqual(set(assignments), set(providers))"
+        },
+        {
+          "line": 57,
+          "source": "self.assertEqual(count, 280)"
+        },
+        {
+          "line": 51,
+          "source": "self.assertEqual(set(assignments[provider_id]), set(capabilities), provider_id)"
+        },
+        {
+          "line": 54,
+          "source": "self.assertIn(resource_type, ALLOWED, f\"{provider_id}/{capability_id}\")"
+        }
+      ]
+    },
+    {
+      "id": "test_resource_types.ResourceTypeContractTest.test_runtime_and_contract_maps_match",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_resource_types.py",
+          "line": 36,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "source_file": "tests/test_resource_types.py",
+      "method_line": 35,
+      "method_ast_sha256": "d0d38ecb4218932e2bfada5375233da76a2dd63d2429cceb9c85f60e2f30b5b2",
+      "assertions": [
+        {
+          "line": 36,
+          "source": "self.assertEqual(self.payload, self.contract)"
+        }
+      ]
+    },
+    {
+      "id": "test_routing_diagnostics_responsive.RoutingDiagnosticsResponsiveTest.test_git_export_is_first_quick_action_and_marks_current_trace",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R7-EXPORT-BUTTON",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_routing_diagnostics_responsive.py",
+          "line": 122,
+          "function": "test_git_export_is_first_quick_action_and_marks_current_trace"
+        }
+      ],
+      "source_file": "tests/test_routing_diagnostics_responsive.py",
+      "method_line": 116,
+      "method_ast_sha256": "6411be3174f66c47422e544221d8aed7deb11f59df60678e3fca918d591927b3",
+      "assertions": [
+        {
+          "line": 120,
+          "source": "self.assertLess(git_pos, copy_pos)"
+        },
+        {
+          "line": 121,
+          "source": "self.assertLess(git_pos, json_pos)"
+        },
+        {
+          "line": 122,
+          "source": "self.assertIn('?\"✓ In Git\"', self.source)"
+        },
+        {
+          "line": 123,
+          "source": "self.assertIn('wr-rd-git-exported', self.source)"
+        },
+        {
+          "line": 124,
+          "source": "self.assertIn('state.gitExportedTraceId===currentTraceId', self.source)"
+        }
+      ]
+    },
+    {
+      "id": "test_routing_invariants.RoutingInvariantTest.test_every_candidate_has_topic_and_resource_compatible_public_mapping",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_routing_invariants.py",
+          "line": 123,
+          "function": "test_every_candidate_has_topic_and_resource_compatible_public_mapping"
+        }
+      ],
+      "source_file": "tests/test_routing_invariants.py",
+      "method_line": 107,
+      "method_ast_sha256": "4460c7a16f7cc23769c417bb0050095e16d48c357a91dc91a1e5b58a4ca23a27",
+      "assertions": [
+        {
+          "line": 123,
+          "source": "self.assertEqual(count, 280)"
+        },
+        {
+          "line": 116,
+          "source": "self.assertEqual(topic[\"classification\"], \"topic_mapped\")"
+        },
+        {
+          "line": 117,
+          "source": "self.assertTrue(topic[\"topics\"])"
+        },
+        {
+          "line": 121,
+          "source": "self.assertIn(candidate_resource, public[public_id][\"resource_types\"])"
+        }
+      ]
+    },
+    {
+      "id": "test_routing_invariants.RoutingInvariantTest.test_machine_audit_and_runtime_mapping_are_structurally_synchronized",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_routing_invariants.py",
+          "line": 141,
+          "function": "test_machine_audit_and_runtime_mapping_are_structurally_synchronized"
+        }
+      ],
+      "source_file": "tests/test_routing_invariants.py",
+      "method_line": 138,
+      "method_ast_sha256": "4a084746feb347428c0d86f738c92ee77b55e472fa0d4ce41ea860ad590e604f",
+      "assertions": [
+        {
+          "line": 140,
+          "source": "self.assertEqual(sync[\"status\"], \"synchronized\")"
+        },
+        {
+          "line": 141,
+          "source": "self.assertEqual(sync[\"core_provider_count\"], len(self.mapping[\"providers\"]))"
+        },
+        {
+          "line": 144,
+          "source": "self.assertLessEqual(\n            sync[\"internal_capability_count\"],\n            sum(len(capabilities) for capabilities in self.mapping[\"providers\"].values()),\n        )"
+        },
+        {
+          "line": 148,
+          "source": "self.assertLessEqual(\n            sync[\"public_capability_count\"],\n            len(self.mapping[\"public_capabilities\"]),\n        )"
+        },
+        {
+          "line": 152,
+          "source": "self.assertTrue(\n            set(sync[\"public_capability_ids\"]).issubset(self.mapping[\"public_capabilities\"])\n        )"
+        },
+        {
+          "line": 160,
+          "source": "self.assertTrue(set(audit_rows).issubset(self.mapping[\"public_capabilities\"]))"
+        },
+        {
+          "line": 168,
+          "source": "self.assertEqual(audited, set(runtime_candidates[public_id]), public_id)"
+        },
+        {
+          "line": 169,
+          "source": "self.assertEqual(row[\"candidate_count\"], len(runtime_candidates[public_id]))"
+        }
+      ]
+    },
+    {
+      "id": "test_source_semantics.SourceSemanticsContractTest.test_every_internal_capability_has_source_semantics",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_source_semantics.py",
+          "line": 50,
+          "function": "test_every_internal_capability_has_source_semantics"
+        }
+      ],
+      "source_file": "tests/test_source_semantics.py",
+      "method_line": 28,
+      "method_ast_sha256": "aa8dbb027fbed455270fc33c02c35a8a35f11cf534a44293c2f47088e7abbc45",
+      "assertions": [
+        {
+          "line": 33,
+          "source": "self.assertEqual(\n            source[\"schema\"],\n            \"weather_router.consumer.capability_source_semantics.v1\",\n        )"
+        },
+        {
+          "line": 37,
+          "source": "self.assertEqual(set(assignments), set(providers))"
+        },
+        {
+          "line": 50,
+          "source": "self.assertEqual(count, 280)"
+        },
+        {
+          "line": 41,
+          "source": "self.assertEqual(set(assignments[provider_id]), set(capabilities), provider_id)"
+        },
+        {
+          "line": 45,
+          "source": "self.assertIsInstance(item[field], str)"
+        },
+        {
+          "line": 46,
+          "source": "self.assertTrue(item[field])"
+        },
+        {
+          "line": 47,
+          "source": "self.assertNotEqual(item[field], \"unspecified\")"
+        }
+      ]
+    },
+    {
+      "id": "test_source_semantics.SourceSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_source_semantics.py",
+          "line": 26,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "source_file": "tests/test_source_semantics.py",
+      "method_line": 25,
+      "method_ast_sha256": "d0d38ecb4218932e2bfada5375233da76a2dd63d2429cceb9c85f60e2f30b5b2",
+      "assertions": [
+        {
+          "line": 26,
+          "source": "self.assertEqual(self.payload, self.contract)"
+        }
+      ]
+    },
+    {
+      "id": "test_time_semantics.TimeSemanticsContractTest.test_every_internal_capability_has_time_semantics",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_time_semantics.py",
+          "line": 72,
+          "function": "test_every_internal_capability_has_time_semantics"
+        }
+      ],
+      "source_file": "tests/test_time_semantics.py",
+      "method_line": 34,
+      "method_ast_sha256": "0ff77db70353129573bd8c82d7f647a3a6492f8e549c3f3bbcaf876026b75284",
+      "assertions": [
+        {
+          "line": 39,
+          "source": "self.assertEqual(\n            contract[\"schema\"],\n            \"weather_router.consumer.capability_time_semantics.v1\",\n        )"
+        },
+        {
+          "line": 43,
+          "source": "self.assertEqual(set(contract[\"field_states\"]), FIELD_STATES)"
+        },
+        {
+          "line": 44,
+          "source": "self.assertEqual(set(contract[\"freshness_policies\"]), FRESHNESS_POLICIES)"
+        },
+        {
+          "line": 45,
+          "source": "self.assertEqual(set(contract[\"request_time_modes\"]), {\"latest\"})"
+        },
+        {
+          "line": 46,
+          "source": "self.assertEqual(set(assignments), set(providers))"
+        },
+        {
+          "line": 72,
+          "source": "self.assertEqual(count, 280)"
+        },
+        {
+          "line": 50,
+          "source": "self.assertEqual(set(assignments[provider_id]), set(capabilities), provider_id)"
+        },
+        {
+          "line": 53,
+          "source": "self.assertEqual(item[\"request_time_mode\"], \"latest\")"
+        },
+        {
+          "line": 64,
+          "source": "self.assertTrue(\n                    accumulation in ACCUMULATION_STATES\n                    or (isinstance(accumulation, str) and accumulation.startswith(\"P\")),\n                    f\"{provider_id}/{capability_id}\",\n                )"
+        },
+        {
+          "line": 69,
+          "source": "self.assertIn(item[\"freshness_policy\"], FRESHNESS_POLICIES)"
+        },
+        {
+          "line": 62,
+          "source": "self.assertIn(item[field], FIELD_STATES, f\"{provider_id}/{capability_id}\")"
+        }
+      ]
+    },
+    {
+      "id": "test_time_semantics.TimeSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "historical_result": "failure",
+      "stage1_category": 7,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R1-MAP-14",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_time_semantics.py",
+          "line": 32,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "source_file": "tests/test_time_semantics.py",
+      "method_line": 31,
+      "method_ast_sha256": "d0d38ecb4218932e2bfada5375233da76a2dd63d2429cceb9c85f60e2f30b5b2",
+      "assertions": [
+        {
+          "line": 32,
+          "source": "self.assertEqual(self.payload, self.contract)"
+        }
+      ]
+    },
+    {
+      "id": "test_topic_taxonomy.TopicTaxonomyContractTest.test_every_internal_capability_has_valid_topic_assignment",
+      "historical_result": "failure",
+      "stage1_category": 2,
+      "status": "still_failing_unmodified_assertion",
+      "proposal": "R2-CATALOG-COUNTS",
+      "repair_authorized": false,
+      "result": "failure",
+      "failure_locations": [
+        {
+          "path": "tests/test_topic_taxonomy.py",
+          "line": 153,
+          "function": "test_every_internal_capability_has_valid_topic_assignment"
+        }
+      ],
+      "source_file": "tests/test_topic_taxonomy.py",
+      "method_line": 119,
+      "method_ast_sha256": "54adb4c8ede10306ac650efe2505774f5f7115a63ea37a2d782e1aaa724d3466",
+      "assertions": [
+        {
+          "line": 126,
+          "source": "self.assertEqual(set(assignments), set(providers))"
+        },
+        {
+          "line": 153,
+          "source": "self.assertEqual(mapped, 280)"
+        },
+        {
+          "line": 154,
+          "source": "self.assertEqual(exceptions, 0)"
+        },
+        {
+          "line": 131,
+          "source": "self.assertEqual(\n                set(assignments[provider_id]),\n                set(capabilities),\n                provider_id,\n            )"
+        },
+        {
+          "line": 141,
+          "source": "self.assertTrue(topics, f\"{provider_id}/{capability_id}\")"
+        },
+        {
+          "line": 142,
+          "source": "self.assertTrue(\n                        set(topics) <= set(self.flattened),\n                        f\"{provider_id}/{capability_id}: {topics}\",\n                    )"
+        },
+        {
+          "line": 148,
+          "source": "self.assertIn(classification, allowed_exceptions)"
+        },
+        {
+          "line": 149,
+          "source": "self.assertFalse(topics)"
+        },
+        {
+          "line": 150,
+          "source": "self.assertTrue(assignment.get(\"reason\"))"
+        }
+      ]
+    }
+  ],
+  "additional_counterprobe_findings": [
+    {
+      "id": "NODE-UNKNOWN-NEU",
+      "existing_test": "tests/test_git_export_frontend.cjs:130",
+      "old_first_assertion": "tests/test_git_export_frontend.cjs:115 (206 != 001)",
+      "observation": "Zusätzlicher Randfall: unbekannte ID im Discovery-Subset archiviert NEU. Die bisher nicht erreichte Originalassertion in Zeile 130 verwendet eine ID ohne Discovery-Eintrag; diese Originalkonstellation liefert wie erwartet kein Feld. Kein zweiter nachgewiesener Originaltestfehler.",
+      "status": "separat sichtbar gemacht durch synthetische Gegenprobe; kein zusätzlicher Pythonfehler, kein Test übersprungen",
+      "repair_authorized": false
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import unittest
+from wr_public_version_contract import assert_current_version_surfaces
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -252,21 +253,12 @@ class P4TropicalImplementationTest(unittest.TestCase):
         self.assertNotIn("cross_provider_dedup", runtime)
 
     def test_backend_frontend_and_loader_are_version_synchronized(self) -> None:
-        backend = re.search(r'DEV_BUILD_VERSION: Final = "([^"]+)"', self.const)
-        loader_rev = re.search(r'DEV_LOADER_REV: Final = "([^"]+)"', self.const)
-        lab = re.search(r'WR_LAB_BUILD_VERSION = "([^"]+)"', self.lab)
-        loader_build = re.search(r'WR_LAB_BUILD_VERSION = "([^"]+)"', self.loader)
-        loader = re.search(r'LOADER_REV = "([^"]+)"', self.loader)
-        self.assertIsNotNone(backend)
-        self.assertIsNotNone(loader_rev)
-        self.assertIsNotNone(lab)
-        self.assertIsNotNone(loader_build)
-        self.assertIsNotNone(loader)
-        self.assertGreaterEqual(int(backend.group(1).rsplit(".", 1)[1]), 128)
-        self.assertGreaterEqual(int(loader_rev.group(1).rsplit("-", 1)[1]), 131)
-        self.assertEqual(backend.group(1), lab.group(1))
-        self.assertEqual(backend.group(1), loader_build.group(1))
-        self.assertEqual(loader_rev.group(1), loader.group(1))
+        component = ROOT / "custom_components/weather_router"
+        build, generation = assert_current_version_surfaces(self, self.const,
+            (component / "frontend/weather-router-lab.js").read_text(encoding="utf-8"),
+            (component / "frontend/weather-router-lab-dev-loader.js").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(build, (0, 10, 128))
+        self.assertGreaterEqual(generation, 131)
 
 
 if __name__ == "__main__":

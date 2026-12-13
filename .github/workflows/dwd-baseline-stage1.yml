@@ -1,4 +1,4 @@
-name: DWD Baseline Stage 1 - Preservation
+name: DWD Baseline Stage 2A - Preservation and investigation
 on:
   push:
     branches: ['feature/dwd-baseline-repair']
@@ -20,6 +20,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - run: python -m pip install astronomy-engine==2.1.19 timezonefinder==8.2.0 voluptuous==0.16.0 tzdata
       - name: Frozen source and executable preservation (not the full regression)
         env:
@@ -28,6 +31,9 @@ jobs:
           mkdir -p stage1-results
           set -o pipefail
           python -B scripts/dwd_baseline/preservation.py --functional 2>&1 | tee stage1-results/preservation.log
+      - name: Reproduce read-only semantic counterprobes (no repair approval)
+        if: always()
+        run: python -B scripts/dwd_baseline/investigate.py --output stage1-results/semantic-counterprobes.json
       - name: Preserve the full regression outcome without suppressing failures
         if: always()
         env:
@@ -37,7 +43,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: dwd-baseline-stage1-${{ matrix.python-version }}
+          name: dwd-baseline-stage2a-${{ matrix.python-version }}
           path: stage1-results/
           if-no-files-found: error
           retention-days: 30

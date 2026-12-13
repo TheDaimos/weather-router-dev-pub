@@ -7,6 +7,7 @@ import json
 import re
 from pathlib import Path
 import unittest
+from wr_public_version_contract import assert_current_version_surfaces
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -193,22 +194,12 @@ class P3WarnImplementationTest(unittest.TestCase):
             self.assertIn("no_active_matching_warning_not_outside_coverage", source)
 
     def test_build_and_loader_are_not_older_than_warning_runtime(self) -> None:
-        build_match = re.search(
-            r'DEV_BUILD_VERSION: Final = "(\d+)\.(\d+)\.(\d+)"',
-            self.const_source,
-        )
-        loader_match = re.search(
-            r'DEV_LOADER_REV: Final = "0\.10-loader-(\d+)"',
-            self.const_source,
-        )
-        self.assertIsNotNone(build_match)
-        self.assertIsNotNone(loader_match)
-        assert build_match is not None
-        assert loader_match is not None
-        build = tuple(int(item) for item in build_match.groups())
-        loader = int(loader_match.group(1))
+        component = ROOT / "custom_components/weather_router"
+        build, generation = assert_current_version_surfaces(self, self.const_source,
+            (component / "frontend/weather-router-lab.js").read_text(encoding="utf-8"),
+            (component / "frontend/weather-router-lab-dev-loader.js").read_text(encoding="utf-8"))
         self.assertGreaterEqual(build, (0, 10, 120))
-        self.assertGreaterEqual(loader, 123)
+        self.assertGreaterEqual(generation, 123)
 
     def test_no_provider_priority_or_dedup_contract_is_added(self) -> None:
         raw = MAP_PATH.read_text(encoding="utf-8").lower()

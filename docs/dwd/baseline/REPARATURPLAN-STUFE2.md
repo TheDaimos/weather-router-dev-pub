@@ -2,6 +2,8 @@
 
 **Christian Köhler – ursprünglicher Schöpfer und Projektgründer.**
 
+**Historischer Plan aus Stufe 1. Aktueller Freigabeumfang: ausschließlich S2-01/S2-02 sowie Untersuchung S2-03..06, siehe [AUFTRAG-STUFE2A.md](AUFTRAG-STUFE2A.md). Weitergehende Reparaturen bleiben gesperrt.**
+
 Stufe 1, Stand 13.12.2026. Arbeitsbasis ausschließlich
 `4cd553e0140fe61e32a18b1802db6d46ce06f2ce` (WeatherRouter 1.0.3,
 Loader `1.0-loader-333`). Kein Reparaturpunkt dieses Plans wurde umgesetzt.

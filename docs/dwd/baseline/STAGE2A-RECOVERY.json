@@ -1,0 +1,54 @@
+{
+  "creator": "Christian Köhler",
+  "handoff_commit": "e06cac62400f097ff6a85da6291f826aedcdfb96",
+  "old_30_artifacts_hashes_reverified": true,
+  "prechange_git_and_zip_restored": true,
+  "runtime_blobs_identical": 183,
+  "lfs_payloads_restored": 38,
+  "source_files_restored": 472,
+  "operator_package_entries_hash_verified": 36,
+  "physical_external_copy": "NOT_PERFORMED; operator transfer kit prepared locally",
+  "ha_dra_restore_tested": false,
+  "artifacts": [
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/stage2A-prechange-e06cac6/source.bundle",
+      "bytes": 2348999,
+      "sha256": "9a32c59d359068cae9cbdfc239c9e0725e4f2fe7ac90c8feddd0fcf6a7801fe6"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/stage2A-prechange-e06cac6/source.zip",
+      "bytes": 2882922,
+      "sha256": "fdea66b8f5eb3036b042b0727d943f8e2ea6a9cf1cec83992b187ddd7d908107"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/stage2A-prechange-e06cac6/lfs.zip",
+      "bytes": 91167895,
+      "sha256": "831c0b2e47007f29e0c747a8ce916a29c63897ae07736bbbf4b5c866aca09495"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/stage2A-prechange-e06cac6/inventory.json",
+      "bytes": 116115,
+      "sha256": "c2b68d73993a6b71cc511ca8b65f3b03d4437414e5ae1d541b6de02685081a9a"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/stage2A-prechange-e06cac6/restore-result.json",
+      "bytes": 292,
+      "sha256": "6cc6ec428f21e16bfe47708d0e19dba3be0c0494e74763731404c7dad1719e9d"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-e06cac6/SHA256SUMS.txt",
+      "bytes": 104,
+      "sha256": "2496c3d5ab3f05e6a30480b39d68eff937f66fe515962247a6d8a41b634fdf2b"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-e06cac6/TRANSFER-MANIFEST.json",
+      "bytes": 6861,
+      "sha256": "8e84eb04c8d69cfbd2378b2a011f9b70f9fb2b558f8623bba1aed51d87e4cc1f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-e06cac6/WR-DWD-Recovery-Operator-e06cac6.zip",
+      "bytes": 289313447,
+      "sha256": "af8782f9c389bede0517164b3756812b980ae572b13199bd19febc0c14e85364"
+    }
+  ]
+}

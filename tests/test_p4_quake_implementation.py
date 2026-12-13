@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import unittest
+from wr_public_version_contract import assert_current_version_surfaces
 
 ROOT = Path(__file__).resolve().parents[1]
 MAP_PATH = ROOT / "custom_components" / "weather_router" / "consumer_capability_map.json"
@@ -137,16 +138,12 @@ class P4QuakeImplementationTest(unittest.TestCase):
             self.assertIn(field, props)
 
     def test_versions(self):
-        backend = re.search(r'DEV_BUILD_VERSION: Final = "([^"]+)"', self.const).group(1)
-        loader_rev = re.search(r'DEV_LOADER_REV: Final = "([^"]+)"', self.const).group(1)
-        lab = re.search(r'WR_LAB_BUILD_VERSION = "([^"]+)"', self.lab).group(1)
-        loader_build = re.search(r'WR_LAB_BUILD_VERSION = "([^"]+)"', self.loader).group(1)
-        loader = re.search(r'LOADER_REV = "([^"]+)"', self.loader).group(1)
-        self.assertGreaterEqual(int(backend.rsplit(".", 1)[1]), 130)
-        self.assertGreaterEqual(int(loader_rev.rsplit("-", 1)[1]), 133)
-        self.assertEqual(backend, lab)
-        self.assertEqual(backend, loader_build)
-        self.assertEqual(loader_rev, loader)
+        component = ROOT / "custom_components/weather_router"
+        build, generation = assert_current_version_surfaces(self, self.const,
+            (component / "frontend/weather-router-lab.js").read_text(encoding="utf-8"),
+            (component / "frontend/weather-router-lab-dev-loader.js").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(build, (0, 10, 130))
+        self.assertGreaterEqual(generation, 133)
 
 
 if __name__ == "__main__":
