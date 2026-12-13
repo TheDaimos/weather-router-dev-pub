@@ -1,4 +1,4 @@
-# WR-DWD-BASELINE-01 – Abschluss R10-Fall-B / R11
+# WR-DWD-BASELINE-01 – R12 Strukturabschluss
 
 Christian Köhler – ursprünglicher Schöpfer, Projektgründer und Auftraggeber.
 
@@ -7,33 +7,33 @@ Christian Köhler – ursprünglicher Schöpfer, Projektgründer und Auftraggebe
 | Feld | Verifizierter Stand |
 |---|---|
 | Repository / Branch | `TheDaimos/weather-router-dev-pub` / ausschließlich `feature/dwd-baseline-repair` |
-| Bestätigter Ausgangsstand | `37ef07a5c99e742703a971ec06468731000eb81d` |
-| Geprüfter Codecommit | `0bf5d519fd2f87e271dfb5a1bdd77131728ed9b3`; danach nur Abschlussdokumentation/Evidenz |
-| R10 | Zusätzliche ausdrückliche GBIF-Zustimmung administrativ erteilbar, strikt validiert, persistent und widerrufbar; zentrale GBIF-Abrufschranke schützt auch originale Direktaufrufe und Diagnostik |
-| R11 | 38 historische vollständige Provideridentitäten plus genau OPERA; fehlende/zusätzliche/ausgetauschte/doppelte Provider abgelehnt |
-| Python gesamt | **1215/1215 bestanden**, null Fehler, Fehlschläge oder übersprungene Tests; lokal und öffentliche Python 3.12/3.13 |
-| Preservation | **139/139 bestanden**, alle bisherigen 115 Identitäten erhalten |
-| Historische Probleme | **107/107 Pythonproblemidentitäten behoben**, keine neue finale Pythonproblemidentität |
-| Strukturfolgebefund | **227 statt 230 öffentliche Fähigkeiten erwartet**; historische Capabilityzählung jetzt erreicht, kein weiterer Fix autorisiert |
-| Öffentliche CI | Preservation **grün**, public-ci **rot ausschließlich wegen Struktur**; keine Gesamtfreigabe |
-| Node / JS / Datenschutz / Distribution | Bestanden, ursprünglicher Export unverändert erhalten |
-| Mond / OPERA | 18 Mondtests und sechs Default-/Freigabe-/Aktualitätsprüfungen bestanden; Runtime unverändert |
-| Runtime | 175/183 Originalblobs identisch; sechs genehmigte vorhandene Dateien plus neues GBIF-Modul dieser Iteration; frühere GVP-/Exportkorrekturen unverändert |
-| Defaults und Verträge | Allgemeine Provider-/Domaindefaults, gespeicherte AUS-/Leerlistenentscheidungen, Entitäten und öffentliche Consumer-V1/V2-Verträge unverändert |
-| Recovery | Ausgangsstand und neuer Code tatsächlich aus Bundle/ZIP/LFS wiederhergestellt; alte 128 Artefakte erneut gehasht, neues Betreiberpaket separat lokal vorbereitet |
-| Grenzen | Keine physisch externe Kopie, keine reale HA-/DRA-Wiederherstellung oder Installation; keine VM kontaktiert |
-| Weitere Arbeit | Zusätzliche Strukturkorrekturen, DWD-Kern, Merge und Veröffentlichung nicht freigegeben |
+| Bestätigter Ausgangsstand | `ec72ceb781f949eda30c643d89ed0cffc3931345` |
+| Geprüfter Codecommit | `a93d1a821b1de86083355b8a6b41eed006b4685f`; danach ausschließlich Dokumentation/Evidenz |
+| R12 | Vollständige historische 38/280/227-Identitäten und Semantik plus genau genehmigtes OPERA-Delta; strikter JSON-Duplikatschutz |
+| Weitere gedeckte Altannahmen | Zweite Provider-ID-Liste plus OPERA; allgemeine Initialdefaults mit tatsächlichem R3-Verhaltensnachweis und Erhalt gespeicherter AUS-/Leerlistenentscheidungen |
+| Python gesamt | **1237/1237 bestanden**, null Fehler/Fehlschläge/übersprungen, lokal und öffentliche Python 3.12/3.13 |
+| Preservation | **161/161 bestanden**, alle bisherigen 139 Identitäten erhalten |
+| Historische Probleme | **107/107 behoben**, keine neue finale Pythonproblemidentität |
+| Struktur / Verträge | Vollständig bis zum letzten Prüfpunkt **grün**, keine offenen Strukturblocker |
+| Öffentliche CI | Beide Workflows und beide Pythonversionen **vollständig grün** |
+| Runtime / Verträge | **184/184 aktuelle Runtimeblobs und sämtliche Vertragsdateien unverändert** gegenüber ec72ceb; GBIF/GVP/Exportfix erhalten |
+| Node / JS / Datenschutz / Distribution | Bestanden, Originalexport unverändert |
+| Mond / OPERA / GBIF | Mond18, OPERA6 und bestehende GBIF-Admin-/Abrufschutzmatrix bestanden |
+| Recovery | Ausgangsstand und neuer Code tatsächlich aus Bundle/ZIP/LFS wiederhergestellt; alte 160 Artefakthashes erneut verifiziert, neuer lokaler Betreibertransfer vorbereitet |
+| VM109-Realabnahme | Konkreter eigenständig ausführbarer Plan erstellt; **nicht ausgeführt**, Installation weiterhin gesperrt |
+| Grenzen | Keine physisch externe Kopie und keine reale HA-/DRA-Wiederherstellung, keine VM kontaktiert, PROD VM101 unverändert |
+| Freigabegrenze | Auch grüne CI autorisiert keinen Merge/Release, keine HA-Installation und keinen DWD-Kern |
 
-[Vollständiger Prüfbericht](R10-R11-PRUEFBERICHT.md), [Änderungs-/Abrufpfadinventar](R10-R11-IMPLEMENTIERUNGSINVENTAR.md),
-[einzelne Ausnahmen](R10-R11-EXCEPTIONS.json), [alle 107 IDs/Befundvergleich](R10-R11-FINDINGS.json),
-[Recovery und SHA256](R10-R11-RECOVERY.json), [Consent-/Optionsrückfall](R10-R11-RECOVERY-LEITFADEN.md).
+[Vollständiger Prüfbericht](R12-PRUEFBERICHT.md), [HA-DEV-Realabnahmeplan](R12-HA-DEV-REALABNAHMEPLAN.md),
+[einzelne Ausnahmen/strikter Bestandsschutz](R12-PRESERVATION.json),
+[vollständige Runtime-/Vertragsidentitäten](R12-RUNTIME-IDENTITY.json),
+[107 IDs und Befundvergleich](R12-FINDINGS.json), [Recovery und SHA256](R12-RECOVERY.json).
 
-[Preservation 49155248698](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49155248698),
-[public-ci 49155248703](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49155248703),
-[CI-Artefakte/Jobs](R10-R11-CI-RESULTS.json), [lokale Regression](R10-R11-REGRESSION.json).
+[Preservation 49166723994](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49166723994),
+[public-ci 49166724081](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49166724081),
+[CI-Artefakte/Jobs](R12-CI-RESULTS.json), [lokale Regression](R12-REGRESSION.json).
 
-Der Abschlusscommit enthält nur Dokumentation/Evidenz. Anschließend tatsächlichen
-Remote-HEAD erneut lesen, sauberen Arbeitsbaum und geschützte Referenzen bestätigen;
-finales Bundle und versionierter lokaler Übergabenachweis sichern diesen Stand.
-Vorige Berichte und Sicherungen bleiben erhalten. Kein Merge/Release, kein DWD-Kern,
-keine privaten Actions, keine Änderungen an main/geschützten Branches/Tags/PROD VM101.
+Nach reinem Dokumentationsabschluss tatsächlichen Remote-HEAD erneut lesen und
+geschützte Referenzen bestätigen. Finales Bundle und versionierter lokaler
+Übergabenachweis sichern diesen Stand. Alle früheren Nachweise und Sicherungen bleiben
+erhalten. Keine main-/Tag-/Release-/geschützte Branchänderung und keine private Action.

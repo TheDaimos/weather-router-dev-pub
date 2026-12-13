@@ -58,3 +58,12 @@ Stufe 2 und DWD 2a.2 bleiben gesperrt/zurückgestellt.
 - Code 0bf5d519fd2f87e271dfb5a1bdd77131728ed9b3: 1215/1215 Python, 139/139 Preservation einschließlich alter 115 lokal und je öffentlicher Pythonversion 3.12/3.13; Mond18, OPERA6, Node/JS/Verteilungsschutz bestanden. Preservation-CI grün; public-ci ausschließlich Struktur rot.
 - Neuer Code aus Bundle/ZIP/LFS tatsächlich wiederhergestellt: 535 Quelldateien, 184 Runtimekomponenten, 38 LFS-Payloads. 175/183 Originalruntimeblobs identisch; voriger GVP-/Exportfix unverändert. Neue sechs vorhandene Dateien und ein neues GBIF-Schutzmodul isoliert genehmigt.
 - Recovery-/Optionsrückfallleitfaden, neue einzelne Hash-/Blobausnahmen, CI-/Regressionsbelege und lokaler Betreibertransfer dokumentiert. Reale HA-/DRA-Abnahme und physisch externe Kopie offen. Verbindlicher STOPP.
+
+## R12 – vollständiger Strukturabschluss und Gesamtregression
+
+- Ausgangsstand ec72ceb tatsächlich aus Bundle/ZIP/LFS wiederhergestellt; Unterbrechungsstand ohne unvollständige Dateien/Testläufe rekonstruiert und erhalten.
+- Exakte historische 38/280/227-Identitäten plus ausschließlich genehmigte OPERA-Metadaten; vollständige Semantik/Consumer-Zuordnungen und strikter Duplikatschutz. Zwei weitere alte Providerprüfannahmen innerhalb R1/R2/R3 modernisiert, sonstige Strukturprüfungen per AST erhalten.
+- 22 additive Negativ-/Scope-/Runtimegegenproben, alle bisherigen 139 Identitäten erhalten: 161/161 Preservation. 184/184 aktuelle Runtimeblobs und alle Verträge unverändert, auch gegenüber früher zulässigen älteren Blobs strikt geschützt.
+- Code a93d1a821b1de86083355b8a6b41eed006b4685f: 1237/1237 Python, Struktur bis zum letzten Prüfpunkt, Verträge, Node/JS, Verteilungsschutz, Mond18, OPERA6 und GBIF-Schutz bestanden. Beide öffentlichen Workflows unter Python 3.12/3.13 erstmals vollständig grün.
+- Neuer Code aus Bundle/ZIP/LFS tatsächlich wiederhergestellt: 545 Quelldateien, 184 Runtimekomponenten, 38 LFS-Payloads. Alle vorigen 160 Artefakthashes erneut bestätigt, neuer vollständiger lokaler Betreibertransfer vorbereitet.
+- Konkreten VM109-Realabnahme-/Backup-/DRA-/Konfigurationsrestoreplan erstellt, nichts installiert. Reale HA-/DRA-Abnahme und physisch externe Kopie offen. STOPP; kein Merge/Release/DWD-Kern.

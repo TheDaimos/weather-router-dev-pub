@@ -1,0 +1,960 @@
+{
+  "creator": "Christian Köhler",
+  "input_commit": "ec72ceb781f949eda30c643d89ed0cffc3931345",
+  "tested_code_commit": "a93d1a821b1de86083355b8a6b41eed006b4685f",
+  "runtime_total": 184,
+  "runtime_unchanged": 184,
+  "runtime_files": [
+    {
+      "path": "custom_components/weather_router/__init__.py",
+      "before_git_blob": "48681a46b054e6678bd1f0bf6b3bc87a0b3d0d7a",
+      "after_git_blob": "48681a46b054e6678bd1f0bf6b3bc87a0b3d0d7a"
+    },
+    {
+      "path": "custom_components/weather_router/brand/icon.png",
+      "before_git_blob": "ba7b01f6e3240a0182f61a1e3f6e3a200b22b923",
+      "after_git_blob": "ba7b01f6e3240a0182f61a1e3f6e3a200b22b923"
+    },
+    {
+      "path": "custom_components/weather_router/brand/icon@2x.png",
+      "before_git_blob": "dbc64c8dc4df9c0c245d19b9d2ddf671de73b919",
+      "after_git_blob": "dbc64c8dc4df9c0c245d19b9d2ddf671de73b919"
+    },
+    {
+      "path": "custom_components/weather_router/config_flow.py",
+      "before_git_blob": "ad5ef3f52c01f59e6e6cd0bfff2085f722594033",
+      "after_git_blob": "ad5ef3f52c01f59e6e6cd0bfff2085f722594033"
+    },
+    {
+      "path": "custom_components/weather_router/const.py",
+      "before_git_blob": "a44d1fd58e1897856507e22604058dafa7a92408",
+      "after_git_blob": "a44d1fd58e1897856507e22604058dafa7a92408"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_api.py",
+      "before_git_blob": "3fd81ccab15a989d4c157ed8528a683a7f1ec3ab",
+      "after_git_blob": "3fd81ccab15a989d4c157ed8528a683a7f1ec3ab"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_api_monitor.py",
+      "before_git_blob": "2f8f59199873ba0e0a05350500ea5050dae27897",
+      "after_git_blob": "2f8f59199873ba0e0a05350500ea5050dae27897"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_api_monitor_ws.py",
+      "before_git_blob": "2ea10bc8b5384fd265245a4ed3d942da4b43039b",
+      "after_git_blob": "2ea10bc8b5384fd265245a4ed3d942da4b43039b"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_capability_map.json",
+      "before_git_blob": "4eb2f50e377d75283ded5b9ee4cfdb41a34111b7",
+      "after_git_blob": "4eb2f50e377d75283ded5b9ee4cfdb41a34111b7"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_event_time_policies.v1.json",
+      "before_git_blob": "b597f7793d79f706ea447ba94d403d3e3a5b8bbc",
+      "after_git_blob": "b597f7793d79f706ea447ba94d403d3e3a5b8bbc"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_event_time_policy.py",
+      "before_git_blob": "08c55a1221d175b35c40f33ca9eb097e22543ef3",
+      "after_git_blob": "08c55a1221d175b35c40f33ca9eb097e22543ef3"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_hazard_event_types.json",
+      "before_git_blob": "a78f8b8140cb0dd838745f2936e783f7bb746e2f",
+      "after_git_blob": "a78f8b8140cb0dd838745f2936e783f7bb746e2f"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_profiles.py",
+      "before_git_blob": "5f30d45161bb408036b21b00b6fd9dfd9d8d5d52",
+      "after_git_blob": "5f30d45161bb408036b21b00b6fd9dfd9d8d5d52"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_raster_mosaic_api.py",
+      "before_git_blob": "90302df8c388c44b6ad34bec2b8e39ad2f9a1e50",
+      "after_git_blob": "90302df8c388c44b6ad34bec2b8e39ad2f9a1e50"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_routing_policy.py",
+      "before_git_blob": "37b02dacd0369d80bf30b109fc9b0e45682067c7",
+      "after_git_blob": "37b02dacd0369d80bf30b109fc9b0e45682067c7"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_synoptic_api.py",
+      "before_git_blob": "d35f6d991efcc9332d71b7e3812f93589c9a6c7f",
+      "after_git_blob": "d35f6d991efcc9332d71b7e3812f93589c9a6c7f"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_temperature_field_api.py",
+      "before_git_blob": "99028a9a995200541140a101bc91885feb19a64d",
+      "after_git_blob": "99028a9a995200541140a101bc91885feb19a64d"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_time_contract.py",
+      "before_git_blob": "ce270ed19e03f44959f866db3d9474b898e29cbf",
+      "after_git_blob": "ce270ed19e03f44959f866db3d9474b898e29cbf"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_wind_field_api.py",
+      "before_git_blob": "d939490471dfaa15d25e67d5a12a058f22412352",
+      "after_git_blob": "d939490471dfaa15d25e67d5a12a058f22412352"
+    },
+    {
+      "path": "custom_components/weather_router/d2_trace.py",
+      "before_git_blob": "2fbc8d60756fa89763ceeb1013c91c46b0657ca8",
+      "after_git_blob": "2fbc8d60756fa89763ceeb1013c91c46b0657ca8"
+    },
+    {
+      "path": "custom_components/weather_router/data/gpm_precipitation_rate_legend.json",
+      "before_git_blob": "3bd9c71e14201b0f88502f95ce9093c6397e6393",
+      "after_git_blob": "3bd9c71e14201b0f88502f95ce9093c6397e6393"
+    },
+    {
+      "path": "custom_components/weather_router/diagnostic_center.py",
+      "before_git_blob": "1a2b69fc3b61b54867be2781286a47fb706655de",
+      "after_git_blob": "1a2b69fc3b61b54867be2781286a47fb706655de"
+    },
+    {
+      "path": "custom_components/weather_router/diagnostics.py",
+      "before_git_blob": "ee772527a85a7e40df4bd15d398a46ff6370e0fc",
+      "after_git_blob": "ee772527a85a7e40df4bd15d398a46ff6370e0fc"
+    },
+    {
+      "path": "custom_components/weather_router/dwd_frame_mask.py",
+      "before_git_blob": "e2fcfd7fe98bcd6c3f2a44f82bb0d012ef46747a",
+      "after_git_blob": "e2fcfd7fe98bcd6c3f2a44f82bb0d012ef46747a"
+    },
+    {
+      "path": "custom_components/weather_router/dwd_mask_auto.py",
+      "before_git_blob": "5224a32a3bca75eb8c5f5e11357c74441a28b1c4",
+      "after_git_blob": "5224a32a3bca75eb8c5f5e11357c74441a28b1c4"
+    },
+    {
+      "path": "custom_components/weather_router/dwd_mask_scheduler.py",
+      "before_git_blob": "e3356cb837b793a118bc974ea2ea37a3803008c2",
+      "after_git_blob": "e3356cb837b793a118bc974ea2ea37a3803008c2"
+    },
+    {
+      "path": "custom_components/weather_router/extensions.py",
+      "before_git_blob": "15b1fc49e4e041391e5c7afd3ea73c649d0b079d",
+      "after_git_blob": "15b1fc49e4e041391e5c7afd3ea73c649d0b079d"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/assets/branding/README.md",
+      "before_git_blob": "bb8652eab8606ad70a7d106d31fddea7b4c50bc8",
+      "after_git_blob": "bb8652eab8606ad70a7d106d31fddea7b4c50bc8"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/assets/branding/weather-router-brandmark.png",
+      "before_git_blob": "dbc64c8dc4df9c0c245d19b9d2ddf671de73b919",
+      "after_git_blob": "dbc64c8dc4df9c0c245d19b9d2ddf671de73b919"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/assets/branding/weather-router-emblem.png",
+      "before_git_blob": "c06015b2c327af90eea5c3969ba839a12aa939ab",
+      "after_git_blob": "c06015b2c327af90eea5c3969ba839a12aa939ab"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/gewitterradar_target_symbol.svg",
+      "before_git_blob": "480bc8774839113751b7919cf6b737935a75c202",
+      "after_git_blob": "480bc8774839113751b7919cf6b737935a75c202"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-help.html",
+      "before_git_blob": "1308cb86114bb64b8ae8e7883d2bca483504f949",
+      "after_git_blob": "1308cb86114bb64b8ae8e7883d2bca483504f949"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-biological.js",
+      "before_git_blob": "327dfe3f86df3bafc80e158c13061c54163ea6e7",
+      "after_git_blob": "327dfe3f86df3bafc80e158c13061c54163ea6e7"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-branding.js",
+      "before_git_blob": "7d526348ab36b45de442da5dd3c116ee030902a9",
+      "after_git_blob": "7d526348ab36b45de442da5dd3c116ee030902a9"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-consumer-api.js",
+      "before_git_blob": "b4d58d776a5ed363612c324b88fec991a81bfa17",
+      "after_git_blob": "b4d58d776a5ed363612c324b88fec991a81bfa17"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-dev-loader.js",
+      "before_git_blob": "c0e9b4f8a44e189ebacaaec725b3dcaae039663f",
+      "after_git_blob": "c0e9b4f8a44e189ebacaaec725b3dcaae039663f"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-diagnostics.js",
+      "before_git_blob": "5fc9333be64372474186811f48eb0ea602d8cda8",
+      "after_git_blob": "5fc9333be64372474186811f48eb0ea602d8cda8"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-event-log.js",
+      "before_git_blob": "cd91f87b622794e7a7613fa0c643e1397a288992",
+      "after_git_blob": "cd91f87b622794e7a7613fa0c643e1397a288992"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-frame-buffer.js",
+      "before_git_blob": "980666aa2cc07bcbf6b80601432a57644b0f564e",
+      "after_git_blob": "980666aa2cc07bcbf6b80601432a57644b0f564e"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-hazards.js",
+      "before_git_blob": "3db4c9a7f3fb1178d46cb1e619d8f6fbc164f023",
+      "after_git_blob": "3db4c9a7f3fb1178d46cb1e619d8f6fbc164f023"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-legends.js",
+      "before_git_blob": "407e967605becc2dc99094f7244645240e9ebe46",
+      "after_git_blob": "407e967605becc2dc99094f7244645240e9ebe46"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-log-export.js",
+      "before_git_blob": "55cb25c7defe4c92033b9e007d444de3b3494540",
+      "after_git_blob": "55cb25c7defe4c92033b9e007d444de3b3494540"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-map-workspace.js",
+      "before_git_blob": "36cd145d6f05816248c7a0318a15ba38f2705037",
+      "after_git_blob": "36cd145d6f05816248c7a0318a15ba38f2705037"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-raster-stability.js",
+      "before_git_blob": "d648d6a0c22dcd59bd218b8b364d6931ba65d0c7",
+      "after_git_blob": "d648d6a0c22dcd59bd218b8b364d6931ba65d0c7"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js",
+      "before_git_blob": "ce3a73eae17f998673bfbacba1a98acb09898917",
+      "after_git_blob": "ce3a73eae17f998673bfbacba1a98acb09898917"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-routing.js",
+      "before_git_blob": "4b1a0b482a2a78cdd25205f9b8d091b475952d31",
+      "after_git_blob": "4b1a0b482a2a78cdd25205f9b8d091b475952d31"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-timeline.js",
+      "before_git_blob": "b07aa54bd2630258d11a87be58bc421e816115a8",
+      "after_git_blob": "b07aa54bd2630258d11a87be58bc421e816115a8"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-v010-mapselect.js",
+      "before_git_blob": "c9d8c0b9d8a0f95a453ee0e63f83eff5a0752873",
+      "after_git_blob": "c9d8c0b9d8a0f95a453ee0e63f83eff5a0752873"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab.js",
+      "before_git_blob": "a221c6b82a448b638cb4cf1055978c3a2158bf22",
+      "after_git_blob": "a221c6b82a448b638cb4cf1055978c3a2158bf22"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-overview.html",
+      "before_git_blob": "ee4cb80f74707607e696e23dd8b6ada8c1f65123",
+      "after_git_blob": "ee4cb80f74707607e696e23dd8b6ada8c1f65123"
+    },
+    {
+      "path": "custom_components/weather_router/gbif_consent.py",
+      "before_git_blob": "db70591899d5a4f9498e880b5d41607135fb8248",
+      "after_git_blob": "db70591899d5a4f9498e880b5d41607135fb8248"
+    },
+    {
+      "path": "custom_components/weather_router/lightning_semantics.py",
+      "before_git_blob": "e1d21ac07be3f3c7d11d0a0a61f0a6d10c28add5",
+      "after_git_blob": "e1d21ac07be3f3c7d11d0a0a61f0a6d10c28add5"
+    },
+    {
+      "path": "custom_components/weather_router/log_git_export.py",
+      "before_git_blob": "434e92d22f06883f889b4c15567944de2b6a523f",
+      "after_git_blob": "434e92d22f06883f889b4c15567944de2b6a523f"
+    },
+    {
+      "path": "custom_components/weather_router/manifest.json",
+      "before_git_blob": "9b00da8a813295ca5681cadc724b1ce42278d6ff",
+      "after_git_blob": "9b00da8a813295ca5681cadc724b1ce42278d6ff"
+    },
+    {
+      "path": "custom_components/weather_router/moon_engine.py",
+      "before_git_blob": "97dc60b208272cb971f714bf84622b6c23754094",
+      "after_git_blob": "97dc60b208272cb971f714bf84622b6c23754094"
+    },
+    {
+      "path": "custom_components/weather_router/moon_websocket.py",
+      "before_git_blob": "87f42893b435dab9d25df5d8cfc6f9079e93d4ea",
+      "after_git_blob": "87f42893b435dab9d25df5d8cfc6f9079e93d4ea"
+    },
+    {
+      "path": "custom_components/weather_router/nasa_legend.py",
+      "before_git_blob": "06e36ac98e6c70f8c19dc30a48dbbff809c604a4",
+      "after_git_blob": "06e36ac98e6c70f8c19dc30a48dbbff809c604a4"
+    },
+    {
+      "path": "custom_components/weather_router/nasa_mosaic.py",
+      "before_git_blob": "bfa699f7ed9c36006f1b2536e6298611585bcfb4",
+      "after_git_blob": "bfa699f7ed9c36006f1b2536e6298611585bcfb4"
+    },
+    {
+      "path": "custom_components/weather_router/nasa_mosaic_settings.py",
+      "before_git_blob": "21d13724a3dd95eeb460272d28250e7683c1b677",
+      "after_git_blob": "21d13724a3dd95eeb460272d28250e7683c1b677"
+    },
+    {
+      "path": "custom_components/weather_router/nasa_primary_policy.py",
+      "before_git_blob": "a680aefe5fc7fa0866303ffc28bec661eda4e06b",
+      "after_git_blob": "a680aefe5fc7fa0866303ffc28bec661eda4e06b"
+    },
+    {
+      "path": "custom_components/weather_router/native_legend_contract.py",
+      "before_git_blob": "c5c334a6e61287879e166edc170c2f98014b7a2b",
+      "after_git_blob": "c5c334a6e61287879e166edc170c2f98014b7a2b"
+    },
+    {
+      "path": "custom_components/weather_router/opera_cog_fetch.py",
+      "before_git_blob": "e12018bbe39d12697281c0517b32cc0b64909f19",
+      "after_git_blob": "e12018bbe39d12697281c0517b32cc0b64909f19"
+    },
+    {
+      "path": "custom_components/weather_router/opera_cog_reference.py",
+      "before_git_blob": "21e86269d3091c78a3f1658f1efc586f7bf21ca5",
+      "after_git_blob": "21e86269d3091c78a3f1658f1efc586f7bf21ca5"
+    },
+    {
+      "path": "custom_components/weather_router/opera_cog_tiles.py",
+      "before_git_blob": "404be24f19ca881808b803a503ac31cd8698740d",
+      "after_git_blob": "404be24f19ca881808b803a503ac31cd8698740d"
+    },
+    {
+      "path": "custom_components/weather_router/opera_config.py",
+      "before_git_blob": "b1555705f17cfa7efd37c49b2f1ab1f0d1c5bdc9",
+      "after_git_blob": "b1555705f17cfa7efd37c49b2f1ab1f0d1c5bdc9"
+    },
+    {
+      "path": "custom_components/weather_router/opera_frame_cache.py",
+      "before_git_blob": "062803d99d3edf3a4a228676698695de8f871cf1",
+      "after_git_blob": "062803d99d3edf3a4a228676698695de8f871cf1"
+    },
+    {
+      "path": "custom_components/weather_router/opera_ha_core_runtime_ws.py",
+      "before_git_blob": "3dbddbe0b959b2c386590761bbef5fe3989c1365",
+      "after_git_blob": "3dbddbe0b959b2c386590761bbef5fe3989c1365"
+    },
+    {
+      "path": "custom_components/weather_router/opera_ha_dev_gate.py",
+      "before_git_blob": "2a8094ac81b7ef27569e3da58a0681ad10c6ef54",
+      "after_git_blob": "2a8094ac81b7ef27569e3da58a0681ad10c6ef54"
+    },
+    {
+      "path": "custom_components/weather_router/opera_historical_compare.py",
+      "before_git_blob": "f74c17b8948e487232f1a0b930505ab4af009743",
+      "after_git_blob": "f74c17b8948e487232f1a0b930505ab4af009743"
+    },
+    {
+      "path": "custom_components/weather_router/opera_historical_diagnostic.py",
+      "before_git_blob": "b1b512e57fa06118bd336bb1e95bfd90d46d1130",
+      "after_git_blob": "b1b512e57fa06118bd336bb1e95bfd90d46d1130"
+    },
+    {
+      "path": "custom_components/weather_router/opera_historical_export.py",
+      "before_git_blob": "864c13c388a3378c2c59c8667d29c8bedb7cd060",
+      "after_git_blob": "864c13c388a3378c2c59c8667d29c8bedb7cd060"
+    },
+    {
+      "path": "custom_components/weather_router/opera_meteogate_discovery.py",
+      "before_git_blob": "35a2e78c099547738e5294e7aa62706da1d3b0d0",
+      "after_git_blob": "35a2e78c099547738e5294e7aa62706da1d3b0d0"
+    },
+    {
+      "path": "custom_components/weather_router/opera_monitor.py",
+      "before_git_blob": "1e33e4b913c3758037e811ee25bf086d69366b54",
+      "after_git_blob": "1e33e4b913c3758037e811ee25bf086d69366b54"
+    },
+    {
+      "path": "custom_components/weather_router/opera_native_channel.py",
+      "before_git_blob": "95c6b6d8f406ee00c1ecd224ca37a244dba383bc",
+      "after_git_blob": "95c6b6d8f406ee00c1ecd224ca37a244dba383bc"
+    },
+    {
+      "path": "custom_components/weather_router/opera_native_contract.py",
+      "before_git_blob": "a308b92e6e2e83b6f3de085219f462255d8be044",
+      "after_git_blob": "a308b92e6e2e83b6f3de085219f462255d8be044"
+    },
+    {
+      "path": "custom_components/weather_router/opera_native_maintenance_contract.py",
+      "before_git_blob": "8dc126afebba869056e990a0a619bbcf1fa42118",
+      "after_git_blob": "8dc126afebba869056e990a0a619bbcf1fa42118"
+    },
+    {
+      "path": "custom_components/weather_router/opera_native_package.py",
+      "before_git_blob": "4d172d40a729c229ecc1f3cff3511e98dd60bbc4",
+      "after_git_blob": "4d172d40a729c229ecc1f3cff3511e98dd60bbc4"
+    },
+    {
+      "path": "custom_components/weather_router/opera_native_release_contract.py",
+      "before_git_blob": "6aa7f00a7fa8f0c095feda60429245c3badefa76",
+      "after_git_blob": "6aa7f00a7fa8f0c095feda60429245c3badefa76"
+    },
+    {
+      "path": "custom_components/weather_router/opera_observation_coverage.py",
+      "before_git_blob": "35af32e08081195763bcc1b919436b3d5d3ca4ab",
+      "after_git_blob": "35af32e08081195763bcc1b919436b3d5d3ca4ab"
+    },
+    {
+      "path": "custom_components/weather_router/opera_odim_geographic.py",
+      "before_git_blob": "568b63defdab746ee0fbe2e23411f7ad9cac1646",
+      "after_git_blob": "568b63defdab746ee0fbe2e23411f7ad9cac1646"
+    },
+    {
+      "path": "custom_components/weather_router/opera_odim_geometry.py",
+      "before_git_blob": "fc371b05ab678e78183bda85593eb147d565de0f",
+      "after_git_blob": "fc371b05ab678e78183bda85593eb147d565de0f"
+    },
+    {
+      "path": "custom_components/weather_router/opera_odim_metadata.py",
+      "before_git_blob": "4b3461af7f5de92d2e59310fda4034d3cb69f114",
+      "after_git_blob": "4b3461af7f5de92d2e59310fda4034d3cb69f114"
+    },
+    {
+      "path": "custom_components/weather_router/opera_odim_pixels.py",
+      "before_git_blob": "227385a88cc9d65b1e1926ada59a025709d62f35",
+      "after_git_blob": "227385a88cc9d65b1e1926ada59a025709d62f35"
+    },
+    {
+      "path": "custom_components/weather_router/opera_odim_png.py",
+      "before_git_blob": "07c1340ef2ed71175e1a4f4fcde9c24a380250cd",
+      "after_git_blob": "07c1340ef2ed71175e1a4f4fcde9c24a380250cd"
+    },
+    {
+      "path": "custom_components/weather_router/opera_odim_reconstruction.py",
+      "before_git_blob": "644b17fd86897a30ca6d39ecb93cd14199452b91",
+      "after_git_blob": "644b17fd86897a30ca6d39ecb93cd14199452b91"
+    },
+    {
+      "path": "custom_components/weather_router/opera_odim_tile.py",
+      "before_git_blob": "c15043eb3151af5de9d97025ef3afc0d2ce085cf",
+      "after_git_blob": "c15043eb3151af5de9d97025ef3afc0d2ce085cf"
+    },
+    {
+      "path": "custom_components/weather_router/opera_orientation_evidence.py",
+      "before_git_blob": "ea664d7dea3a746fae1819ddab04d38718c7e735",
+      "after_git_blob": "ea664d7dea3a746fae1819ddab04d38718c7e735"
+    },
+    {
+      "path": "custom_components/weather_router/opera_preview_age_policy.py",
+      "before_git_blob": "da731936527accfce1fc837dc54535a30c82ba36",
+      "after_git_blob": "da731936527accfce1fc837dc54535a30c82ba36"
+    },
+    {
+      "path": "custom_components/weather_router/opera_preview_tile.py",
+      "before_git_blob": "426723accd98267967bccf2227ac8e7c35d5adda",
+      "after_git_blob": "426723accd98267967bccf2227ac8e7c35d5adda"
+    },
+    {
+      "path": "custom_components/weather_router/opera_product_contract.py",
+      "before_git_blob": "a6240b41bcee810e5a192bf359710f2cd56f9d8a",
+      "after_git_blob": "a6240b41bcee810e5a192bf359710f2cd56f9d8a"
+    },
+    {
+      "path": "custom_components/weather_router/opera_rate_delivery.py",
+      "before_git_blob": "46203bf10b16aa5c7327d2bbcbb056d914802350",
+      "after_git_blob": "46203bf10b16aa5c7327d2bbcbb056d914802350"
+    },
+    {
+      "path": "custom_components/weather_router/opera_rate_palette.py",
+      "before_git_blob": "a74f30304656014ef895cc199343049ff0aa2e25",
+      "after_git_blob": "a74f30304656014ef895cc199343049ff0aa2e25"
+    },
+    {
+      "path": "custom_components/weather_router/opera_rate_registry.py",
+      "before_git_blob": "e8e67ab3647fb2433de521000c442ea776bd98b6",
+      "after_git_blob": "e8e67ab3647fb2433de521000c442ea776bd98b6"
+    },
+    {
+      "path": "custom_components/weather_router/opera_rate_scoped_approval.py",
+      "before_git_blob": "6ddaa2769ae164f855cb483770421458834686b2",
+      "after_git_blob": "6ddaa2769ae164f855cb483770421458834686b2"
+    },
+    {
+      "path": "custom_components/weather_router/opera_ring_buffer.py",
+      "before_git_blob": "f7d1732a4fe9e250d6782e6b92c592a6333cc008",
+      "after_git_blob": "f7d1732a4fe9e250d6782e6b92c592a6333cc008"
+    },
+    {
+      "path": "custom_components/weather_router/opera_ring_rate_bridge.py",
+      "before_git_blob": "02be7d438827e52bb0762d149ad0b4ac2fbd8978",
+      "after_git_blob": "02be7d438827e52bb0762d149ad0b4ac2fbd8978"
+    },
+    {
+      "path": "custom_components/weather_router/opera_ring_ws.py",
+      "before_git_blob": "8d3036d24e698609bc49e0fa5188fe095d112896",
+      "after_git_blob": "8d3036d24e698609bc49e0fa5188fe095d112896"
+    },
+    {
+      "path": "custom_components/weather_router/opera_runtime_candidate.py",
+      "before_git_blob": "dd3df6b33dbe7a4e758ebb6367bbdaa7b6055966",
+      "after_git_blob": "dd3df6b33dbe7a4e758ebb6367bbdaa7b6055966"
+    },
+    {
+      "path": "custom_components/weather_router/opera_runtime_dependencies.py",
+      "before_git_blob": "36ae67098a4a35547b642ed5f9c0e80ca5fec797",
+      "after_git_blob": "36ae67098a4a35547b642ed5f9c0e80ca5fec797"
+    },
+    {
+      "path": "custom_components/weather_router/opera_science_integrity.py",
+      "before_git_blob": "102d16ca8e19ae668cfbe9d0424517e4d3ef7f64",
+      "after_git_blob": "102d16ca8e19ae668cfbe9d0424517e4d3ef7f64"
+    },
+    {
+      "path": "custom_components/weather_router/opera_scientific_functiontests.py",
+      "before_git_blob": "0606f01ba8f3ba9b53cc17561f9711c9a2eeae4f",
+      "after_git_blob": "0606f01ba8f3ba9b53cc17561f9711c9a2eeae4f"
+    },
+    {
+      "path": "custom_components/weather_router/opera_scientific_selfcheck.py",
+      "before_git_blob": "e77ce4c4d142a8eaa8a84cb2f2bab825685716dc",
+      "after_git_blob": "e77ce4c4d142a8eaa8a84cb2f2bab825685716dc"
+    },
+    {
+      "path": "custom_components/weather_router/opera_settings_ws.py",
+      "before_git_blob": "2185abf441bf55a803d59cc11d2b2660018c4d88",
+      "after_git_blob": "2185abf441bf55a803d59cc11d2b2660018c4d88"
+    },
+    {
+      "path": "custom_components/weather_router/opera_tile_access.py",
+      "before_git_blob": "9564f68883aef97dc9b3acd227281ff6df1953cf",
+      "after_git_blob": "9564f68883aef97dc9b3acd227281ff6df1953cf"
+    },
+    {
+      "path": "custom_components/weather_router/opera_tile_http.py",
+      "before_git_blob": "1db07eeefcc56a8a6c22afdb94f2ec92eefdb67b",
+      "after_git_blob": "1db07eeefcc56a8a6c22afdb94f2ec92eefdb67b"
+    },
+    {
+      "path": "custom_components/weather_router/opera_tile_security.py",
+      "before_git_blob": "dc21b2a2b6be305e7bc42ff4af231a6ac2c180e7",
+      "after_git_blob": "dc21b2a2b6be305e7bc42ff4af231a6ac2c180e7"
+    },
+    {
+      "path": "custom_components/weather_router/opera_v2_admission.py",
+      "before_git_blob": "511b5c4a4197eb2aca656ef288dd6d460b022ee0",
+      "after_git_blob": "511b5c4a4197eb2aca656ef288dd6d460b022ee0"
+    },
+    {
+      "path": "custom_components/weather_router/provider_time_contracts.v1.json",
+      "before_git_blob": "ba1f4abc5cbe25f385a26904736226f00ee7fd99",
+      "after_git_blob": "ba1f4abc5cbe25f385a26904736226f00ee7fd99"
+    },
+    {
+      "path": "custom_components/weather_router/providers/__init__.py",
+      "before_git_blob": "ce542c463bb42f427f856e73decc28658f6a7dd2",
+      "after_git_blob": "ce542c463bb42f427f856e73decc28658f6a7dd2"
+    },
+    {
+      "path": "custom_components/weather_router/providers/aviation_weather.py",
+      "before_git_blob": "23423eadf2cc2136c39f26a5e55c38306f344cb8",
+      "after_git_blob": "23423eadf2cc2136c39f26a5e55c38306f344cb8"
+    },
+    {
+      "path": "custom_components/weather_router/providers/bbk_mowas.py",
+      "before_git_blob": "5301448db6adf50fd0ca25add2af94ae5f81a94a",
+      "after_git_blob": "5301448db6adf50fd0ca25add2af94ae5f81a94a"
+    },
+    {
+      "path": "custom_components/weather_router/providers/bbk_police.py",
+      "before_git_blob": "09fc7a443d20d82af1a9e3c15764fd7931135ce1",
+      "after_git_blob": "09fc7a443d20d82af1a9e3c15764fd7931135ce1"
+    },
+    {
+      "path": "custom_components/weather_router/providers/bbk_warning_common.py",
+      "before_git_blob": "f3f53c2fea45df17d1a19d32545f7ef1b2ab8ae7",
+      "after_git_blob": "f3f53c2fea45df17d1a19d32545f7ef1b2ab8ae7"
+    },
+    {
+      "path": "custom_components/weather_router/providers/biological_taxa.json",
+      "before_git_blob": "b66f2125e984884d2267af91ff9aca9e9c499606",
+      "after_git_blob": "b66f2125e984884d2267af91ff9aca9e9c499606"
+    },
+    {
+      "path": "custom_components/weather_router/providers/bmkg_tsunami.py",
+      "before_git_blob": "8bc7e3e51206ef1877cf49f32b55d06792a604f1",
+      "after_git_blob": "8bc7e3e51206ef1877cf49f32b55d06792a604f1"
+    },
+    {
+      "path": "custom_components/weather_router/providers/bom_tsunami.py",
+      "before_git_blob": "73271e76f12198798e275991243d95d1de34ead9",
+      "after_git_blob": "73271e76f12198798e275991243d95d1de34ead9"
+    },
+    {
+      "path": "custom_components/weather_router/providers/dwd.py",
+      "before_git_blob": "753a369fdab9b84bcef1f9b6e44c14c125e6c037",
+      "after_git_blob": "753a369fdab9b84bcef1f9b6e44c14c125e6c037"
+    },
+    {
+      "path": "custom_components/weather_router/providers/eccc_geomet.py",
+      "before_git_blob": "d2c20eb6e3d1880a58201cabb375a8dc856111e1",
+      "after_git_blob": "d2c20eb6e3d1880a58201cabb375a8dc856111e1"
+    },
+    {
+      "path": "custom_components/weather_router/providers/eccc_lightning.py",
+      "before_git_blob": "4acfb896ee3b53a0dfbc1e19c7861e358d92d298",
+      "after_git_blob": "4acfb896ee3b53a0dfbc1e19c7861e358d92d298"
+    },
+    {
+      "path": "custom_components/weather_router/providers/ecmwf_open_data.py",
+      "before_git_blob": "6d21f84abb5aa0edbbaffa62a04658cfb2f0dd5e",
+      "after_git_blob": "6d21f84abb5aa0edbbaffa62a04658cfb2f0dd5e"
+    },
+    {
+      "path": "custom_components/weather_router/providers/eumetsat_mtg_li.py",
+      "before_git_blob": "4353d35e7b39149119175196fd6a4f864021d705",
+      "after_git_blob": "4353d35e7b39149119175196fd6a4f864021d705"
+    },
+    {
+      "path": "custom_components/weather_router/providers/eumetview.py",
+      "before_git_blob": "ab7c78f4b12d7949998072cf4cb02804fcb3bd2a",
+      "after_git_blob": "ab7c78f4b12d7949998072cf4cb02804fcb3bd2a"
+    },
+    {
+      "path": "custom_components/weather_router/providers/fmi.py",
+      "before_git_blob": "730314a782b6b41f9b0ed13aa3efac52e0543a5d",
+      "after_git_blob": "730314a782b6b41f9b0ed13aa3efac52e0543a5d"
+    },
+    {
+      "path": "custom_components/weather_router/providers/fmi_lightning.py",
+      "before_git_blob": "163939501aa95cc792156fcbc541b42371cdf6fd",
+      "after_git_blob": "163939501aa95cc792156fcbc541b42371cdf6fd"
+    },
+    {
+      "path": "custom_components/weather_router/providers/gbif_biodiversity.py",
+      "before_git_blob": "f8fb77f35d52373b8873262cfb2b8ea5f7a520cf",
+      "after_git_blob": "f8fb77f35d52373b8873262cfb2b8ea5f7a520cf"
+    },
+    {
+      "path": "custom_components/weather_router/providers/gdacs.py",
+      "before_git_blob": "2a38bdb8fa43fae5d68387e183307eb4c55e9313",
+      "after_git_blob": "2a38bdb8fa43fae5d68387e183307eb4c55e9313"
+    },
+    {
+      "path": "custom_components/weather_router/providers/glofas.py",
+      "before_git_blob": "da54c690d00cd4abca49a11d19be7c782a7f84cc",
+      "after_git_blob": "da54c690d00cd4abca49a11d19be7c782a7f84cc"
+    },
+    {
+      "path": "custom_components/weather_router/providers/hazard_common.py",
+      "before_git_blob": "ab51ce0a35d056c752570ff43773591962c8009a",
+      "after_git_blob": "ab51ce0a35d056c752570ff43773591962c8009a"
+    },
+    {
+      "path": "custom_components/weather_router/providers/jma.py",
+      "before_git_blob": "fb4b26d5212f4e0081384945c8b6cb336fd39af0",
+      "after_git_blob": "fb4b26d5212f4e0081384945c8b6cb336fd39af0"
+    },
+    {
+      "path": "custom_components/weather_router/providers/met_norway.py",
+      "before_git_blob": "d4689ac640252e132ab8dc35d78ca464751fc0d2",
+      "after_git_blob": "d4689ac640252e132ab8dc35d78ca464751fc0d2"
+    },
+    {
+      "path": "custom_components/weather_router/providers/met_norway_astronomy.py",
+      "before_git_blob": "3feb67704f59d6f238ae4846c991f7aedfb0de9f",
+      "after_git_blob": "3feb67704f59d6f238ae4846c991f7aedfb0de9f"
+    },
+    {
+      "path": "custom_components/weather_router/providers/nasa_gibs.py",
+      "before_git_blob": "7c50e226fb8e40a67fc29a2d0aa545551a0c0f08",
+      "after_git_blob": "7c50e226fb8e40a67fc29a2d0aa545551a0c0f08"
+    },
+    {
+      "path": "custom_components/weather_router/providers/nasa_iss.py",
+      "before_git_blob": "b11abca882f5661b7f193da651d896387dc2a83f",
+      "after_git_blob": "b11abca882f5661b7f193da651d896387dc2a83f"
+    },
+    {
+      "path": "custom_components/weather_router/providers/nasa_moon.py",
+      "before_git_blob": "613488742cca7bd597ee54e26674ff11fc8ba5c9",
+      "after_git_blob": "613488742cca7bd597ee54e26674ff11fc8ba5c9"
+    },
+    {
+      "path": "custom_components/weather_router/providers/nhc_tropical_cyclones.py",
+      "before_git_blob": "036ec6703f5cf447360d40e417551515ee8983ea",
+      "after_git_blob": "036ec6703f5cf447360d40e417551515ee8983ea"
+    },
+    {
+      "path": "custom_components/weather_router/providers/nina_supplementary.py",
+      "before_git_blob": "e66c2a29aeb2d403578771a78cde25a8b4bcc329",
+      "after_git_blob": "e66c2a29aeb2d403578771a78cde25a8b4bcc329"
+    },
+    {
+      "path": "custom_components/weather_router/providers/noaa_goes_glm.py",
+      "before_git_blob": "f403480b2416fd25e59a82b0672e816ca5922b1e",
+      "after_git_blob": "f403480b2416fd25e59a82b0672e816ca5922b1e"
+    },
+    {
+      "path": "custom_components/weather_router/providers/noaa_nws.py",
+      "before_git_blob": "0df157f49b0611a101dafeadc6a8a6fcd8b611c3",
+      "after_git_blob": "0df157f49b0611a101dafeadc6a8a6fcd8b611c3"
+    },
+    {
+      "path": "custom_components/weather_router/providers/noaa_swpc.py",
+      "before_git_blob": "2e8797873bba75b8159c506e9d6f0af5707fa823",
+      "after_git_blob": "2e8797873bba75b8159c506e9d6f0af5707fa823"
+    },
+    {
+      "path": "custom_components/weather_router/providers/noaa_tsunami.py",
+      "before_git_blob": "aeb16a4976d1eeb95b2bc0455889bac62228f1c5",
+      "after_git_blob": "aeb16a4976d1eeb95b2bc0455889bac62228f1c5"
+    },
+    {
+      "path": "custom_components/weather_router/providers/open_meteo.py",
+      "before_git_blob": "60f1a4c7bf58ea3dd522a7b6bbf5f1f15f5b8d46",
+      "after_git_blob": "60f1a4c7bf58ea3dd522a7b6bbf5f1f15f5b8d46"
+    },
+    {
+      "path": "custom_components/weather_router/providers/open_meteo_pollen.py",
+      "before_git_blob": "e88e2f2618c5b5565494ee176c8c873f7696249e",
+      "after_git_blob": "e88e2f2618c5b5565494ee176c8c873f7696249e"
+    },
+    {
+      "path": "custom_components/weather_router/providers/opera.py",
+      "before_git_blob": "df6ae3d5ed5abc455987aaeff79ec64317331671",
+      "after_git_blob": "df6ae3d5ed5abc455987aaeff79ec64317331671"
+    },
+    {
+      "path": "custom_components/weather_router/providers/rainviewer.py",
+      "before_git_blob": "04e47c01b0349894cf099c11fc040bc300e854c3",
+      "after_git_blob": "04e47c01b0349894cf099c11fc040bc300e854c3"
+    },
+    {
+      "path": "custom_components/weather_router/providers/registry.json",
+      "before_git_blob": "c8476a4c0a919e5d777eeffdc13dfbbd14068ac0",
+      "after_git_blob": "c8476a4c0a919e5d777eeffdc13dfbbd14068ac0"
+    },
+    {
+      "path": "custom_components/weather_router/providers/smhi.py",
+      "before_git_blob": "0966127e56b11e22342dd9c61007cc6294359532",
+      "after_git_blob": "0966127e56b11e22342dd9c61007cc6294359532"
+    },
+    {
+      "path": "custom_components/weather_router/providers/smithsonian_volcanoes.py",
+      "before_git_blob": "34c30bc3e8b9d89960c61b35c750156afbf594e6",
+      "after_git_blob": "34c30bc3e8b9d89960c61b35c750156afbf594e6"
+    },
+    {
+      "path": "custom_components/weather_router/providers/usgs_earthquakes.py",
+      "before_git_blob": "1e10b49f72319f8d30d7837021d3ae0669817423",
+      "after_git_blob": "1e10b49f72319f8d30d7837021d3ae0669817423"
+    },
+    {
+      "path": "custom_components/weather_router/providers/usgs_seismic_events.py",
+      "before_git_blob": "f9a7fb2dd3ac4440a3bb9d6417c80b2e086e1a30",
+      "after_git_blob": "f9a7fb2dd3ac4440a3bb9d6417c80b2e086e1a30"
+    },
+    {
+      "path": "custom_components/weather_router/providers/usgs_volcanoes.py",
+      "before_git_blob": "11f2c2ca6e4b5bbab7109ea84c281997533b6203",
+      "after_git_blob": "11f2c2ca6e4b5bbab7109ea84c281997533b6203"
+    },
+    {
+      "path": "custom_components/weather_router/providers/wms_satellite.py",
+      "before_git_blob": "84b2dd55fff4be8d7d37654cc49525d3494c82b8",
+      "after_git_blob": "84b2dd55fff4be8d7d37654cc49525d3494c82b8"
+    },
+    {
+      "path": "custom_components/weather_router/raster_mosaic_adapter.py",
+      "before_git_blob": "97283ad80b5176c2240432c1af259d85a282b508",
+      "after_git_blob": "97283ad80b5176c2240432c1af259d85a282b508"
+    },
+    {
+      "path": "custom_components/weather_router/raster_mosaic_contract.py",
+      "before_git_blob": "5a87b6634186a35a137fe934223be6f73fceb559",
+      "after_git_blob": "5a87b6634186a35a137fe934223be6f73fceb559"
+    },
+    {
+      "path": "custom_components/weather_router/raster_mosaic_policy.py",
+      "before_git_blob": "553d54ccaae4c72c989ddcdd09dc83ba43dadd8d",
+      "after_git_blob": "553d54ccaae4c72c989ddcdd09dc83ba43dadd8d"
+    },
+    {
+      "path": "custom_components/weather_router/raster_mosaic_service.py",
+      "before_git_blob": "1b07b0dbe35600e5ce9f56b54099bb8c30b8c86e",
+      "after_git_blob": "1b07b0dbe35600e5ce9f56b54099bb8c30b8c86e"
+    },
+    {
+      "path": "custom_components/weather_router/raster_mosaic_spatial.py",
+      "before_git_blob": "20ad93db5ad6c7989ceca0f3a7cbaab17130b0b7",
+      "after_git_blob": "20ad93db5ad6c7989ceca0f3a7cbaab17130b0b7"
+    },
+    {
+      "path": "custom_components/weather_router/routing_diagnostic_core.py",
+      "before_git_blob": "a63a41dfad00d232c9ef3be7ab269d4d5edbcb20",
+      "after_git_blob": "a63a41dfad00d232c9ef3be7ab269d4d5edbcb20"
+    },
+    {
+      "path": "custom_components/weather_router/routing_diagnostics.py",
+      "before_git_blob": "f7913a7ae3b18f7217479888678ab82c19a12047",
+      "after_git_blob": "f7913a7ae3b18f7217479888678ab82c19a12047"
+    },
+    {
+      "path": "custom_components/weather_router/select.py",
+      "before_git_blob": "240d363279d77080041f880bfcf0e0bfc7962f87",
+      "after_git_blob": "240d363279d77080041f880bfcf0e0bfc7962f87"
+    },
+    {
+      "path": "custom_components/weather_router/snow_semantics.py",
+      "before_git_blob": "190dd60c8153b9f3e91cc7d7ca8ce45e7b4fef6d",
+      "after_git_blob": "190dd60c8153b9f3e91cc7d7ca8ce45e7b4fef6d"
+    },
+    {
+      "path": "custom_components/weather_router/spatial_coverage.py",
+      "before_git_blob": "643be4597d07be936541de547a018a32ef998202",
+      "after_git_blob": "643be4597d07be936541de547a018a32ef998202"
+    },
+    {
+      "path": "custom_components/weather_router/strings.json",
+      "before_git_blob": "66601b03406d9470e6e297ddab440954554c054b",
+      "after_git_blob": "66601b03406d9470e6e297ddab440954554c054b"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_dwd.py",
+      "before_git_blob": "87b3510f4fea4defb818a30fccae7b1124724df2",
+      "after_git_blob": "87b3510f4fea4defb818a30fccae7b1124724df2"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_eccc.py",
+      "before_git_blob": "d14df32422c41db6e1ed9470c830e87ecbab7705",
+      "after_git_blob": "d14df32422c41db6e1ed9470c830e87ecbab7705"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_ecmwf.py",
+      "before_git_blob": "da1acf74e95f0b646b845565fe37d3d7efd97097",
+      "after_git_blob": "da1acf74e95f0b646b845565fe37d3d7efd97097"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_fmi.py",
+      "before_git_blob": "435e2dc0d0795d5635165d8073a06bef26f962c9",
+      "after_git_blob": "435e2dc0d0795d5635165d8073a06bef26f962c9"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_gfs.py",
+      "before_git_blob": "28f96b7a814dd66e6df3754fb78537c3115f28c6",
+      "after_git_blob": "28f96b7a814dd66e6df3754fb78537c3115f28c6"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_grib.py",
+      "before_git_blob": "0338c52be75f2fb663f1abee6e7670a7a6f21b6b",
+      "after_git_blob": "0338c52be75f2fb663f1abee6e7670a7a6f21b6b"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_met.py",
+      "before_git_blob": "224d733123a699d8b5d4e8e1b875a7ab93443ef8",
+      "after_git_blob": "224d733123a699d8b5d4e8e1b875a7ab93443ef8"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_netcdf.py",
+      "before_git_blob": "5991b7d1d3fec44fb270c428b18d26a05b0bb9d5",
+      "after_git_blob": "5991b7d1d3fec44fb270c428b18d26a05b0bb9d5"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_smhi.py",
+      "before_git_blob": "dac734741eba7791f45c5644733f595cef3ea258",
+      "after_git_blob": "dac734741eba7791f45c5644733f595cef3ea258"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_wpc.py",
+      "before_git_blob": "c36d4a55d9f5753775c70d02c59925cff6ea5f3f",
+      "after_git_blob": "c36d4a55d9f5753775c70d02c59925cff6ea5f3f"
+    },
+    {
+      "path": "custom_components/weather_router/synoptic_wpc_fronts.py",
+      "before_git_blob": "b815bcd4638dec75724a29cc9f1934e14d2440ac",
+      "after_git_blob": "b815bcd4638dec75724a29cc9f1934e14d2440ac"
+    },
+    {
+      "path": "custom_components/weather_router/temperature_field_source.py",
+      "before_git_blob": "b6a770fa6459e9ab57b71eb9b2e34cf0760d9a29",
+      "after_git_blob": "b6a770fa6459e9ab57b71eb9b2e34cf0760d9a29"
+    },
+    {
+      "path": "custom_components/weather_router/thunder_semantics.py",
+      "before_git_blob": "8c123517c519350c148bbbf69336060c3cf42875",
+      "after_git_blob": "8c123517c519350c148bbbf69336060c3cf42875"
+    },
+    {
+      "path": "custom_components/weather_router/time_normalization.py",
+      "before_git_blob": "f0cb094f2c9a70bd1bf89bac2e0bfa7b6b8c20d4",
+      "after_git_blob": "f0cb094f2c9a70bd1bf89bac2e0bfa7b6b8c20d4"
+    },
+    {
+      "path": "custom_components/weather_router/translations/de.json",
+      "before_git_blob": "1dd74341d5a2e994129f6428eb2b1b228252b667",
+      "after_git_blob": "1dd74341d5a2e994129f6428eb2b1b228252b667"
+    },
+    {
+      "path": "custom_components/weather_router/translations/en.json",
+      "before_git_blob": "c2bef49ed32e01e3b1e1f162731779851ec216a5",
+      "after_git_blob": "c2bef49ed32e01e3b1e1f162731779851ec216a5"
+    },
+    {
+      "path": "custom_components/weather_router/uv_semantics.py",
+      "before_git_blob": "3aeefdfa0625cb8f44a4d7c9089b853dcd8d3b5b",
+      "after_git_blob": "3aeefdfa0625cb8f44a4d7c9089b853dcd8d3b5b"
+    },
+    {
+      "path": "custom_components/weather_router/visibility_semantics.py",
+      "before_git_blob": "ed528317b9f8f7f60d43a03698c5124aab5561cf",
+      "after_git_blob": "ed528317b9f8f7f60d43a03698c5124aab5561cf"
+    },
+    {
+      "path": "custom_components/weather_router/websocket_api.py",
+      "before_git_blob": "ad74a8a1c0ce1c075c61424de0ec328dd3152d32",
+      "after_git_blob": "ad74a8a1c0ce1c075c61424de0ec328dd3152d32"
+    },
+    {
+      "path": "custom_components/weather_router/wind_field_source.py",
+      "before_git_blob": "39b1d7ea01df1d43a6a6b84e36e651b7767a83c8",
+      "after_git_blob": "39b1d7ea01df1d43a6a6b84e36e651b7767a83c8"
+    },
+    {
+      "path": "custom_components/weather_router/wind_netcdf.py",
+      "before_git_blob": "e97ed71d3dca1191a82083a788eb2cab63367f32",
+      "after_git_blob": "e97ed71d3dca1191a82083a788eb2cab63367f32"
+    },
+    {
+      "path": "custom_components/weather_router/wind_semantics.py",
+      "before_git_blob": "643f96e54c32dfc28a6be120095c2c02317df308",
+      "after_git_blob": "643f96e54c32dfc28a6be120095c2c02317df308"
+    }
+  ],
+  "contract_files_total": 27,
+  "contracts_unchanged": true,
+  "contract_blobs": {
+    "contracts/consumer_v1/README.md": "a488c5d2f57bfa48e7038f2b4eec905885072ba3",
+    "contracts/consumer_v1/capabilities.request.schema.json": "edc751379ae20d2675e2a0bed716cbce69e1182d",
+    "contracts/consumer_v1/capabilities.response.schema.json": "eb62c770987a11e9a85a88f3d97afb9f8543c4df",
+    "contracts/consumer_v1/capability-map.draft.json": "0d2aa420ffc3648a28ef48c4810022142dcf365a",
+    "contracts/consumer_v1/consumer-profile.schema.json": "9626d9cb12fb4782cb6841fecf3808c61afc7f9a",
+    "contracts/consumer_v1/discovery.response.schema.json": "0516519428cc7d1feb088694620d0b9cdc9d0049",
+    "contracts/consumer_v1/hazard-event-types.v1.json": "a78f8b8140cb0dd838745f2936e783f7bb746e2f",
+    "contracts/consumer_v1/resolve.request.schema.json": "ea6bfc5970388c54675fa42fbbe805018bfa1b89",
+    "contracts/consumer_v1/resolve.response.schema.json": "bf2bd586b49a2a71c48a1292ca06cc6185d396fc",
+    "contracts/consumer_v1/resources/data_file.schema.json": "e22d2b3a2fb22297c3c0ef8b39346ec823e74687",
+    "contracts/consumer_v1/resources/event_feed.schema.json": "17b67e50f6f4f849d9c1ed90af8fbc22a3fb42cd",
+    "contracts/consumer_v1/resources/hazard_feed.schema.json": "a63207d1e08faf91992dbb782e5168d76517809c",
+    "contracts/consumer_v1/resources/image_sequence.schema.json": "d66f62832f79f5e86557d27fcd681bb429532a05",
+    "contracts/consumer_v1/resources/live_stream.schema.json": "cdd58dc8fd118f136d1942637eb94ee943cfcb92",
+    "contracts/consumer_v1/resources/planetary_tile.schema.json": "60a9241d889e7b6650477e39f4c2d62f6b3dda11",
+    "contracts/consumer_v1/resources/raster_tile.schema.json": "57bfdac24313741fd8406e44efb66339678da122",
+    "contracts/consumer_v1/resources/value.schema.json": "21150f1075fb87dac7fe6c6278103ee85fc45df5",
+    "contracts/diagnostics/README.md": "c07bbd6b7b4cb932982f874757461f6558a3be73",
+    "contracts/diagnostics/routing_diagnostic.event.v1.schema.json": "a7a089c811537c8d80a1fcfe8de0b27faace020e",
+    "contracts/diagnostics/routing_diagnostic.v1.schema.json": "3becd1489b9b5bb6342076cdba2de80cb3b975b8",
+    "contracts/diagnostics/routing_diagnostics.index.v1.schema.json": "e0b038c16d52422f9f406a581e2bd7eb021354d2",
+    "contracts/diagnostics/routing_diagnostics.request.schema.json": "7b1397d5d024dc42f05920ca233ff97c18aa6bf1",
+    "contracts/diagnostics/routing_diagnostics_clear.request.schema.json": "0c8d01d1631f6a1d144dd51c16a3e21e8b667d01",
+    "contracts/diagnostics/routing_diagnostics_clear.response.schema.json": "1b010d340898fdd16f0f6bd6885459b4da45c4e2",
+    "contracts/diagnostics/routing_diagnostics_subscribe.request.schema.json": "198376356dd100f4d1a08c021d4dfb7062658bf0",
+    "contracts/p7_010/raster_mosaic.request.v2.proposal.schema.json": "60eec57697359ec1bd7ccc5141c8fdc0ba97b5bb",
+    "contracts/p7_010/raster_mosaic.response.v2.proposal.schema.json": "2a39ca30ea800b31272c7b66985398a5d2a0b2be"
+  }
+}

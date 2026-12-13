@@ -5,8 +5,8 @@ Christian Köhler – ursprünglicher Schöpfer, Projektgründer und Auftraggebe
 Ausschließlich `TheDaimos/weather-router-dev-pub@feature/dwd-baseline-repair`.
 Bestätigte Basis `ec72ceb781f949eda30c643d89ed0cffc3931345`;
 geschützter vorher geprüfter Code `0bf5d519fd2f87e271dfb5a1bdd77131728ed9b3`.
-Exakter neuer Codecommit und tatsächliche CI-/Recovery-Ergebnisse werden nach den
-jeweiligen Ausführungen im Abschlussabschnitt ergänzt.
+Geprüfter neuer Codecommit: `a93d1a821b1de86083355b8a6b41eed006b4685f`.
+Danach nur Abschlussdokumentation/Evidenz; endgültige Synchronisation separat verifiziert.
 
 ## Wiederaufnahme und Sicherung
 
@@ -109,3 +109,70 @@ nicht nachgewiesen; lokale Operatortransferpakete sind keine Off-Device-Kopie
 und keine installierbaren Produktarchive. Auch eine grüne Quell-CI autorisiert
 keinen Merge, Release oder DWD-Kern. Abschluss: verbindlicher STOPP zur gemeinsamen
 Prüfung durch Christian, ChatGPT und Claude.
+
+## Endgültige ausgeführte Abnahme zum exakten Codecommit
+
+| Prüfung | Lokal / öffentliche Python 3.12 und 3.13 |
+|---|---|
+| Gesamte Pythonregression | **1237/1237**, null Fehler, Fehlschläge oder übersprungene Tests |
+| Preservation und Gegenproben | **161/161**, sämtliche bisherigen 139 Identitäten erhalten |
+| Historische Fehleridentitäten | 107/107 behoben, keine neue finale Pythonproblemidentität |
+| Struktur komplett | **Bestanden bis zum letzten Prüfpunkt**, keine offenen Strukturblocker |
+| Verträge | Vollständige Prüfungen bestanden, alle Vertragsdateien gegenüber ec72ceb unverändert |
+| Aktuelle Runtime | **184/184 Komponentenblobs unverändert**, einschließlich GBIF/GVP/Export2Git |
+| Mond / OPERA | Alle 18 Mondtests und sechs Default-/Freigabe-/Aktualitätsprüfungen bestanden |
+| GBIF | Alle vorhandenen 24 Consent-/Abruf-/Admin-/Scopeprüfungen und Node-Admin-Gegenbeleg bestanden |
+| Node / JS / Distribution | Originalexport/Datenschutz, sämtliche Frontend-Syntax und Verteilungsschutz bestanden |
+
+[Preservation-CI 49166723994](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49166723994)
+und [public-ci 49166724081](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49166724081)
+sind **vollständig grün**, jeweils Python 3.12 und 3.13. Vier Artefaktarchive
+heruntergeladen, SHA256 gegen GitHub-Artefaktdigests sowie tatsächliche Log-/JSON-
+Inhalte geprüft. [CI-Jobs und Artefakte](R12-CI-RESULTS.json),
+[lokale Gesamtregression](R12-REGRESSION.json), [alle 107 IDs / Restbefundvergleich](R12-FINDINGS.json),
+[vollständiger Runtime-/Vertragsblobvergleich](R12-RUNTIME-IDENTITY.json).
+
+Ausgeführte Befehle (aus dem Repo, lokales Python 3.12.10):
+
+```powershell
+python -B scripts/dwd_baseline/preservation.py --functional
+python -B scripts/dwd_baseline/regression.py --output C:/Git/Work/WR-DWD-BASELINE-01/r12-regression-a93d1a8.json
+python -B scripts/verify_m2_structure.py
+python -B tests/wr_public_distribution_guard.py
+node tests/test_git_export_frontend.cjs
+node scripts/dwd_baseline/gbif_admin_probe.cjs
+```
+
+Zusätzlich alle Frontenddateien mit `node --check`; genaue öffentliche Befehle in
+den unveränderten Workflows. Rohlogs dauerhaft unter
+`C:/Git/Recovery/WR-DWD-BASELINE-01/R12-local-a93d1a8`.
+[Geschützte Referenzen](R12-PROTECTED-REFS.json) erneut lesend geprüft, unverändert.
+Der zusätzliche Lauf nach Codecommit bindet lokale Evidenz an denselben exakten
+SHA wie CI; keine uncommitteten Quellen als abweichenden Stand ausgegeben.
+
+## Geprüfte neue Codesicherung
+
+Checkpoint `C:/Git/Recovery/WR-DWD-BASELINE-01/R12-code-a93d1a8` tatsächlich aus
+Bundle, Quell-ZIP und LFS separat wiederhergestellt: **545 Quelldateien,
+184 Runtimekomponenten, 38 echte LFS-Payloads**, Tree
+`462c9c8e74bb2e32e5b60c9cf326dee4fd931d12`. Commit/Tree/alle Quellblobs,
+SHA256 und Git-fsck bestanden. Alle vorherigen **160 Artefakthashes** erneut geprüft.
+[Recovery-Artefakte/Prüfsummen](R12-RECOVERY.json). Keine reale HA-Wiederherstellung.
+
+Abschluss-Remote-HEAD und finales Dokumentationsbundle werden nach Push in einem
+separaten lokalen versionierten Übergabenachweis verifiziert. Der Abschlusscommit
+ändert ausschließlich Dokumentation/Nachweise. **STOPP**, keine automatische
+Installation, Übernahme, Veröffentlichung, kein Merge und kein DWD-Kern.
+
+## Vollständiger übertragbarer Betreibertransfer
+
+`C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-R12-a93d1a8/WR-DWD-Recovery-Operator-R12-a93d1a8.zip`
+
+SHA256 `f81d30682ac0dcdc333ae17da81061c0b5a4f0e3a4f4a2afc1a667ad58564e6e`, 782265538 Bytes.
+
+Vorheriges vollständiges Paket unverändert eingebettet, neuer Codecheckpoint,
+LFS, CI-Artefakte, Rohlogs, Quell-Recoverywerkzeug und Realabnahme-/Reviewunterlagen.
+ZIP-CRC und sämtliche internen SHA256 tatsächlich gelesen und geprüft. Äußere
+Prüfsumme neben dem Archiv. Reviewstand vor diesem äußeren Hashabschnitt eingefroren;
+späteres Dokumentations-HEAD zusätzlich durch finales Bundle/Übergabeprotokoll.
+**Nur lokal vorbereitet, nicht physisch extern kopiert. Kein Installations-ZIP.**
