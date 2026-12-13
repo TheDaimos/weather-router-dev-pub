@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SNAPSHOT = ROOT / "docs/dwd/baseline/PRE-CHANGE.json"
 SNAPSHOT_SHA256 = "1ee431fd11464fcdcacb84d517b00b69639373a97388a0620574aa4c10580f63"
 EXCEPTIONS = ROOT / "docs/dwd/baseline/STAGE2A-EXCEPTIONS.json"
-EXCEPTIONS_SHA256 = "14be19adf7de786c84910b700cec52a6e2bc0496f11a5dad05c5dcaa3ad2f277"
+EXCEPTIONS_SHA256 = "5023da8ffd57051a8ed7a042c8f6756cc8502574c5084696a55fb5d9f0e00715"
 ADDITIONS = ("docs/dwd/", "scripts/dwd_baseline/",
              "tests/test_dwd_baseline_preservation.py",
              "tests/test_dwd_baseline_versions.py",

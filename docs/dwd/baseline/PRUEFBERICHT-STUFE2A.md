@@ -54,6 +54,31 @@ Reparaturbranch, Python 3.12 und 3.13. Die Gesamtregression wird nicht unterdrü
 historische Fehler lassen die Workflows weiterhin scheitern. Ein grünes
 Preservation-Teilgate ist keine grüne Gesamt-CI.
 
+## Zwischenrunde: neue AST-Prüfung unter Python 3.13
+
+Erster Implementierungscommit `20f8163d92502e22b03a99df8c3f2856e13757e3`:
+[Preservation-CI 49107656148](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107656148),
+[public-ci 49107656133](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49107656133).
+Python 3.12 bestand alle 95 gezielten Prüfungen. Python 3.13 meldete zusätzlich
+eine neue AST-Fingerabdruckprüfung rot. Die alten Versionsidentitäten waren
+bereits in beiden Versionen behoben; eingefrorener Datei-/Indexschutz war grün.
+
+Ursache isoliert: `ast.dump` lässt seit Python 3.13 standardmäßig optionale
+leere Listen in seiner **Darstellung** weg. Der neue Test hatte diese Darstellung
+versionsübergreifend gehasht, obwohl die Quellblobs identisch waren.
+Beleg: [Python-3.13-Dokumentation](https://docs.python.org/3.13/library/ast.html#ast.dump).
+Der Zwischenstand wurde zusätzlich vollständig gesichert und aus Bundle/ZIP
+wiederhergestellt. Keine Arbeit an fachlichen Reparaturen auf diesem Stand.
+
+Gezielte Korrektur nur im neuen Prüfcode: deterministische rekursive AST-
+Feldserialisierung einschließlich leerer Listen/None statt Darstellungsstring.
+Die 20 Metadatenfingerabdrücke wurden erneut aus **unveränderten Originalblobs
+4cd553e** berechnet. Genehmigte Dateipfade, Ausgangs-/Zielblobs und SHA256 der
+21 Ausnahmen bleiben identisch; nur AST-Metadaten und ihr Listenanker ändern sich.
+Gegenproben unterscheiden leere Liste/None und geänderte Assertion-Werte.
+Keine Altassertion oder Runtime wird zur Behebung dieses Prüfcodefehlers geändert.
+Abschließende erneute CI für beide Pythonversionen ist Pflicht.
+
 ## Fachliche Untersuchung
 
 [STAGE2B-FINDINGS.json](STAGE2B-FINDINGS.json) erfasst jede der 107 historischen

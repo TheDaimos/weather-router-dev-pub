@@ -16,6 +16,26 @@ ROOT = Path(__file__).resolve().parents[1]
 COMPONENT = ROOT / "custom_components/weather_router"
 
 
+def ast_fingerprint(node):
+    # ast.dump's optional-empty-field output changed in Python 3.13. Serialize
+    # every actual field (including []/None) instead of hashing its presentation.
+    def fields(value):
+        if isinstance(value, ast.AST):
+            return {"node": type(value).__name__, "fields": {
+                name: fields(child) for name, child in ast.iter_fields(value)}}
+        if isinstance(value, list):
+            return [fields(child) for child in value]
+        if isinstance(value, bytes):
+            return {"bytes": value.hex()}
+        if value is Ellipsis:
+            return {"ellipsis": True}
+        if isinstance(value, complex):
+            return {"complex": [value.real, value.imag]}
+        return value
+    data = json.dumps(fields(node), ensure_ascii=True, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(data.encode("ascii")).hexdigest()
+
+
 class VersionIdentityTests(unittest.TestCase):
     def setUp(self):
         self.backend = (COMPONENT / "const.py").read_text(encoding="utf-8")
@@ -101,8 +121,12 @@ class VersionIdentityTests(unittest.TestCase):
             tree.body = [n for n in tree.body if not (isinstance(n, ast.ImportFrom)
                          and n.module == "wr_public_version_contract")]
             tree = Scrub().visit(tree)
-            self.assertEqual(hashlib.sha256(ast.dump(tree).encode()).hexdigest(),
+            self.assertEqual(ast_fingerprint(tree),
                              item["non_version_ast_sha256"], item["path"])
+        # Empty lists and None must stay distinct; actual assertion changes fail.
+        self.assertNotEqual(ast_fingerprint(ast.parse("x = []")), ast_fingerprint(ast.parse("x = None")))
+        self.assertNotEqual(ast_fingerprint(ast.parse("self.assertEqual(x, 1)")),
+                            ast_fingerprint(ast.parse("self.assertEqual(x, 2)")))
 
 
 class ExceptionScopeTests(unittest.TestCase):
