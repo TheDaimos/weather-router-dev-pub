@@ -7,15 +7,33 @@ Auftrag: [CODEX-AUFTRAG-DWD.md](CODEX-AUFTRAG-DWD.md)
 
 | Feld | Wert |
 |---|---|
-| Aktive Phase | 2a.1 – Schnittstellenpapier |
+| Aktive Phase | **2a.2 – Kern: CAP-Warnungen + Gebietsfilter (freigegeben 13.12.2026)** |
 | Branch | `feature/dwd-core` |
 | Basis | `main` @ d98a6c1 (WeatherRouter 1.0.0) |
 | Letzter Arbeitscommit | `5449b1101886f3c38a865fa5fee70bae65610fe6` – Schnittstellenpapier und Prüfbericht; dieser Status wird separat committed |
-| Zustand | Phase 2a.1 abgeschlossen; STOPP zur fachlichen Prüfung, keine Implementierungs- oder Vertragsfreigabe |
-| Nächster Schritt | Christian prüft die sechs Fragen im Schnittstellenpapier §8; erst nach seinem Okay Phase 2a.2 beginnen |
-| Wartet auf Christian | **ja** |
+| Zustand | 2a.1 abgenommen; Christians Entscheidungen siehe Verlauf „Freigabe 2a.1“ |
+| Nächster Schritt | Phase 2a.2 gemäß Auftrag Teil B und Freigabe unten umsetzen, danach STOPP |
+| Wartet auf Christian | nein |
 
 ## Verlauf
+
+### 13.12.2026 – Freigabe 2a.1 durch Christian Köhler (eingetragen von Claude)
+
+Antworten auf Schnittstellenpapier §8. Sie gelten verbindlich und gehen bei Widerspruch dem Papier vor.
+
+1. **2a.2 freigegeben.** Kernordner `custom_components/weather_router/dwd_core/`, Trennung aus Legacy-Projektion, unverändertem CAP-Originalbereich und strenger atomarer Übernahme akzeptiert. Bestehender Provider und Consumervertrag bleiben in 2a.2 unverändert.
+2. **Gebiete (V01):** als späteren Vertragsentwurf weiterverfolgen. Für **Warnungen** den amtlichen DWD-Warnzellenkatalog (Gemeinde-/Kreiszellen) als Gebietsbasis prüfen. Grenzgeometrien (z. B. BKG, eigene Lizenz/Attribution prüfen) erst für Stationen und Straßenpunkte. Bis zur Freigabe keine Rechteck-Näherung als Landkreis und keine erfundene Coverage.
+3. **Winter (V03):** als additive Präzisierung ausarbeiten (Glätte, Glatteis, gefrierender Regen/Blitzeis usw.), **ausschließlich** aus amtlichen DWD-Warncodes; vollständiges Codeverzeichnis prüfen. `snow_ice`/`cold` bleiben als Altprojektion erhalten. Eigene Ableitungen aus Mess- oder Modellwerten bleiben gesperrt. In 2a.2 nur intern (Metadaten + Tests), keine öffentliche Vertragsänderung.
+4. **Budgets aus §5.5, 50-km-Suche und max. drei Kandidaten: akzeptiert.** MOSMIX: In 2a.3 beide Varianten messen und belegen: (a) MOSMIX_L-Einzelstationsdatei für den Punktfall (WSP), (b) bundesweites Sammelprodukt für WR-Gebiete. Entscheidung danach; kein stiller Rückfall.
+5. **WSP-Opt-in: vier Schalter**, alle vorausgewählt, jeder einzeln abwählbar, jeweils mit „★ empfohlen“: (1) Amtliche Warnungen, (2) Straßenverhältnisse (SWSMOS), (3) Offiziell gemessene Daten (CDC), (4) DWD-Vorhersage (MOSMIX). Abruf erst nach bestätigtem Pop-up (Admin, installationsweit). Gilt für 2c; der Kern liefert je Produkt getrennt schaltbar.
+6. **Vertragsgate 2b:** V02/V04 inkl. Zeit-Schema-Abweichung und Original-/Lizenzdurchreichung separat und später. Dieses Okay erteilt keine Vertragsfreigabe.
+
+**Schutz der anderen Integrationen (verbindlich für 2a.2 und folgende Phasen):**
+- Unverändert bleiben: alle bestehenden Provider (inkl. `providers/dwd.py`), `consumer_api.py`, `consumer_*.json`, `contracts/**`, Extension-Loader und -Vertrag, Workflows, Lizenzen.
+- Nutzer, die nicht brechen dürfen: GewitterRadar (Consumer V1/V2), Aurora, Weather Station Premium (spätere Kopie), private Extensions (`weather_router.extension.v1`), DRA-Auslieferung.
+- Der Kern wird in 2a.2 **nirgends registriert oder importiert** (kein Provider-, Registry- oder Manifesteintrag). Er ist nur über eigene Tests erreichbar.
+- Vor jedem Code-Push: vollständige bestehende Testsuite lokal unverändert grün **plus** neue Kerntests. Danach muss `public-ci` auf `feature/dwd-core` grün sein. Ergebnis mit Zahlen im Abschlussbericht.
+- Keine neuen Laufzeitabhängigkeiten in `manifest.json`; Kern nur mit Standardbibliothek.
 
 ### 12.12.2026 – Phase 2a.1: Schnittstellenpapier (Codex)
 
