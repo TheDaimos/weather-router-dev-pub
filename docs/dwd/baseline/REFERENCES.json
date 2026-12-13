@@ -1,0 +1,41 @@
+{
+  "source_base": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+  "protected_dwd_core": "ef729761203ce77b9914e6212462bf268de16673",
+  "protected_release_check": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+  "protected_dev_pub_main": "d98a6c1dcf722e79a1480336582b6fadd13ac84b",
+  "fallback_102": "11ef4633f02b77198f0c065cdba09cb76c72b943",
+  "final_103": "0cc6974341ca27d3fc59da145a9508e4af505855",
+  "private_candidate": {
+    "commit": "c88b95aae186fd518deeb87d7d3dd90a97b218d9",
+    "verified_object": true,
+    "component_blobs_equal_to_public_base": 183,
+    "private_source_imported": false
+  },
+  "historical_pair": {
+    "wr": "71b9c9ec4e9cf889220fb52f79869dba91095e87",
+    "gr": "b6cca8b707f73767ba26bfbf27ae5d5d608a9400",
+    "gr_package_source": "cd8b26895ad40e5154e2a242e0437d4fba45eadd",
+    "objects_verified": true,
+    "real_runtime_retest": false,
+    "wr_build_read": "0.10.320",
+    "wr_loader_evaluated_from_source": "0.10-loader-323",
+    "gr_ha_manifest_version": "0.25.102",
+    "gr_frontend_version": "4.11.195",
+    "gr_runtime": "411195r1",
+    "gr_module_set": "E411-195A1"
+  },
+  "guard_documents": {
+    "wr_source": "850c3542a8b3b181edc5837205bbeb374ed72eab",
+    "isolation_blob": "78a837c1d556ed3ffbcc11728a6be19076d6b211",
+    "reference_blob": "6c287817d9044bdc724f06e2afa4e194ab6f0dfb",
+    "gr_source": "5798b534dd35f69fc0ba2bf7d8a0d5f0df6b4897",
+    "gr_isolation_blob": "78a837c1d556ed3ffbcc11728a6be19076d6b211"
+  },
+  "protected_public_pub_main": "4b5b4c425187712db53751e391fd5aee76b6ff26",
+  "protected_public_tags": {
+    "v1.0.0": "e406b8fa7e3f5b067e159d1282cc22b50a48433a",
+    "v1.0.1": "0d0c6fb3bf8b4356ac8731844b081efde312c216",
+    "v1.0.2": "11ef4633f02b77198f0c065cdba09cb76c72b943",
+    "v1.0.3": "0cc6974341ca27d3fc59da145a9508e4af505855"
+  }
+}

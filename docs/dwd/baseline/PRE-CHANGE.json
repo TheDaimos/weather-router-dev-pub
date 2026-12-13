@@ -1,0 +1,3203 @@
+{
+  "creator": "Christian Köhler",
+  "source_commit": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+  "git_tree": "41d6339c0e96699eb547cc1458bea6464538b3b2",
+  "exceptions": [],
+  "files": {
+    ".gitattributes": {
+      "git_blob": "8057aecf67c907335cdeac8e778a224779f46ab3",
+      "sha256": "99e19d88352243978078bc6685aaacac278edcf60c92cb34be1a8bc2c14894ab",
+      "bytes": 132,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    ".github/workflows/opera-science.yml": {
+      "git_blob": "9aa33e9408a0e19c40d8c26f069542fc168b0048",
+      "sha256": "155b346cf8db620a27a3a2cda828dbb1c9445d552accfbf16dd02ae09a72a3bf",
+      "bytes": 1456,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    ".github/workflows/public-ci.yml": {
+      "git_blob": "c4bcaa13df54b7a316b2c33b392a73952d47b7ff",
+      "sha256": "27a7167ceb1f6c724e81e1a32aa8a224f44e440eda717d33490c7de80b091643",
+      "bytes": 2428,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    ".github/workflows/wr103-distribution.yml": {
+      "git_blob": "5f348f628ebfa2e19b4889f7b8fa0985b7de2ef7",
+      "sha256": "f6688ab744b7a40501e7b498c58d604697c3c0586df51c677b52a582f2adffe8",
+      "bytes": 3300,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    ".gitignore": {
+      "git_blob": "b91403b4c1cfa35651cd2570ab6a19958c172051",
+      "sha256": "b7c7c74caa7a4b0171807773129f25e253720d5b07f7ffeb885b0e15477645a7",
+      "bytes": 176,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "BRANDING.md": {
+      "git_blob": "65e1a0852c0d6d1e8420415d055694b51df25567",
+      "sha256": "f3e5300fa2e6ff7540ac1c8a8b60bd7c8f2e962e3f731bf1b7066088b6963ffc",
+      "bytes": 644,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "COPYRIGHT.md": {
+      "git_blob": "1519d90304fb194cf89a3df1cbe4de7fde20053f",
+      "sha256": "0501de90b19efdf421ff7e39d6107c13ade4312ada74e52c956f56c23836dc6a",
+      "bytes": 746,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "LICENSE.md": {
+      "git_blob": "a0a3a51b6033219614f44ccdad0ae983d6f7d87a",
+      "sha256": "f950258ccdd92af7f27d37c4a0780f26a498379e30cd94257e82c73d2d0595c5",
+      "bytes": 4084,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "README.md": {
+      "git_blob": "bbc9eec1be866565568956636878cc70c1a61616",
+      "sha256": "63e4d38cb49393d5da04a28b50cb0814555037d4a61afb3e49b321794269fc65",
+      "bytes": 1753,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/README.md": {
+      "git_blob": "a488c5d2f57bfa48e7038f2b4eec905885072ba3",
+      "sha256": "10a262dd9d8df2ef0f594a3d7566088796dcd34da561e8dd78471ca54ed6d12d",
+      "bytes": 4774,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/capabilities.request.schema.json": {
+      "git_blob": "edc751379ae20d2675e2a0bed716cbce69e1182d",
+      "sha256": "59fb5ee7fdb4d10dde15cd9f09ecafb2c7b8a58c7a467d8737857612942f4170",
+      "bytes": 2609,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/capabilities.response.schema.json": {
+      "git_blob": "eb62c770987a11e9a85a88f3d97afb9f8543c4df",
+      "sha256": "dd6f471722d01282bdce7620aaea180b0cb61d91c7817ff4ce4f22f38cf4f911",
+      "bytes": 21292,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/capability-map.draft.json": {
+      "git_blob": "1c38373d382609e5a32aa5386bf4c05ab54369c3",
+      "sha256": "1d4f60d918e937322e624edab08b30449c0d4d5cfb3d248d77895c96f58f1081",
+      "bytes": 539482,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/consumer-profile.schema.json": {
+      "git_blob": "9626d9cb12fb4782cb6841fecf3808c61afc7f9a",
+      "sha256": "da69aa3b0b844219e116a1c1791bdd3ee92049819a59aa9c682d6eb82a779e12",
+      "bytes": 2199,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/discovery.response.schema.json": {
+      "git_blob": "0516519428cc7d1feb088694620d0b9cdc9d0049",
+      "sha256": "60a42d92340d8ecc15480e2b8964c9464425af167d406db5c3ec5beb0733998e",
+      "bytes": 2105,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/hazard-event-types.v1.json": {
+      "git_blob": "a78f8b8140cb0dd838745f2936e783f7bb746e2f",
+      "sha256": "6de93873ad4fd935dc1a883b6784db5bc81ec8744614ad105f53cc850c5c94a2",
+      "bytes": 6561,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/resolve.request.schema.json": {
+      "git_blob": "ea6bfc5970388c54675fa42fbbe805018bfa1b89",
+      "sha256": "5a15d809be37515655898a6e37564fe1454e79dda6d6e9425d39252474e0206e",
+      "bytes": 8771,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/resolve.response.schema.json": {
+      "git_blob": "bf2bd586b49a2a71c48a1292ca06cc6185d396fc",
+      "sha256": "acaae74bd2408b13ff3343e4f9f6121f85969879328052bc9b0fd5bea93fdf76",
+      "bytes": 18854,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/resources/data_file.schema.json": {
+      "git_blob": "e22d2b3a2fb22297c3c0ef8b39346ec823e74687",
+      "sha256": "d298c4a152a0ff6a24614284fb6defd4188fdb166d876763ebb8bb19372b376c",
+      "bytes": 843,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/resources/event_feed.schema.json": {
+      "git_blob": "17b67e50f6f4f849d9c1ed90af8fbc22a3fb42cd",
+      "sha256": "b89ee4af4e7e077124ebb937a03c14db8820e866b55b64f3c721d741af7e04ca",
+      "bytes": 2284,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/resources/hazard_feed.schema.json": {
+      "git_blob": "a63207d1e08faf91992dbb782e5168d76517809c",
+      "sha256": "3a6bc5b76f82e8bbf6e78c9e843d22fe4e5f31e395d1ffa5f9a827475131f350",
+      "bytes": 20914,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/resources/image_sequence.schema.json": {
+      "git_blob": "d66f62832f79f5e86557d27fcd681bb429532a05",
+      "sha256": "698395f2aa0f162f3a42633117e80f32db7f70bd215f9219735afa58489ee5c2",
+      "bytes": 2265,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/resources/live_stream.schema.json": {
+      "git_blob": "cdd58dc8fd118f136d1942637eb94ee943cfcb92",
+      "sha256": "25ea7f5e316f9d5ec2e023db29c8fce1c5644307056dd0760e0988a3d27f067d",
+      "bytes": 712,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/resources/planetary_tile.schema.json": {
+      "git_blob": "60a9241d889e7b6650477e39f4c2d62f6b3dda11",
+      "sha256": "1c15b7ddeba51b871110c09e43178cc257ce84c96e7890af537b2381743929b7",
+      "bytes": 874,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/resources/raster_tile.schema.json": {
+      "git_blob": "57bfdac24313741fd8406e44efb66339678da122",
+      "sha256": "92d84db2fe581f2dd69e8c5f5750d692ca3a93ed7d2742eeec1ca5b363170e7f",
+      "bytes": 2655,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/consumer_v1/resources/value.schema.json": {
+      "git_blob": "21150f1075fb87dac7fe6c6278103ee85fc45df5",
+      "sha256": "2792f4086d8311620ade32b9115b5900dee3ecb7632cfe7511539f16a9868c0f",
+      "bytes": 1080,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/diagnostics/README.md": {
+      "git_blob": "c07bbd6b7b4cb932982f874757461f6558a3be73",
+      "sha256": "15ca0af7ee078ee9c6c89bf31d1a0e6c68ef9821dc89f15ed39c8b551ba9444f",
+      "bytes": 1460,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/diagnostics/routing_diagnostic.event.v1.schema.json": {
+      "git_blob": "a7a089c811537c8d80a1fcfe8de0b27faace020e",
+      "sha256": "b899a8219e53632ccefd39d9fceaf027365794a3b9c27a11bd919f9c0ebcdfff",
+      "bytes": 3084,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/diagnostics/routing_diagnostic.v1.schema.json": {
+      "git_blob": "3becd1489b9b5bb6342076cdba2de80cb3b975b8",
+      "sha256": "5dabf4256099c28c4b95c1bff5106ab86f1a5b2f9f3d852c0a5da213bdfbe319",
+      "bytes": 10836,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/diagnostics/routing_diagnostics.index.v1.schema.json": {
+      "git_blob": "e0b038c16d52422f9f406a581e2bd7eb021354d2",
+      "sha256": "1ebad7249de02cb5d2c491bd6f715bec2d30903bd85cacb32b88a097dd07784d",
+      "bytes": 3574,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/diagnostics/routing_diagnostics.request.schema.json": {
+      "git_blob": "7b1397d5d024dc42f05920ca233ff97c18aa6bf1",
+      "sha256": "0ff8250dfd339d9d37442c6a81af6c7aa356f2a2fbc5d6719a48576453bc18fd",
+      "bytes": 611,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/diagnostics/routing_diagnostics_clear.request.schema.json": {
+      "git_blob": "0c8d01d1631f6a1d144dd51c16a3e21e8b667d01",
+      "sha256": "a97264948931017d3ae3eb79402953af5609fffbc2d8057293c23b5a185b57de",
+      "bytes": 421,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/diagnostics/routing_diagnostics_clear.response.schema.json": {
+      "git_blob": "1b010d340898fdd16f0f6bd6885459b4da45c4e2",
+      "sha256": "8f212be94cee37735c61db69c92d279b1a7a20b602f1e58845d95791a59657e9",
+      "bytes": 573,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/diagnostics/routing_diagnostics_subscribe.request.schema.json": {
+      "git_blob": "198376356dd100f4d1a08c021d4dfb7062658bf0",
+      "sha256": "6272c22de43560e75ea942dc8ca3526b1a7cd5eccd151c8b9afa77c3ea6f73f0",
+      "bytes": 433,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/p7_010/raster_mosaic.request.v2.proposal.schema.json": {
+      "git_blob": "60eec57697359ec1bd7ccc5141c8fdc0ba97b5bb",
+      "sha256": "5f3c6da82d8738c005f3f73659d47d5a1b95804c345c57bfc6331a5650d496b0",
+      "bytes": 4031,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "contracts/p7_010/raster_mosaic.response.v2.proposal.schema.json": {
+      "git_blob": "2a39ca30ea800b31272c7b66985398a5d2a0b2be",
+      "sha256": "b1bbead8f2ff5ec19e0faaabf59d5911b6e6a6e0c81dfbb546980143a61dea99",
+      "bytes": 7692,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/__init__.py": {
+      "git_blob": "0b28c16a70bf6f2cab3dbb1c7ca4e9481eb311ea",
+      "sha256": "9cb58897a740a2822b7a8f9721b5b29d9160aca9a679410d6ce6d0dfbe388c93",
+      "bytes": 20120,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/brand/icon.png": {
+      "git_blob": "ba7b01f6e3240a0182f61a1e3f6e3a200b22b923",
+      "sha256": "5b06d1e8aee8274909f407291273ca1001cafa148084d1de55805fe04d647062",
+      "bytes": 122935,
+      "lf_text": false,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/brand/icon@2x.png": {
+      "git_blob": "dbc64c8dc4df9c0c245d19b9d2ddf671de73b919",
+      "sha256": "dca82fb2eb1aafe7c368b2d4a7a2adfa9ed4a72aeed76b3e23bd83f44ccda20c",
+      "bytes": 423994,
+      "lf_text": false,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/config_flow.py": {
+      "git_blob": "ad5ef3f52c01f59e6e6cd0bfff2085f722594033",
+      "sha256": "91ed57f2f42cd12416f08d007b3c205cc4df1fda8ce805752bb106207d319ecb",
+      "bytes": 1926,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/const.py": {
+      "git_blob": "483effa89c3b16070f92f70e679aa58e475fe279",
+      "sha256": "94f139e16f467da7c23563185b2c24d0205f660b9576d90a03e73442f293f274",
+      "bytes": 7472,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_api.py": {
+      "git_blob": "1d121ec6888f7bb3e4367839ed9e2977b0c54395",
+      "sha256": "ac8c642f05e3563f80450e76dd3f6896c7bcaf6ff51510ea91829a4d69370255",
+      "bytes": 184976,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_api_monitor.py": {
+      "git_blob": "2f8f59199873ba0e0a05350500ea5050dae27897",
+      "sha256": "746bcfecdff64ef19a6b74e88d218e611b868436d1a58044d98ccb0d8100dc42",
+      "bytes": 25420,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_api_monitor_ws.py": {
+      "git_blob": "2ea10bc8b5384fd265245a4ed3d942da4b43039b",
+      "sha256": "eca8d692988b78473078127eae4118fc399c4250a6e1db6b8ee7bfab798472d1",
+      "bytes": 3848,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_capability_map.json": {
+      "git_blob": "4eb2f50e377d75283ded5b9ee4cfdb41a34111b7",
+      "sha256": "906a81ded1b31cb3c2117961521530b4fc074c55adb87dd754bf25451bd0171f",
+      "bytes": 545371,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_event_time_policies.v1.json": {
+      "git_blob": "b597f7793d79f706ea447ba94d403d3e3a5b8bbc",
+      "sha256": "3b6267f8e13c936746ac2a4d2389b7dff5b10cda32085dec918c7d7beebff1f3",
+      "bytes": 2483,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_event_time_policy.py": {
+      "git_blob": "08c55a1221d175b35c40f33ca9eb097e22543ef3",
+      "sha256": "c88c9266e67b78a24efd3376992de95097d6bb34fe2db39e1ace551af13dea8f",
+      "bytes": 11907,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_hazard_event_types.json": {
+      "git_blob": "a78f8b8140cb0dd838745f2936e783f7bb746e2f",
+      "sha256": "6de93873ad4fd935dc1a883b6784db5bc81ec8744614ad105f53cc850c5c94a2",
+      "bytes": 6561,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_profiles.py": {
+      "git_blob": "5f30d45161bb408036b21b00b6fd9dfd9d8d5d52",
+      "sha256": "c7c6f7cc62dc4f6be7087bde27811fa2201bbccc601c70bd3583e10a6a9607fe",
+      "bytes": 10728,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_raster_mosaic_api.py": {
+      "git_blob": "90302df8c388c44b6ad34bec2b8e39ad2f9a1e50",
+      "sha256": "0ca8441a6587e754b4bd99137011c2045fee63f508f3ba2757dc4d0cc13f3f97",
+      "bytes": 58461,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_routing_policy.py": {
+      "git_blob": "37b02dacd0369d80bf30b109fc9b0e45682067c7",
+      "sha256": "f585f62c1410e9619afe0aa244a4c86ccf669b00b59898d8605312f50b6fc345",
+      "bytes": 7406,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_synoptic_api.py": {
+      "git_blob": "d35f6d991efcc9332d71b7e3812f93589c9a6c7f",
+      "sha256": "adc612cc0b0b22d74c685613d9d408ef96ac0ae07bd3c04b7d918458af1f0602",
+      "bytes": 22299,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_temperature_field_api.py": {
+      "git_blob": "99028a9a995200541140a101bc91885feb19a64d",
+      "sha256": "389bf98216a157caa941fd168a631eaccdccf997a9f63b862aa81cdf82f4d23d",
+      "bytes": 6111,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_time_contract.py": {
+      "git_blob": "ce270ed19e03f44959f866db3d9474b898e29cbf",
+      "sha256": "f060efbeac05c3b976edfe8ffd42e23931cc195e918492febcf119d132972b59",
+      "bytes": 3996,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/consumer_wind_field_api.py": {
+      "git_blob": "d939490471dfaa15d25e67d5a12a058f22412352",
+      "sha256": "707d38b21f7c7c2ebf27a6c884b2f285721723a3bc8cbb3112ab8caf24bdfa87",
+      "bytes": 5680,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/d2_trace.py": {
+      "git_blob": "2fbc8d60756fa89763ceeb1013c91c46b0657ca8",
+      "sha256": "054ccff8fa0bd18bc934e42d27bc3bfd07592faf8773d8d327baa5064e2a5ae9",
+      "bytes": 3346,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/data/gpm_precipitation_rate_legend.json": {
+      "git_blob": "3bd9c71e14201b0f88502f95ce9093c6397e6393",
+      "sha256": "592e109ff6e969a4487c27ffb8d5763cbbfe0d47d85c541ead1fd071ae7bac1e",
+      "bytes": 27996,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/diagnostic_center.py": {
+      "git_blob": "1a2b69fc3b61b54867be2781286a47fb706655de",
+      "sha256": "077a279e90380a3ecce7b25660b93e3376ebc45c10202b797fe45fc7aa6c8367",
+      "bytes": 16215,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/diagnostics.py": {
+      "git_blob": "ee772527a85a7e40df4bd15d398a46ff6370e0fc",
+      "sha256": "3017ab45298760f275a0ce1b7ba720f95ae5e9b217469d5c179a92ec439c5521",
+      "bytes": 3961,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/dwd_frame_mask.py": {
+      "git_blob": "e2fcfd7fe98bcd6c3f2a44f82bb0d012ef46747a",
+      "sha256": "fa78d901510b5227495a27bf847aadcb29866a8185b0b6217320bd15b7f86cac",
+      "bytes": 3650,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/dwd_mask_auto.py": {
+      "git_blob": "5224a32a3bca75eb8c5f5e11357c74441a28b1c4",
+      "sha256": "278982bf0472c2754e812fb8d887c25bcbbe642c3cc87fe3b18dc3f612a0ea6e",
+      "bytes": 6155,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/dwd_mask_scheduler.py": {
+      "git_blob": "e3356cb837b793a118bc974ea2ea37a3803008c2",
+      "sha256": "9202b7855572dfda22e6e9acd79010061d6de0f9020be95f23b5286ba02b7a3d",
+      "bytes": 3682,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/extensions.py": {
+      "git_blob": "15b1fc49e4e041391e5c7afd3ea73c649d0b079d",
+      "sha256": "2529c9acaf11bec5832a7e16c32c8819e76c8fe957a7fed5b575326f7b7303b5",
+      "bytes": 12981,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/assets/branding/README.md": {
+      "git_blob": "bb8652eab8606ad70a7d106d31fddea7b4c50bc8",
+      "sha256": "26b59dffd1b62fb477c562c7019d04c9807fdbcd75634bd4a6bef0a05c95dc47",
+      "bytes": 942,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/assets/branding/weather-router-brandmark.png": {
+      "git_blob": "dbc64c8dc4df9c0c245d19b9d2ddf671de73b919",
+      "sha256": "dca82fb2eb1aafe7c368b2d4a7a2adfa9ed4a72aeed76b3e23bd83f44ccda20c",
+      "bytes": 423994,
+      "lf_text": false,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/assets/branding/weather-router-emblem.png": {
+      "git_blob": "c06015b2c327af90eea5c3969ba839a12aa939ab",
+      "sha256": "d8c59e5954944c87bf43fba87394a260c2db14249c5a821e65b1b6870c65e17e",
+      "bytes": 486211,
+      "lf_text": false,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/gewitterradar_target_symbol.svg": {
+      "git_blob": "480bc8774839113751b7919cf6b737935a75c202",
+      "sha256": "68b4de7ff59805dc9520e7fc22be417f0dfaa5ddf4a08da2b8353444a68c4cbc",
+      "bytes": 1537,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-help.html": {
+      "git_blob": "1308cb86114bb64b8ae8e7883d2bca483504f949",
+      "sha256": "ee1f86aa6b96a477819a72f7a2b63f3afbdaaf4eff8676db6f82c8cdbccd7241",
+      "bytes": 21469,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-biological.js": {
+      "git_blob": "327dfe3f86df3bafc80e158c13061c54163ea6e7",
+      "sha256": "a9c9ba590c07933a4963d3aa94e037178639b715704b038545a53144a8e19d06",
+      "bytes": 12005,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-branding.js": {
+      "git_blob": "7d526348ab36b45de442da5dd3c116ee030902a9",
+      "sha256": "e6bf86265a9880240c9556383ce41edf2f8254b426a601e8d7d4d9d1a7bd57ee",
+      "bytes": 4886,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-consumer-api.js": {
+      "git_blob": "b4d58d776a5ed363612c324b88fec991a81bfa17",
+      "sha256": "8ad2d7b9ef1ca1889aed7a05dfb65084fd2baa60b4f43d6ac03d5a10a1678d79",
+      "bytes": 53987,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-dev-loader.js": {
+      "git_blob": "c0e9b4f8a44e189ebacaaec725b3dcaae039663f",
+      "sha256": "27b46aa51339ab81f8b7c8a7e44f58b13f45196bd4be3ffc8f97e1c1675de853",
+      "bytes": 7160,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-diagnostics.js": {
+      "git_blob": "5fc9333be64372474186811f48eb0ea602d8cda8",
+      "sha256": "db48c5918721b445d49cc8f7bc1f0fcaa5b55b048d0c08ef8bc47390259e045e",
+      "bytes": 61162,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-event-log.js": {
+      "git_blob": "cd91f87b622794e7a7613fa0c643e1397a288992",
+      "sha256": "a78d092427737203b06218cef810212e9821a438d72c63b470379a244540f3ee",
+      "bytes": 18988,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-frame-buffer.js": {
+      "git_blob": "980666aa2cc07bcbf6b80601432a57644b0f564e",
+      "sha256": "fd1996d4baf1dc94c88bdca9f152003cca963a3b32a348a05341a744c10689a7",
+      "bytes": 72831,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-hazards.js": {
+      "git_blob": "3db4c9a7f3fb1178d46cb1e619d8f6fbc164f023",
+      "sha256": "4ec1a6272bb93fce9c0287ac10ebbe425f79218ea77028e50374fb620a5c6e18",
+      "bytes": 48669,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-legends.js": {
+      "git_blob": "407e967605becc2dc99094f7244645240e9ebe46",
+      "sha256": "391dc5a63f5bb3cfae19bb73e6dcb8f54f79f430bcc89f15bc16ff6fbb6d6d54",
+      "bytes": 4885,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-log-export.js": {
+      "git_blob": "55cb25c7defe4c92033b9e007d444de3b3494540",
+      "sha256": "35e4450f39f72b995d73fcf90e01426c126dcc6d339b17fcf1be8520a0f3bee9",
+      "bytes": 31295,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-map-workspace.js": {
+      "git_blob": "36cd145d6f05816248c7a0318a15ba38f2705037",
+      "sha256": "25f8ff36494eac85b20eff5dfef5d6436a2e572684ff65c8fac5181c21832889",
+      "bytes": 23035,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-raster-stability.js": {
+      "git_blob": "d648d6a0c22dcd59bd218b8b364d6931ba65d0c7",
+      "sha256": "d61d4cc9a0c0ac9883f1254e78370eea126164558cc708951c7c8796dec9f66c",
+      "bytes": 6214,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js": {
+      "git_blob": "e21d47a09ce025090b62cecda746e3131972422e",
+      "sha256": "2977f832a6d7b475e0e0a3f07a9cfc120f43e8fde6714ad3d3bee91ccc91cfe3",
+      "bytes": 123115,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-routing.js": {
+      "git_blob": "61adff0ae03459579dc83d1ff25b7c28f0a9cee3",
+      "sha256": "1217bad8fa561653c649171b64ffafcf2bc06c3f25ced75672cc515e8d911425",
+      "bytes": 37855,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-timeline.js": {
+      "git_blob": "b07aa54bd2630258d11a87be58bc421e816115a8",
+      "sha256": "8c207e3e20cd976799a864921c2078ce9c82facc9917190934ded54e5f3d7ab1",
+      "bytes": 12597,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-v010-mapselect.js": {
+      "git_blob": "c9d8c0b9d8a0f95a453ee0e63f83eff5a0752873",
+      "sha256": "ef9c9f66701c3e15dff1ec8cf199b29880a9f325abc308432e02db7ab482d4c0",
+      "bytes": 4972,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-lab.js": {
+      "git_blob": "a221c6b82a448b638cb4cf1055978c3a2158bf22",
+      "sha256": "030d3b17c33d92ae55ea60df499920b2264c1adb22dd021c1265fc87ba7a6ae4",
+      "bytes": 154039,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/frontend/weather-router-overview.html": {
+      "git_blob": "ee4cb80f74707607e696e23dd8b6ada8c1f65123",
+      "sha256": "523d1f0534e303778dc1b0806f7a8aa1fe0fb76a93076488a31f911b8bf5a8d1",
+      "bytes": 10612,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/lightning_semantics.py": {
+      "git_blob": "e1d21ac07be3f3c7d11d0a0a61f0a6d10c28add5",
+      "sha256": "9c064b65fba26460cef70ac00daf54d5ada37c7d89dceb802a03b18dc5379130",
+      "bytes": 4725,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/log_git_export.py": {
+      "git_blob": "434e92d22f06883f889b4c15567944de2b6a523f",
+      "sha256": "bba19697b617e4ff922b68f39ffb749643942d582f6bc430d195722b31ed43c8",
+      "bytes": 16456,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/manifest.json": {
+      "git_blob": "9b00da8a813295ca5681cadc724b1ce42278d6ff",
+      "sha256": "75b7820ee27d33930ab67b75bdd841677489b792601060aca7fbf0dd61f46619",
+      "bytes": 555,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/moon_engine.py": {
+      "git_blob": "97dc60b208272cb971f714bf84622b6c23754094",
+      "sha256": "9379fd2f445b2665ce99d8db06d6665480b55626db61e2442885b269166cd19a",
+      "bytes": 4256,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/moon_websocket.py": {
+      "git_blob": "87f42893b435dab9d25df5d8cfc6f9079e93d4ea",
+      "sha256": "13afc79f78a12810e49b6bac82defcb4ef22c107177bc8d33d2e403af6c71876",
+      "bytes": 1514,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/nasa_legend.py": {
+      "git_blob": "06e36ac98e6c70f8c19dc30a48dbbff809c604a4",
+      "sha256": "4472ccb2fc4d15e313e07a8925d6160839e40e3c66aff0c42495c3ab953446b6",
+      "bytes": 651,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/nasa_mosaic.py": {
+      "git_blob": "bfa699f7ed9c36006f1b2536e6298611585bcfb4",
+      "sha256": "a1e6678055e4487736281353653f62ea9f81e32ab9653c4fbf57a31c2f218bab",
+      "bytes": 8405,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/nasa_mosaic_settings.py": {
+      "git_blob": "21d13724a3dd95eeb460272d28250e7683c1b677",
+      "sha256": "1379dc8c116177963333085cfcc7992ff62f4327d34e7c852dcd3237d8621a40",
+      "bytes": 2292,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/nasa_primary_policy.py": {
+      "git_blob": "a680aefe5fc7fa0866303ffc28bec661eda4e06b",
+      "sha256": "9416822cc761020bfbb8729e29963642bbb1547e5d699dbda39391d81218ac80",
+      "bytes": 1588,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/native_legend_contract.py": {
+      "git_blob": "c5c334a6e61287879e166edc170c2f98014b7a2b",
+      "sha256": "5d8f554c2e37ce7799e3155126f4f1832226521e502eab2719bf746bc4337350",
+      "bytes": 1720,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_cog_fetch.py": {
+      "git_blob": "e12018bbe39d12697281c0517b32cc0b64909f19",
+      "sha256": "f20763432b2a68c279be73174239e08e47b296a91b52e2096850881908ff0243",
+      "bytes": 6643,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_cog_reference.py": {
+      "git_blob": "21e86269d3091c78a3f1658f1efc586f7bf21ca5",
+      "sha256": "76d297293ed60a715f8af9ac6cb45b8f9df724f443b3117372bc58b8778e76f8",
+      "bytes": 6094,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_cog_tiles.py": {
+      "git_blob": "404be24f19ca881808b803a503ac31cd8698740d",
+      "sha256": "f290ba8d8e9aef05c83b218ba5ca0e33e26cb604dac75a4a6deef9be5d01c754",
+      "bytes": 4828,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_config.py": {
+      "git_blob": "b1555705f17cfa7efd37c49b2f1ab1f0d1c5bdc9",
+      "sha256": "b13712a944cde2b2b0d2d2de062da7fd5a1d929aa9916a13aafb50fa3bb127b6",
+      "bytes": 3740,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_frame_cache.py": {
+      "git_blob": "062803d99d3edf3a4a228676698695de8f871cf1",
+      "sha256": "f5319b0e1295ec46bc9931c5f3664c312419aef3004979364abb7ced9cd9a159",
+      "bytes": 5673,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_ha_core_runtime_ws.py": {
+      "git_blob": "3dbddbe0b959b2c386590761bbef5fe3989c1365",
+      "sha256": "7dc477117df000c499db2c37c4a3e93fb0cb2e909685ef3ced4dea7710f9cb6c",
+      "bytes": 3266,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_ha_dev_gate.py": {
+      "git_blob": "2a8094ac81b7ef27569e3da58a0681ad10c6ef54",
+      "sha256": "a05fe5db567dd1c3111e7255af9526d9c6735c0ccdc9cd49524aaa150bbacc25",
+      "bytes": 2010,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_historical_compare.py": {
+      "git_blob": "f74c17b8948e487232f1a0b930505ab4af009743",
+      "sha256": "e2a2ac97655cc457a36445e383a4c2200f082159209feac770c5dc11c178b0a6",
+      "bytes": 4904,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_historical_diagnostic.py": {
+      "git_blob": "b1b512e57fa06118bd336bb1e95bfd90d46d1130",
+      "sha256": "459e66d020d26f4b69eabbe885c9564a743efe11e3c1583b1e3f6e60bea8d954",
+      "bytes": 10634,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_historical_export.py": {
+      "git_blob": "864c13c388a3378c2c59c8667d29c8bedb7cd060",
+      "sha256": "788e5691a4d23cb227d1eea20722c8a8234c3f449b4503c03c3b2a0e131fe9cc",
+      "bytes": 4353,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_meteogate_discovery.py": {
+      "git_blob": "35a2e78c099547738e5294e7aa62706da1d3b0d0",
+      "sha256": "1aef2ac91dc18dd5849163efbcd0f653f5ae775da84c08430e4fff4c5558d287",
+      "bytes": 4953,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_monitor.py": {
+      "git_blob": "1e33e4b913c3758037e811ee25bf086d69366b54",
+      "sha256": "0a1c6e300cd04982edc210551c2856d66469bc521db424f8cc1e957c49711cad",
+      "bytes": 23047,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_native_channel.py": {
+      "git_blob": "95c6b6d8f406ee00c1ecd224ca37a244dba383bc",
+      "sha256": "9de559be97ef2a348aab33da3d784742c9f16d92375eacd4c9148e5ddf921cb4",
+      "bytes": 10513,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_native_contract.py": {
+      "git_blob": "a308b92e6e2e83b6f3de085219f462255d8be044",
+      "sha256": "e315e78333ddba79628141d243011d1caaa6f4d165ffd09c6095c1c0d7bb871a",
+      "bytes": 3901,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_native_maintenance_contract.py": {
+      "git_blob": "8dc126afebba869056e990a0a619bbcf1fa42118",
+      "sha256": "22197792414c06c072bab80487adcf4c1ac3ae0d5f8d90bdb3a75f1cc77c2331",
+      "bytes": 1951,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_native_package.py": {
+      "git_blob": "4d172d40a729c229ecc1f3cff3511e98dd60bbc4",
+      "sha256": "02077e3e8a62b2b60b4cc398627141929568b15bc0214585a052589168486428",
+      "bytes": 4591,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_native_release_contract.py": {
+      "git_blob": "6aa7f00a7fa8f0c095feda60429245c3badefa76",
+      "sha256": "71552960df0aeb197ca170f27b502deabc1a52d514669df7874f4525f94ede79",
+      "bytes": 6066,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_observation_coverage.py": {
+      "git_blob": "35af32e08081195763bcc1b919436b3d5d3ca4ab",
+      "sha256": "99838294c968554025835446e59d0b05ee484e71bb52a2ad6d0ecab082c176a6",
+      "bytes": 7899,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_odim_geographic.py": {
+      "git_blob": "568b63defdab746ee0fbe2e23411f7ad9cac1646",
+      "sha256": "2a74fa177bca7c21134be82d956bd1bef531ffa37b4a21f4a32e9a6310decbaa",
+      "bytes": 3280,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_odim_geometry.py": {
+      "git_blob": "fc371b05ab678e78183bda85593eb147d565de0f",
+      "sha256": "89a415e97219b1a4f70405de6dcca4234d65df866c5ec9981859853af4d9f378",
+      "bytes": 3312,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_odim_metadata.py": {
+      "git_blob": "4b3461af7f5de92d2e59310fda4034d3cb69f114",
+      "sha256": "70d53bcd542a19b54e13374fb9a8af52f014ee3f79dd2e769d7eca2792b181eb",
+      "bytes": 8109,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_odim_pixels.py": {
+      "git_blob": "227385a88cc9d65b1e1926ada59a025709d62f35",
+      "sha256": "6cbcff81808cd3f78c7f8a51e27fcf13780202bbe5b355ed881be01cd5d1c6f0",
+      "bytes": 4651,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_odim_png.py": {
+      "git_blob": "07c1340ef2ed71175e1a4f4fcde9c24a380250cd",
+      "sha256": "8463d1a2bffd5fcaaa07fd1de633db57d5873cd5edb1e1fb633179e4aae00e85",
+      "bytes": 1992,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_odim_reconstruction.py": {
+      "git_blob": "644b17fd86897a30ca6d39ecb93cd14199452b91",
+      "sha256": "ab8cd0b460f837f7f8c8cc70590afb61927a052120aeaeeb5f7e5134b7cbc694",
+      "bytes": 4181,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_odim_tile.py": {
+      "git_blob": "c15043eb3151af5de9d97025ef3afc0d2ce085cf",
+      "sha256": "27c2eb0d99c9024cdb1529a0eb5cb5078d6786b93424688c063a9f3abfdf74a7",
+      "bytes": 4719,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_orientation_evidence.py": {
+      "git_blob": "ea664d7dea3a746fae1819ddab04d38718c7e735",
+      "sha256": "14f4d8953987ae835bbc61c788923dc655fe56665b2f0f02f001dc65e90f26cb",
+      "bytes": 4035,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_preview_age_policy.py": {
+      "git_blob": "da731936527accfce1fc837dc54535a30c82ba36",
+      "sha256": "31d2b042e68f8726f5cb42520679964798a06835dcd8a095e685200c7777a4ee",
+      "bytes": 1741,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_preview_tile.py": {
+      "git_blob": "426723accd98267967bccf2227ac8e7c35d5adda",
+      "sha256": "9eef0cb9a983566636ebe2564af76ae9cbb4b5548d089d22d6c736d935a7d2f7",
+      "bytes": 11120,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_product_contract.py": {
+      "git_blob": "a6240b41bcee810e5a192bf359710f2cd56f9d8a",
+      "sha256": "5150dd68d320bca24e21e59e5b8825a9853260301ec6d3dad4b1f6bdc970edad",
+      "bytes": 4739,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_rate_delivery.py": {
+      "git_blob": "46203bf10b16aa5c7327d2bbcbb056d914802350",
+      "sha256": "138e06668d8d1edd6511911be3564e331b53f81ca4000caf8f2096078fabd603",
+      "bytes": 7878,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_rate_palette.py": {
+      "git_blob": "a74f30304656014ef895cc199343049ff0aa2e25",
+      "sha256": "f30ed546c584819813efd835d1190915271085251af240b0db6440bdf16685f4",
+      "bytes": 3587,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_rate_registry.py": {
+      "git_blob": "e8e67ab3647fb2433de521000c442ea776bd98b6",
+      "sha256": "1a2123388dae3bc1b0405bc82fe88679546fcb1a84d41ec2a539f9bc97d5de99",
+      "bytes": 6176,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_rate_scoped_approval.py": {
+      "git_blob": "6ddaa2769ae164f855cb483770421458834686b2",
+      "sha256": "13fabc047d99b1ccb9d20549ec79147a2bf55bc6e091cf206c372190bff01f28",
+      "bytes": 5018,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_ring_buffer.py": {
+      "git_blob": "f7d1732a4fe9e250d6782e6b92c592a6333cc008",
+      "sha256": "75f6db551d8664733b0629e70dbb6939638db64f20a3bb82e29b6362c334c9be",
+      "bytes": 12133,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_ring_rate_bridge.py": {
+      "git_blob": "02be7d438827e52bb0762d149ad0b4ac2fbd8978",
+      "sha256": "aa93e8dc13f8bd0a518194508cdc41004f6fa8dfd6e83f9726627296879d89a5",
+      "bytes": 5177,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_ring_ws.py": {
+      "git_blob": "8d3036d24e698609bc49e0fa5188fe095d112896",
+      "sha256": "52c05e3a6846e3f09e11fe38f1a2b704b76fced59eecbbe9d68adac7b4af630a",
+      "bytes": 11445,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_runtime_candidate.py": {
+      "git_blob": "dd3df6b33dbe7a4e758ebb6367bbdaa7b6055966",
+      "sha256": "f91d86d43f7343130cf01f0a395282a26778df7a46e1b18bc2b662d92bb2438c",
+      "bytes": 3962,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_runtime_dependencies.py": {
+      "git_blob": "36ae67098a4a35547b642ed5f9c0e80ca5fec797",
+      "sha256": "cd95357798b9b5e56d6e0ec367aca306d1a60b8f1bca0af9409b5cb2c25722cf",
+      "bytes": 1415,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_science_integrity.py": {
+      "git_blob": "102d16ca8e19ae668cfbe9d0424517e4d3ef7f64",
+      "sha256": "6ea05068e212cdfe28ea41b8ed48a99b7e1145d8c9737446c4a742443bf0c9a9",
+      "bytes": 5175,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_scientific_functiontests.py": {
+      "git_blob": "0606f01ba8f3ba9b53cc17561f9711c9a2eeae4f",
+      "sha256": "d7ea31581230f3236cebe93491717febd0126160a58e22874acd32ad1451acd7",
+      "bytes": 7413,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_scientific_selfcheck.py": {
+      "git_blob": "e77ce4c4d142a8eaa8a84cb2f2bab825685716dc",
+      "sha256": "64bbda9bb587ec7e833c67ca6d9692113bb8967ac635142f4afea6bc32c9bf21",
+      "bytes": 3353,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_settings_ws.py": {
+      "git_blob": "2185abf441bf55a803d59cc11d2b2660018c4d88",
+      "sha256": "534b0e2e2d42f8fac06aa5450d8d43c7d6ca4d3df53164f46bbaf307f4bdecf1",
+      "bytes": 2993,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_tile_access.py": {
+      "git_blob": "9564f68883aef97dc9b3acd227281ff6df1953cf",
+      "sha256": "0355c33bcc9b6711af31f4d4e5464c3517aa7f03c9f1cff965e3cff50def8869",
+      "bytes": 2442,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_tile_http.py": {
+      "git_blob": "1db07eeefcc56a8a6c22afdb94f2ec92eefdb67b",
+      "sha256": "b1edb1451cdbdd6309ae064bb2beadb9e8230c9d2f4a74b7315cf1febafee530",
+      "bytes": 14257,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_tile_security.py": {
+      "git_blob": "dc21b2a2b6be305e7bc42ff4af231a6ac2c180e7",
+      "sha256": "668cbe70e5a70117f2b3b0a58a7dfc2d8ff73e7681d4af0085696c1c94d08148",
+      "bytes": 2790,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/opera_v2_admission.py": {
+      "git_blob": "511b5c4a4197eb2aca656ef288dd6d460b022ee0",
+      "sha256": "d2134ad3e4c673f8754cb2b760c233ad25b47a07452486f748e2346fec7a9aca",
+      "bytes": 7503,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/provider_time_contracts.v1.json": {
+      "git_blob": "ba1f4abc5cbe25f385a26904736226f00ee7fd99",
+      "sha256": "17c7e5b9f07bc9f565f0d172da070fb3bec739c98bb4d74ea11e5a2815877e5b",
+      "bytes": 173297,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/__init__.py": {
+      "git_blob": "ce542c463bb42f427f856e73decc28658f6a7dd2",
+      "sha256": "f6164ab128d75e736785635a120f12f10ce2b7999fe1d7d67f94414222ac4e3c",
+      "bytes": 10254,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/aviation_weather.py": {
+      "git_blob": "23423eadf2cc2136c39f26a5e55c38306f344cb8",
+      "sha256": "3bd3e5a34179c8a0472a38e5ff5f352e65c1b9dda6858a714790639ff62018e4",
+      "bytes": 13899,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/bbk_mowas.py": {
+      "git_blob": "5301448db6adf50fd0ca25add2af94ae5f81a94a",
+      "sha256": "445e0a0f783fcab475d9619d8176fd3d3cf4291aa1239de47637fb9997755872",
+      "bytes": 5017,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/bbk_police.py": {
+      "git_blob": "09fc7a443d20d82af1a9e3c15764fd7931135ce1",
+      "sha256": "745729fb1cc2c106d03150fdcb0840132c0899e3c04c1160a5c191896e3c002e",
+      "bytes": 4888,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/bbk_warning_common.py": {
+      "git_blob": "f3f53c2fea45df17d1a19d32545f7ef1b2ab8ae7",
+      "sha256": "6f79cfeee4c806a11338e4731ec4e4698733a19080b243ba01a8b121330d5008",
+      "bytes": 10814,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/biological_taxa.json": {
+      "git_blob": "b66f2125e984884d2267af91ff9aca9e9c499606",
+      "sha256": "58c2082e8e8e9a2a2f03832ea70fdd2d126de78be7d43d86163c2dac9cc4fc2d",
+      "bytes": 13447,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/bmkg_tsunami.py": {
+      "git_blob": "8bc7e3e51206ef1877cf49f32b55d06792a604f1",
+      "sha256": "aba64075ab6b3681d100126982730b49d152b5cacc6a52a028e970a9b1b32f93",
+      "bytes": 11185,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/bom_tsunami.py": {
+      "git_blob": "73271e76f12198798e275991243d95d1de34ead9",
+      "sha256": "36e476c9b9743d69e36a3f74ea304b5863a9850c01abdd77c4cb768f183e3e78",
+      "bytes": 15742,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/dwd.py": {
+      "git_blob": "753a369fdab9b84bcef1f9b6e44c14c125e6c037",
+      "sha256": "19b2bcbd4df560db67cfe75edcee1b5cc34cfade9372601388c3f67d857ebc65",
+      "bytes": 87410,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/eccc_geomet.py": {
+      "git_blob": "d2c20eb6e3d1880a58201cabb375a8dc856111e1",
+      "sha256": "f97fdd65dad99b0b92608aef66eedea20698b8ad4fe63012bb84c41ab88c4b89",
+      "bytes": 10683,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/eccc_lightning.py": {
+      "git_blob": "4acfb896ee3b53a0dfbc1e19c7861e358d92d298",
+      "sha256": "d2ca8241754aa471a5ff6a1a6bf6282a5edf002f316fbe245d681006e494510c",
+      "bytes": 9148,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/ecmwf_open_data.py": {
+      "git_blob": "6d21f84abb5aa0edbbaffa62a04658cfb2f0dd5e",
+      "sha256": "5049394c662bcdf2879836ff389b139221e871eea005b86ca4bc1a361f8a74c4",
+      "bytes": 24883,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/eumetsat_mtg_li.py": {
+      "git_blob": "4353d35e7b39149119175196fd6a4f864021d705",
+      "sha256": "3e4ef0981323c803a5ffcdc271161e92cc06dadf96d21ae700fee5048695d751",
+      "bytes": 12066,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/eumetview.py": {
+      "git_blob": "ab7c78f4b12d7949998072cf4cb02804fcb3bd2a",
+      "sha256": "518911634e02a8e740f760e731b0c6e5a5557631e064686f0aba5eb04f9f3fff",
+      "bytes": 9715,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/fmi.py": {
+      "git_blob": "730314a782b6b41f9b0ed13aa3efac52e0543a5d",
+      "sha256": "6519efed6183447d5906ede57c1b930e86622ff7454128473d83f2281c6571ca",
+      "bytes": 8721,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/fmi_lightning.py": {
+      "git_blob": "163939501aa95cc792156fcbc541b42371cdf6fd",
+      "sha256": "4c6cca0fe6216f80552ec830e0560e671ca43a7d1041002f734c74437964049d",
+      "bytes": 15466,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/gbif_biodiversity.py": {
+      "git_blob": "f0f90fca144862080f0e2964bc5114d09c69fec4",
+      "sha256": "3ad6ad46edc745cf161b59d7391198bce3b2f30e045116df0daee4ac5153408b",
+      "bytes": 19538,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/gdacs.py": {
+      "git_blob": "2a38bdb8fa43fae5d68387e183307eb4c55e9313",
+      "sha256": "3946beded0602ad3adcd94bba30b10b2d9c570e9480bbcbff48af180272924d6",
+      "bytes": 13499,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/glofas.py": {
+      "git_blob": "da54c690d00cd4abca49a11d19be7c782a7f84cc",
+      "sha256": "b0b03a60349f3c9eb3bb92543b1a0a8b48c41dedb1eecd492bd82c60ad56abf9",
+      "bytes": 12089,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/hazard_common.py": {
+      "git_blob": "ab51ce0a35d056c752570ff43773591962c8009a",
+      "sha256": "4e35318dac6386d2c70717a8a43d2cbf9ebff2073e0fbcee0ede6747fdcb2412",
+      "bytes": 34107,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/jma.py": {
+      "git_blob": "fb4b26d5212f4e0081384945c8b6cb336fd39af0",
+      "sha256": "504d3c73d670895e9f02995f038f2f97edfed7e5f999ba0d9b802ccc7ef5f6e8",
+      "bytes": 33196,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/met_norway.py": {
+      "git_blob": "d4689ac640252e132ab8dc35d78ca464751fc0d2",
+      "sha256": "714bfe42c57df03a791081499133673ae078f8ffebed5317a357961c99ef8ab3",
+      "bytes": 20557,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/met_norway_astronomy.py": {
+      "git_blob": "3feb67704f59d6f238ae4846c991f7aedfb0de9f",
+      "sha256": "d905360a9549c505877a919624b3470553df0e2247e0dfcb15fc46733a849651",
+      "bytes": 15851,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/nasa_gibs.py": {
+      "git_blob": "7c50e226fb8e40a67fc29a2d0aa545551a0c0f08",
+      "sha256": "c5bf4e7c68c58ccb7042744bd1a1e315fbcc39c895b5e65584614b7e572d25f7",
+      "bytes": 23077,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/nasa_iss.py": {
+      "git_blob": "b11abca882f5661b7f193da651d896387dc2a83f",
+      "sha256": "0d32e1a1e17dfd69d74742e5846401e9c636bda60b443548aa3eca4683aaafdf",
+      "bytes": 6165,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/nasa_moon.py": {
+      "git_blob": "613488742cca7bd597ee54e26674ff11fc8ba5c9",
+      "sha256": "8f85e3d3095d6ee07ae799fcf5f40f744a94527911c1a9b630154937915623db",
+      "bytes": 7232,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/nhc_tropical_cyclones.py": {
+      "git_blob": "036ec6703f5cf447360d40e417551515ee8983ea",
+      "sha256": "09ea61a0e16236bddf3205a47d0dc15575b0332767526fd12dc9f56904e14888",
+      "bytes": 12026,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/nina_supplementary.py": {
+      "git_blob": "e66c2a29aeb2d403578771a78cde25a8b4bcc329",
+      "sha256": "3120ce87f829882e7ce6d49efc7dc37ef8f85a4897c2a477943f5d470566392a",
+      "bytes": 7310,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/noaa_goes_glm.py": {
+      "git_blob": "f403480b2416fd25e59a82b0672e816ca5922b1e",
+      "sha256": "b2dadd135a3a9ea390609e5de8ce13f4cd0dbe9d045bf67e336c18f5cd6ea2a2",
+      "bytes": 11732,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/noaa_nws.py": {
+      "git_blob": "0df157f49b0611a101dafeadc6a8a6fcd8b611c3",
+      "sha256": "74510f2c02417308facd7e9d74dcb0d9e94447f4000ce1b27d96cc999a92a5dd",
+      "bytes": 29021,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/noaa_swpc.py": {
+      "git_blob": "2e8797873bba75b8159c506e9d6f0af5707fa823",
+      "sha256": "c8d6961bdeef96b0455bc09b7c2a1c8df6e224dcfd836d886261deecc0eebc51",
+      "bytes": 15434,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/noaa_tsunami.py": {
+      "git_blob": "aeb16a4976d1eeb95b2bc0455889bac62228f1c5",
+      "sha256": "42b3dca901d30f4df4baee83e0ae6d0ee04638d261229052eb226b7ba40e51b8",
+      "bytes": 15355,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/open_meteo.py": {
+      "git_blob": "60f1a4c7bf58ea3dd522a7b6bbf5f1f15f5b8d46",
+      "sha256": "a6cf06ba77babe25950dd517fe2fdabfb51c09ec34ce29a0a5b91475afef8d04",
+      "bytes": 11561,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/open_meteo_pollen.py": {
+      "git_blob": "e88e2f2618c5b5565494ee176c8c873f7696249e",
+      "sha256": "4fcff4415cff5b9c07c3dee9656a2bacec6b492b4bb6458aa63adf3701f52378",
+      "bytes": 8522,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/opera.py": {
+      "git_blob": "df6ae3d5ed5abc455987aaeff79ec64317331671",
+      "sha256": "55c3e930f86a0af6dc1b4a3a304811f6c02610bbc7959c7eeeed3c0d657f2903",
+      "bytes": 33524,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/rainviewer.py": {
+      "git_blob": "04e47c01b0349894cf099c11fc040bc300e854c3",
+      "sha256": "1aec7fd7efbc2db8148c2a5aab7d3f31be153ac7a03896f8cb6e5cf0d5544f5a",
+      "bytes": 6891,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/registry.json": {
+      "git_blob": "c8476a4c0a919e5d777eeffdc13dfbbd14068ac0",
+      "sha256": "531a078845e9a6cbc1e06c6697264dd5f66b5f20196266b52e72fd87798e92c1",
+      "bytes": 6704,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/smhi.py": {
+      "git_blob": "0966127e56b11e22342dd9c61007cc6294359532",
+      "sha256": "44accb59949de5a3a713b8b62b4c2a1234f6ded7d5270866b283f1dfa62c0f98",
+      "bytes": 8982,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/smithsonian_volcanoes.py": {
+      "git_blob": "cfeba075e348a03422ee463a8ada0f742d668019",
+      "sha256": "6d936c136111f63059fa5fe6d8e828ae58d7389d4a5169d9474605b9d131da3a",
+      "bytes": 12838,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/usgs_earthquakes.py": {
+      "git_blob": "1e10b49f72319f8d30d7837021d3ae0669817423",
+      "sha256": "8d7f6494e484fb59daa25fe4061febab0c32106512b53af7641d15eba7fb1e7b",
+      "bytes": 14643,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/usgs_seismic_events.py": {
+      "git_blob": "f9a7fb2dd3ac4440a3bb9d6417c80b2e086e1a30",
+      "sha256": "c928303103662e0d809ee37c97541015eade9c01e61441ce82d252cb203e60fd",
+      "bytes": 12440,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/usgs_volcanoes.py": {
+      "git_blob": "11f2c2ca6e4b5bbab7109ea84c281997533b6203",
+      "sha256": "40b44ce4e3bbe07adf2e563dbd0d46a6a7d08bafaa919e3b902a44bed1796721",
+      "bytes": 13717,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/providers/wms_satellite.py": {
+      "git_blob": "84b2dd55fff4be8d7d37654cc49525d3494c82b8",
+      "sha256": "009c04d7641cb063fa6f6e97e62c7a664ef3bd4a5af5cff49af645177cdb0fda",
+      "bytes": 9658,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/raster_mosaic_adapter.py": {
+      "git_blob": "97283ad80b5176c2240432c1af259d85a282b508",
+      "sha256": "b1746d517eb29190c72cf82a6e742c0eeada89f5ad8c2b9340927554bc2b2d9f",
+      "bytes": 9173,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/raster_mosaic_contract.py": {
+      "git_blob": "5a87b6634186a35a137fe934223be6f73fceb559",
+      "sha256": "94670c6eb715a1400d2e4a2e3ed516f7838ac0232a9a4525b445415eb6cf1c48",
+      "bytes": 8917,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/raster_mosaic_policy.py": {
+      "git_blob": "553d54ccaae4c72c989ddcdd09dc83ba43dadd8d",
+      "sha256": "2e10b02f9d468b59805d5bee6b58762fcfc681373c5d4f9a4b69910c2ab510b1",
+      "bytes": 22790,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/raster_mosaic_service.py": {
+      "git_blob": "1b07b0dbe35600e5ce9f56b54099bb8c30b8c86e",
+      "sha256": "6eead37105422cc1b806db5a15acf0ca875fa8190fc3b21d3d8ae78f1c92ec63",
+      "bytes": 9766,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/raster_mosaic_spatial.py": {
+      "git_blob": "20ad93db5ad6c7989ceca0f3a7cbaab17130b0b7",
+      "sha256": "ce64b5ab7ce827d0e9bc744088d021b6c94eb16140b7a3236c76c3c0078119ba",
+      "bytes": 14820,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/routing_diagnostic_core.py": {
+      "git_blob": "a63a41dfad00d232c9ef3be7ab269d4d5edbcb20",
+      "sha256": "d8be6c7a4472836eb8377ddc6ea3a00a740efc798c08779876690fdae764e07a",
+      "bytes": 42560,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/routing_diagnostics.py": {
+      "git_blob": "f7913a7ae3b18f7217479888678ab82c19a12047",
+      "sha256": "d95ceaf2971bcf8fd9a771ac2fc8b8ea770a3b77ffc5e059376dcffcae57069c",
+      "bytes": 13388,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/select.py": {
+      "git_blob": "240d363279d77080041f880bfcf0e0bfc7962f87",
+      "sha256": "1cfc44e73e22ac65375ab90889c2143d5e17cc534bacd8ff95416142138820b3",
+      "bytes": 3070,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/snow_semantics.py": {
+      "git_blob": "190dd60c8153b9f3e91cc7d7ca8ce45e7b4fef6d",
+      "sha256": "c20aea3ee0d2b7ca3f7335cefd8821a8cc342322b28af09dd4fddc576db3ae93",
+      "bytes": 2010,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/spatial_coverage.py": {
+      "git_blob": "643be4597d07be936541de547a018a32ef998202",
+      "sha256": "8b6812a3b592584ed4801181f964de57a0540d0b34d74d9713e2b641e09a0ca3",
+      "bytes": 20362,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/strings.json": {
+      "git_blob": "66601b03406d9470e6e297ddab440954554c054b",
+      "sha256": "d89eaa2b56854af3476aacb51de6605ab7cadee7c9ac34f2489c9b6bb38bfb28",
+      "bytes": 624,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_dwd.py": {
+      "git_blob": "87b3510f4fea4defb818a30fccae7b1124724df2",
+      "sha256": "0ac1ad92700a17103840a3a40474698a963e77349fd0c04b99fae49ced28d913",
+      "bytes": 10235,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_eccc.py": {
+      "git_blob": "d14df32422c41db6e1ed9470c830e87ecbab7705",
+      "sha256": "4683feeca20a1dde3aa0ff36835fde25d2e0d327f5a31bdddea90b481465152a",
+      "bytes": 10681,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_ecmwf.py": {
+      "git_blob": "da1acf74e95f0b646b845565fe37d3d7efd97097",
+      "sha256": "34db7a8d44de773d09a3da5c9b716c3c44af8be8df747571ed51df6f33633475",
+      "bytes": 5442,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_fmi.py": {
+      "git_blob": "435e2dc0d0795d5635165d8073a06bef26f962c9",
+      "sha256": "010a43995b9b75edd3432f3483033e8acce9b11dae9665d11923142780202cca",
+      "bytes": 6055,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_gfs.py": {
+      "git_blob": "28f96b7a814dd66e6df3754fb78537c3115f28c6",
+      "sha256": "22d391605c04680f934f2ce5d00e7521cdca578e0b0c325f3086d392de6825c9",
+      "bytes": 20887,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_grib.py": {
+      "git_blob": "0338c52be75f2fb663f1abee6e7670a7a6f21b6b",
+      "sha256": "90fb286516446b6f7b68f851d094f0067cddfc39e4cf644942fa0ba2217b2a12",
+      "bytes": 13410,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_met.py": {
+      "git_blob": "224d733123a699d8b5d4e8e1b875a7ab93443ef8",
+      "sha256": "4a8e80d33fef0c811e0d58e725500de97b505736e27154e1918889efdb2118a2",
+      "bytes": 5806,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_netcdf.py": {
+      "git_blob": "5991b7d1d3fec44fb270c428b18d26a05b0bb9d5",
+      "sha256": "240324f88c48328acdbfb37ac6e8c263078c59c9837f623c1745ff2538b0707c",
+      "bytes": 10019,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_smhi.py": {
+      "git_blob": "dac734741eba7791f45c5644733f595cef3ea258",
+      "sha256": "ec6e816d374f255e6c9883463781499eb4e6b2267091bf67b1ba1bac626b5e48",
+      "bytes": 9706,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_wpc.py": {
+      "git_blob": "c36d4a55d9f5753775c70d02c59925cff6ea5f3f",
+      "sha256": "290a70132f92cd2330b59827b60d89c5da10f9c651a04b1619247cfc8aa3c619",
+      "bytes": 10571,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/synoptic_wpc_fronts.py": {
+      "git_blob": "b815bcd4638dec75724a29cc9f1934e14d2440ac",
+      "sha256": "8335d1b73eb559c59e83042867eec6f5eeb115de8ad58190137d44865b2a7bcc",
+      "bytes": 11250,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/temperature_field_source.py": {
+      "git_blob": "b6a770fa6459e9ab57b71eb9b2e34cf0760d9a29",
+      "sha256": "1232a54e9201998b4d0f2193284320575bc84e35b1f7141db056d53c3fbb6451",
+      "bytes": 16533,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/thunder_semantics.py": {
+      "git_blob": "8c123517c519350c148bbbf69336060c3cf42875",
+      "sha256": "5be24ef465437a8794d7700010658455bb34fadecd01fed073a1493be9f89397",
+      "bytes": 3783,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/time_normalization.py": {
+      "git_blob": "f0cb094f2c9a70bd1bf89bac2e0bfa7b6b8c20d4",
+      "sha256": "cdc5a474b0ca753688e4bbde99d3fe6c243363417b009e618396202f87e81baf",
+      "bytes": 13921,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/translations/de.json": {
+      "git_blob": "1dd74341d5a2e994129f6428eb2b1b228252b667",
+      "sha256": "5bd4bec48ca57a51af4539b8d09e6593357a61d2e25caa5b31c7e8eedcc401fa",
+      "bytes": 653,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/translations/en.json": {
+      "git_blob": "c2bef49ed32e01e3b1e1f162731779851ec216a5",
+      "sha256": "c68c1933bab8dba2980d36d2d450afc2641e27961a8810042760312a62541723",
+      "bytes": 617,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/uv_semantics.py": {
+      "git_blob": "3aeefdfa0625cb8f44a4d7c9089b853dcd8d3b5b",
+      "sha256": "dec90f6dc4115e4cd6b05f02844a351794ce8ad69333e1da1458e41ba4facb37",
+      "bytes": 2184,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/visibility_semantics.py": {
+      "git_blob": "ed528317b9f8f7f60d43a03698c5124aab5561cf",
+      "sha256": "1a22784e5d58072abd16ca7c15d99be25dc7e652d3ad52613d14c6932356ab8c",
+      "bytes": 2143,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/websocket_api.py": {
+      "git_blob": "85201538e8d48465358f15854e7a850b064ee3ae",
+      "sha256": "cd17cc3b93f6336932870cf6238f40daea185fdd51a03487ce745b88087d5d27",
+      "bytes": 114429,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/wind_field_source.py": {
+      "git_blob": "39b1d7ea01df1d43a6a6b84e36e651b7767a83c8",
+      "sha256": "efd9781979cff30bd3e11fe6921d5ffe51fd06ca051d2927b90eb7a362342e7a",
+      "bytes": 18772,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/wind_netcdf.py": {
+      "git_blob": "e97ed71d3dca1191a82083a788eb2cab63367f32",
+      "sha256": "a363a962a1e817ec3f10555fc38f4229537844968c57b97e6e5814f5c662f67e",
+      "bytes": 2945,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "custom_components/weather_router/wind_semantics.py": {
+      "git_blob": "643f96e54c32dfc28a6be120095c2c02317df308",
+      "sha256": "8eb4d2304531aaa87f1a1cf4cb19b3bc64bcd83d0d610f9e882cef3c0ee24c43",
+      "bytes": 2087,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/CONSUMER_API_V1.md": {
+      "git_blob": "71137376226d0971c2df2357aff276e899668a89",
+      "sha256": "3398761a1a7b74b4c26f3a9f0ecfcd2c05ff528b113567d2ba7a417af3458d51",
+      "bytes": 24708,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/CONSUMER_PROFILES_V1.md": {
+      "git_blob": "742220d962053e7500bfe1211c8f20334babd038",
+      "sha256": "ec76e425db57513b6b18d3010094570a3f04dcc34b6606c01f6054290a842aba",
+      "bytes": 13405,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/DIAGNOSTICS.md": {
+      "git_blob": "7984b5ac30024fb2ff89d2b5cb06719ed184f649",
+      "sha256": "42417f40dc5d006ce278316e6d5fd2db7b4411296b409e452faa9b8e85da1d63",
+      "bytes": 19213,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/WR_100_FINAL_PUBLIC_VERIFICATION_2026-11-20.md": {
+      "git_blob": "aad53b68231e37c8ad111c50485dabea2a6c85aa",
+      "sha256": "692282986e44bfccacf27dd74925694181a5e566d92edc4b75c60fea2b9f5fe2",
+      "bytes": 3571,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/consumer_routing_audit.v1.json": {
+      "git_blob": "f3d5dc845aeb66bfc27cc7d5b48c8e3d4a14eeaf",
+      "sha256": "ef02fbf150c91e4d2b9340451eaf98eff83454e926a2c1bb33303e1de9ebb1de",
+      "bytes": 1153836,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_cloud_intent_design.v1.json": {
+      "git_blob": "511b3ed4a4d101890fd04cc218afaf895a5d3b7a",
+      "sha256": "1100e3aa84ad9b61e8cb4609694324c181b011a48e24e87c224d221595315396",
+      "bytes": 6612,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_cloud_semantics.v1.json": {
+      "git_blob": "3d9fa337b687a3e75436bfefe495ee1f0f4f3fef",
+      "sha256": "388aab5176f21ef7bd7d7b98d67ba2bc92e84a51978b420d8a372914a81ec6fe",
+      "bytes": 19655,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_snow_intent_design.v1.json": {
+      "git_blob": "730572e2f79108011f9ab954912bdbfd790a0c80",
+      "sha256": "daf28ba0c008291dca87bb6079e9b1ae369f79c5ee4bdd8100e6449ffc78f6ce",
+      "bytes": 3351,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_snow_semantics.v1.json": {
+      "git_blob": "9058a8c51af9905aae3f47a5d1ad7cd3b00bb859",
+      "sha256": "eede224a4dd51a517443b060b6660b08574d41fb5b42981cc86c51756337018e",
+      "bytes": 8305,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_temperature_intent_design.v1.json": {
+      "git_blob": "34ace56e20b001ec3fedd85459f60ee65b9bf383",
+      "sha256": "3f51a8992af412ea307957038bdfb197f22d12b91e3fa3f0e439ef6df75423b1",
+      "bytes": 3328,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_temperature_semantics.v1.json": {
+      "git_blob": "f9c8c7aaa29ae5f88a74d23777101a36292f3546",
+      "sha256": "13b1c4c8100d6fdea1f9d4d86c93d65729ed3b5b21797c9321c8dbb971b750fa",
+      "bytes": 7918,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_uv_intent_design.v1.json": {
+      "git_blob": "bcfcf17a829629e99a6a15bff33ef91f044f8429",
+      "sha256": "19ed29d12cbb9b406930ad55d08b4b36fc359e3d90f950a4f9d5dc2c151db73d",
+      "bytes": 3668,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_uv_semantics.v1.json": {
+      "git_blob": "feaed52f1400efb58542ac8440126b9e831a4fcc",
+      "sha256": "77aae19f4500aae87d4c99fc53c94464fe926a3d497cd788c0f26c75baaf9a71",
+      "bytes": 6372,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_visibility_intent_design.v1.json": {
+      "git_blob": "6ba164694199d341ab0df29d09714c4f5da5a42c",
+      "sha256": "4c76718665d311f6f75cd8e34df2da800afc8344415f64aac0a72170ae30be02",
+      "bytes": 3089,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_visibility_semantics.v1.json": {
+      "git_blob": "320443e11f12ae6804b1635fa8100fe251395796",
+      "sha256": "2c63fdd2d6d5f4424a30f11322d5116a6b8b14c6408f023eb5a078f09f0a84d5",
+      "bytes": 4965,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p2_wind_semantics.v1.json": {
+      "git_blob": "ea268f7422cb44b3e77f82ad2e4bca6a8932b6ce",
+      "sha256": "94fee3cf9c403f5b9970476770a3c035eac61b081bbd411adec3352383f87139",
+      "bytes": 8644,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_hail_intent_design.v1.json": {
+      "git_blob": "de76b7656b025b286f04d2de1949ae72d87f4ea5",
+      "sha256": "c87217e5dbfac6b1b026b2b98ffd139d0b684d49374ea434ce7e3a7e46d39b1a",
+      "bytes": 3235,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_hail_inventory.v1.json": {
+      "git_blob": "a58234631a2b3c7ec672bcc53a10c650682ce502",
+      "sha256": "f7e5df85cfc2326d574f09ff1e2da5e4fcc3d22d6402021da3a3954ca83e1a18",
+      "bytes": 4154,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_hail_semantics.v1.json": {
+      "git_blob": "d61343b4e6a8a33d775eba56efc18d4abace410c",
+      "sha256": "596a9e59b12698704db2475055c52b9590f28213a605b3ab4d6636f8cd7ecb19",
+      "bytes": 5506,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_lightning_intent_design.v1.json": {
+      "git_blob": "e8342a816e3c067d74d401a7c0a77dca3001d520",
+      "sha256": "d08692df685a5364bc85967f3925cd59d7037fba69c1c3c57810f768a72e81ec",
+      "bytes": 8063,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_lightning_semantics.v1.json": {
+      "git_blob": "e6a0793b6dd75dd4d0411fe7e28dee176348c262",
+      "sha256": "32a81d87315b0dc9db43c85a3c0f4d6ede63b4beb6bb88a1e4bbc2385a1fd2ec",
+      "bytes": 8177,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_supercell_intent_design.v1.json": {
+      "git_blob": "1b82881b41657794e07e9b5acde6c95119b28cf8",
+      "sha256": "06dbdc9f1fdbaa0a2db0066c4bf4ef08e9f8f7679794441afddc57b27f65427f",
+      "bytes": 4469,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_supercell_inventory.v1.json": {
+      "git_blob": "5536e7fabe5510b1b89de653a5c6bd95cdd7d3f6",
+      "sha256": "2ca136758cbdd609ef3d37c4435cc6c310ea900cace3e95a794a415034e309bd",
+      "bytes": 5991,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_supercell_semantics.v1.json": {
+      "git_blob": "7c123a5d18cdad4d4b7bcab8b5f75acf8e152eb2",
+      "sha256": "7b93e47b89b639f6efd805e6f34789557d13005c532d140d26c30688b7bc2e4d",
+      "bytes": 7157,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_thunder_intent_design.v1.json": {
+      "git_blob": "0bf07ea414a3437980b23e013c084616d261bb1b",
+      "sha256": "666daa501c110c0e33e9a59f9566c9edd6adf8026a4c46fcc0ed0f1e079f04fc",
+      "bytes": 3699,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_thunder_semantics.v1.json": {
+      "git_blob": "fe7ff0c1c7d6abe7dbfd00e7c0dae9498541bc0c",
+      "sha256": "a94885ac90391451e0760c7ce336fb3a57cdb2d7018ae42d6b9ae8e46f761ce2",
+      "bytes": 5179,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_tornado_intent_design.v1.json": {
+      "git_blob": "6629598427b2323f5f67a6588cd8bb6bae8128b6",
+      "sha256": "d6b7b830041504e61047d153ea28d5e16d20ed3c5d1f89bd845711a0c09deacc",
+      "bytes": 3164,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_tornado_inventory.v1.json": {
+      "git_blob": "140e82fc7651f245ff1ff0f573ac9490090e720d",
+      "sha256": "194f7f0596f465a1fb006c9fbe91c2906fe7997fe694dbc1eb9e3544cc285b6b",
+      "bytes": 4505,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_tornado_semantics.v1.json": {
+      "git_blob": "16069d48f175fe68522e1823fc109a628744aeb0",
+      "sha256": "7e6e3ef01364ce0c5c9e84488bc23daa25ee5fb8bb122f43989e1ce6ec8f2cd4",
+      "bytes": 5939,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_warn_intent_design.v1.json": {
+      "git_blob": "38e2a2cc38f563e7e3ab381c06327c5f27b361f0",
+      "sha256": "22fc72f8d7ee90c37b46293c54c85c37ac366a78e0ae1d50409d9353fefd9fb1",
+      "bytes": 4717,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_warn_semantics.v1.json": {
+      "git_blob": "97f948f55e2ad6981301e1aa86fde377322b39c5",
+      "sha256": "edbc29c94eaf313f03b13f97113372d0461dea68e931f5f860781ad4a6b27a4a",
+      "bytes": 6395,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_windhaz_intent_design.v1.json": {
+      "git_blob": "6b8fab2a59ccd1cd52e88288196e12c08c0e7075",
+      "sha256": "bef24d3313899f8d7218069886deaf45b4091f5c7e53b7fc01773f8f1733258d",
+      "bytes": 4623,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_windhaz_inventory.v1.json": {
+      "git_blob": "10da39daf68c6659531ee8f0b6e87b87be940543",
+      "sha256": "6930b6ee1152f4c84f0cf9d1463580672f917773512dc6918d09ebb6a573d019",
+      "bytes": 5689,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p3_windhaz_semantics.v1.json": {
+      "git_blob": "cbb4a3199c83d4d3cc0cbd4c994c69adeb30f187",
+      "sha256": "7acb32a96ec50ccbe25a6de7b7a2bc1e5d58cf902c360772b4c9c4a86f0b38c7",
+      "bytes": 4552,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_flood_intent_design.v1.json": {
+      "git_blob": "0720f605dbcdce23b624491bd6f32418dcdc5d9a",
+      "sha256": "b21257015db3c49a7e630d28d6e60fbd17619c4d067b282ce6c6d752e2a9c026",
+      "bytes": 5875,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_flood_inventory.v1.json": {
+      "git_blob": "a4f2d118dd91f28ff20801a432e04e8254a3d847",
+      "sha256": "1d94614e129e98d123d80c47ce790ceafbc6637187f9e9bcf06ecf971e47d78b",
+      "bytes": 6323,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_flood_semantics.v1.json": {
+      "git_blob": "9739e3c39e51d44b76a45fda908bf27b8eab6f65",
+      "sha256": "0cfa6bf75d1ad272098c5173bd795466ebd4d904563481a171485613a6ca8041",
+      "bytes": 8869,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_quake_intent_design.v1.json": {
+      "git_blob": "af391c0919c81b220645c02e0cae4002b6500a7b",
+      "sha256": "ab83693345aaf4c4b2c92a6dba3aafa9c7060aa2eac95e1f8fb163ab684b53f8",
+      "bytes": 6681,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_quake_inventory.v1.json": {
+      "git_blob": "5bd5e92832d53c5d505c451eb083909ccaecbec6",
+      "sha256": "e39e79ef23d5e8ee838abb49a010e6e6a9b2ae368efd57e247c20fcfd6b772d1",
+      "bytes": 15423,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_quake_semantics.v1.json": {
+      "git_blob": "2ecfc6fff9d14d580e230a0419ed6e94c826ebb3",
+      "sha256": "efc1d4ad59cd23c1535120704252fe11e247765e704ef0ab3f3a35cebbe5973d",
+      "bytes": 11545,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_tropical_intent_design.v1.json": {
+      "git_blob": "6a48823729d54de284640ae09895d0d3d6e832db",
+      "sha256": "555b386fe6003bba977031a9a0d2395068fb08276a35b1ba2f095dafd806dfca",
+      "bytes": 7372,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_tropical_inventory.v1.json": {
+      "git_blob": "35e4ecff9100802045f480ba7767629d0d7a7779",
+      "sha256": "61a0dc476a53832ff6bd04ef1d24265654e44c92d793f72360f6f5cf811a1082",
+      "bytes": 5656,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_tropical_semantics.v1.json": {
+      "git_blob": "6f70d0dcd96739290119494b6c8c7e176fdb37ee",
+      "sha256": "0fea2bd1f8074567129cc2593fde904eb223aec382e6dd243e8cda05581733c9",
+      "bytes": 7922,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_tsunami_intent_design.v1.json": {
+      "git_blob": "cf106ea535d04c424e27c17408085811639ab4c1",
+      "sha256": "9b590024f1c92c875da81056a851cd33ecf637ddf1546829db3441b6ffba9046",
+      "bytes": 9398,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_tsunami_inventory.v1.json": {
+      "git_blob": "b697e88f2f6e8fb1cbda2f2e8ada55c38fc4ba8b",
+      "sha256": "9c4511d0e94f4a38272c8f9ed0b71f2833eda638e463afaa445c8fdc692ebbc7",
+      "bytes": 8375,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_tsunami_semantics.v1.json": {
+      "git_blob": "bcb966120b7bbf95590754da3c24641e218f57e5",
+      "sha256": "ad3f21963679b878c115c861625e3e5aeedc8601f8f5939fb55b0cb2555c358d",
+      "bytes": 9755,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p4_volcano_intent_design.v1.json": {
+      "git_blob": "8ce29a12f64db51969898d014fc728345154473f",
+      "sha256": "297ccd456f8bb63bd2b0ce4df7801fbc0a9b6b438c63f4c69b7c5473f6188b47",
+      "bytes": 2474,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_aviation_intent_design.v1.json": {
+      "git_blob": "0002b0ea00b7e8a6cb2154e2cdd44fe360052f9a",
+      "sha256": "b0c15aa304f33d4085a957dc4fabe8d4f6ca6c3855d5cf32c809db67494ed04c",
+      "bytes": 1926,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_aviation_inventory.v1.json": {
+      "git_blob": "44f00bfaecaa581a95e517c5f0af334c359af2e4",
+      "sha256": "368d4cc462e9c7bc67e01d1a51f07b04fdafe3bf02cccaef88b95effc030cc74",
+      "bytes": 1892,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_aviation_semantics.v1.json": {
+      "git_blob": "6318e66fb8e3d070fc36aab4041b1a40b72c49fd",
+      "sha256": "153c5ed3a0f5b65a334372d9a1b3f62187fdbaedd0a3be8f478e85113dea0dbe",
+      "bytes": 1548,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_bio_intent_design.v1.json": {
+      "git_blob": "534931889894c448b27f556c44000526c93fe7e9",
+      "sha256": "7b1d64602b73a90c5b46d187209d5243aecdefbcaeec6cfa00e3b2a6d4edaf50",
+      "bytes": 4349,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_bio_inventory.v1.json": {
+      "git_blob": "668a3e0b1e84a1e20484844407d62740011bc847",
+      "sha256": "f391ab5d30d4ce469961eade9324c84313c901db9a9d41d94e9b4f444466673d",
+      "bytes": 26738,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_bio_semantics.v1.json": {
+      "git_blob": "fce5b053dc78302ed6ca6fc0702d09121fcf067e",
+      "sha256": "60e0f82cd9d90a5bd5ae1c8f1f3e7cae0afbe0d0de8360a7335571a0868867e0",
+      "bytes": 4719,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_civil_intent_design.v1.json": {
+      "git_blob": "569d55130f2827dc93dcb0d34e15c0ae611e1e08",
+      "sha256": "f85e1d540ab358dd2b729c44753caea773b48c7febca9adceec4014d351e33aa",
+      "bytes": 1758,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_civil_inventory.v1.json": {
+      "git_blob": "1ceec5f874068fbe50a96c302db0df2ba31e755a",
+      "sha256": "06d9b64102d69e9cb7b9b24ad5122818546b0b9ea72bae63408f098f7d3e50e1",
+      "bytes": 2462,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_civil_semantics.v1.json": {
+      "git_blob": "887f24b3563239d344da31f89443a27cbafb4e68",
+      "sha256": "b3afda0575b110e18dec536a947ec4ae75b02c1cba42cf64ed5a0174d67d933a",
+      "bytes": 2203,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_pollen_intent_design.v1.json": {
+      "git_blob": "8e33579f98a06e6ea7fb3266ec141d60b75b77d0",
+      "sha256": "d2d47eb671b70866da6331eac2c345c06b825eee0a96a7f1ac7d90d5228df2be",
+      "bytes": 1592,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_space_intent_design.v1.json": {
+      "git_blob": "d0c30ef8f0724d4ff3bfb15d8faaec1e09309790",
+      "sha256": "46de25b49b8f20784f7a09363d496ecd87302a7079460361f3feea348eb6a895",
+      "bytes": 3723,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_space_inventory.v1.json": {
+      "git_blob": "9930d1302c340a85b0b626aa7076796881ee6f1f",
+      "sha256": "5a3f05764004670de0828b36bc0b4d8b3a9ab99e0ff0f13d3e9a9975d13817ef",
+      "bytes": 2183,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p5_space_semantics.v1.json": {
+      "git_blob": "94af211fe6ad404e06fd9d63123185699a5f305e",
+      "sha256": "400382be678b22306be84222ae86378ed830ef9301696f5956a9e35f01d7d764",
+      "bytes": 3071,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p6_010_island_classification.v1.json": {
+      "git_blob": "c87f7c174fb4929bfa7e8f3a80b7839307fb1dc1",
+      "sha256": "542f734cea101f5ccd359baca389e536e475886d4726ac0d82b258861e5a2124",
+      "bytes": 244255,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p6_010_island_inventory.v1.json": {
+      "git_blob": "733514c4ff3acca5725f29ff15d83735671ddf4d",
+      "sha256": "5ce474ec8f80e50b5bfc957b8d87383d3fcf1b87076903d0ddd546c2fcbaad40",
+      "bytes": 189874,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p6_020_provider_utility.v1.json": {
+      "git_blob": "2e17d60f3518bdb69932aa0e40db5c48d248c6e1",
+      "sha256": "621b54df4695d7e733ff465a8bb2264eb6a127385dc3e9b842357d16323ac1f1",
+      "bytes": 128876,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/p6_030_orphan_graph.v1.json": {
+      "git_blob": "4e9d9b21ce9ed43e9a84657fcf0727642a48678a",
+      "sha256": "1c30b9fd0133b12b0453179ee05f2d285f6f9d0a9d6ab4211bc30c75a85bed73",
+      "bytes": 290141,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "docs/private_evidence_index.public.json": {
+      "git_blob": "1aeaced4def147795130cf215aae88160bd3b80a",
+      "sha256": "edc86a1d31294b259f6fb433137869040af76a861fa22c9df387db437d7edef1",
+      "bytes": 5687,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "hacs.json": {
+      "git_blob": "9a95e614fba3c9a9b90a7608e6a394a869282ab1",
+      "sha256": "4fa1306e87cefae2d0e6665a98cb7f04e9e2f5af35026345129490e287326a2f",
+      "bytes": 62,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "scripts/validate_without_actions.py": {
+      "git_blob": "8223598c1dc0aae317d4ad1c0fc5ed7216059be1",
+      "sha256": "4a7c4d1277fc0f93afee72744efd02eb0f2fd1139afc4a2064cf4c276418003f",
+      "bytes": 8694,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "scripts/verify_m2_structure.py": {
+      "git_blob": "d8162cbf7353ea20cd61dfc55123ce485965fbb1",
+      "sha256": "586af4211006e02354a64230eced38945ef4a0334d98e7e0d3dfce3e6637f85e",
+      "bytes": 99982,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1500@0@RATE.h5": {
+      "git_blob": "0d27b874bfbedd5ec59972c7b3eaf45fbeb67b7d",
+      "sha256": "485ef246554bb413016dc61f3db8240a62dc78625760a9aa7fb8f7f1cba0ee15",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "931ba88505e351b62920739b046ef419e5ad633b78fb5d4d19b8a6511c0cf9c9",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1500@0@RATE.tiff": {
+      "git_blob": "bf332ebbe7ab4d0f6adafb6ca698c0723b02f8f5",
+      "sha256": "e367ae497cfbce6b903ec088cb0c53be40cbe16de64c0c41e0092971cd97d107",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "78232238b57c1d80e6a102852f66258a48e871b7c224fa6738da7188559338f5",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1600@0@RATE.h5": {
+      "git_blob": "d4b3bad7adc69b1324d8b78c218695f1e983583e",
+      "sha256": "7b1cc444290eeef07241b290f3a1db11b1a08a333dcdd45299fd482721f33556",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "404b562fabe169ce25a208268dff7f9c5ddda6d4d639795fd0045b84ee0fd5e0",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1600@0@RATE.tiff": {
+      "git_blob": "281ee05414ab0c299ef264ff41a330d85401e3e9",
+      "sha256": "735d8d03bfb2770fd4b484e22de6de84fe6a3dbd0fcff3a2fb582a0752991a26",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "279877a6c19284e207b5897d2217bd12ce7eaf2df2cd832dd6510da1a18990b7",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1700@0@RATE.h5": {
+      "git_blob": "6273d15ecfe32d8665a06e1d7c6d076227994434",
+      "sha256": "d520aede00745517805ef913ea4d9b358e3b4745808d501f056856ed6cc26a7c",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "b740d45fd1124a42699a757580d6aa127556db9010e93d2966bf066dbdf9ee2c",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1700@0@RATE.tiff": {
+      "git_blob": "0f1b60aa2271d605c024e14674e7c58144e4a0f4",
+      "sha256": "1cbac979f0284084fde98b0dc517b5a3295ae766da2f686bc49f6f40f6b6b2fd",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "6b61f4c30c90ad44f72a7835b6f09d208215520b6b21aa61ae553ee19221f6d4",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1800@0@RATE.h5": {
+      "git_blob": "83d5d87a96c28d4f585a7a4698b7cd47dc1a9ea2",
+      "sha256": "97b9994ef171a7d1462477bc2750ff4e8eac4b61209d21af2c521f4b9cddb88c",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "cacb93e2d94703551e3530eb7772f88dbcd9bb159701b440d67061564c7e5186",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1800@0@RATE.tiff": {
+      "git_blob": "d8af47ac813ecdf164a129d5575b9ce26d4b7905",
+      "sha256": "8e2fdbe32ec88557e347de421262d223418e2ea7a274a79072f5667f58794e4c",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "bb1a3a74b87b56bd09c11fb28f3c82e8bd0e422bd923d41005a4dc31d8c21c9a",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1900@0@RATE.h5": {
+      "git_blob": "908d504684f679375bcb54143994415b0c0ff0fe",
+      "sha256": "1181a306a4e3c045b6edd23c3c4dfb17535c5fca2da361b6f26e4b787641cd17",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "88be1918d12ce1eb57d243cdd983a500d1cbe4e0a206f5915dcc0de0757e5fb3",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1900@0@RATE.tiff": {
+      "git_blob": "525a877109e9af1ecc16c9872bd7746f9af2db17",
+      "sha256": "84f671d142643562e615ef0f8c4b2830773fadc750a2460fe75e35f998573633",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "a1111d1005594b34a501caf12c9958aa8b6ac7afdfd39f48a49624cf9646c8ac",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1930@0@RATE.h5": {
+      "git_blob": "689f3d0da30e9df9ac696120557ec3f8979b9c0f",
+      "sha256": "8c7b71396295e5bfc16d9953f3329325125a2feeba08996d336cb1bd9cc277fe",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "bfae9046c0fc7f90fdae5793bfb499a8a392c3add882e7fc778da1fc79f5234a",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T1930@0@RATE.tiff": {
+      "git_blob": "06ee882a4938202c46326f18eb3bc193da930afa",
+      "sha256": "59151b8a270b3930830d1d2a455c1743c93212ade3b3a6ca7a71c6f557645574",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "f81ad8b3c530e6cfae9caf93001b653b7df9ce8940551d1cb72a9d4dbc9845ab",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2000@0@RATE.h5": {
+      "git_blob": "bec9f0f945edc6a840590fb15b34ccddf25aab97",
+      "sha256": "0422915ea5ee74e1681adbbcd4c3bf486cf6188d182b803dbe6838ddbbb040f5",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "9a534d1e616542949d5513b8e5103920008d28e45158bc44cb2e61dbad409cdc",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2000@0@RATE.tiff": {
+      "git_blob": "918296cc3478a3312f6f1f50676c97c97a2a6120",
+      "sha256": "053a26aa7cc91b92fe2ba303adbfdf5c130644c82090441de8f0cbce0d4a9b2c",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "695667808109761a5c55fa2a3f3263f626f994ec2ceb42adc3427b11c2e8589a",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2030@0@RATE.h5": {
+      "git_blob": "a7385441b403ac4927e9bec2a3e67ee81e4beb2f",
+      "sha256": "cfbc06e35a1a638e2362b4ff1cc2707309f474ed8ef38e387a0551b4ce554d17",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "8f026878bdfe9fbbf7f7f9c05d767fe0bd19b71e4f57b51804b1af1e5f3536eb",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2030@0@RATE.tiff": {
+      "git_blob": "6510d43ebad7878bf7be2d6678e90eec22367a79",
+      "sha256": "d347b5f48c817047281fb2f16027f27352ec8dd40ce651d174153dc486051953",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "95b48d88ed0db5b680262256126d8d63e19fe337635cbe6ee5221b42fe2c1496",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2100@0@RATE.h5": {
+      "git_blob": "27e09074ce8a8a5c497e570cf4ef1c0e48cbfd50",
+      "sha256": "8f1487990846485e2d8f783bacc725973aa665c940b7aced8e43fdc5ff118fe7",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "44bbfca4557a897a60f6338b82cc0badf7a65e476ecfe8fc9a6e76df4fe1a621",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2100@0@RATE.tiff": {
+      "git_blob": "6137b6b5d7a4edabd7dc6427ff404fb38fae5c76",
+      "sha256": "4e9d9d69306dd98f0563bd20f17d162f372edc2ba41ead888f8e0f953281a614",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "8888d139f1ff392ae76d3d3fd2bfaf57c2962490bb364735a69b53ac0ba3bb25",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2130@0@RATE.h5": {
+      "git_blob": "fc43deb5c519990add5a10c6228c1254be773910",
+      "sha256": "cfebae7991ed7f6d0fc628fb7e6e0d19ef3501e63dc5615b1545befb8bd87851",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "8c8b9ad40ae6e5979b986404d373e5fc9ba4ccfed75297dc80c79a3c53b9bb36",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2130@0@RATE.tiff": {
+      "git_blob": "d12875ddced6e02422ddaf909abeb4ed62d82f6e",
+      "sha256": "9a57dabc0949358c6c9804d53575ddd7f9471726529ac2c238a3f85e5993d6df",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "a1d42b129b22427fe071427b7f8da39ff34f6f0caf2c7a3e6daabb65d32ce578",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2200@0@RATE.h5": {
+      "git_blob": "d32e795902381cf30def5754911ed8099c0278c0",
+      "sha256": "08ed6ac72136f1fd23abb8fe395d6597838fa8f00cb25c79e0e7cf762c781195",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "86b46eb6830b26f2c5513ce7ff9c3e7d227516985da0440703b882391f2dbeb0",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2200@0@RATE.tiff": {
+      "git_blob": "47e90e81f491d1aabc0c1615b5ffba9668a6abaa",
+      "sha256": "4ee9138c7a3444bb13160fa2de10d5f6ab0205bb0048a2155f7d66bb5014daed",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "594ee76d0f3d9f28a76a99f5745f3fde0154454f76c910785a8f6a29a2742259",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2300@0@RATE.h5": {
+      "git_blob": "ba8c250f19224eda770872341d5fc004e9f18ef4",
+      "sha256": "d71e5636b6d022d8672fcf3ad1753447a426c16ed9690fc4a49c076200dfbe4f",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "16e9effa7dbcb233628fb35f43f90d8359c830996bf5cae53fe7fd56b975c3eb",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/OPERA@20261025T2300@0@RATE.tiff": {
+      "git_blob": "c2612e28a9d7289bff3664df6fddc61ead7f010c",
+      "sha256": "f0d206ba87e5b7d298d507d6d801cdd6724094bc7deba564b1126838a81bc277",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "633713f351ec65cedfa82ba979c5a489f012f16f25c98a7007f4d1bc0ad783de",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-25/manifest-sturm-20261025.json": {
+      "git_blob": "55f78be857444d51352e70f03d8bb36bf5d20a64",
+      "sha256": "fe62df3ab917ec5c834e3b7bd861cc917d559a5f42dd4cd47c16704534bf5e5c",
+      "bytes": 15293,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0600@0@RATE.h5": {
+      "git_blob": "84cb68efc185d457e6abc76b4be41510d2853a6b",
+      "sha256": "ea57978ad13d85577dd2e2c49521ed3987513a0a192955965d5e6e983325269e",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "da6bb9d0726106c5310db12f97a38bf004e116f28c766d290c3ab2ce71b81e65",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0600@0@RATE.tiff": {
+      "git_blob": "a26d56bbce5607696b67254916fec502d032bd11",
+      "sha256": "a9a60bd98ac3c959b886ae40a91d80568d5a9d0c4365ae7e1d42ba6361c8ad4a",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "ffd816bb08f31373a8828d4365c8a9be85fdd115c2a71e6a51dd22caddc32675",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0615@0@RATE.h5": {
+      "git_blob": "9595c3e8c3c9d97bfc9a4bf44a72cad4aad51dc8",
+      "sha256": "a9a4867639d889bb7149af9d7344ecfccb14edef2cca8aaffd2662b218ea88cc",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "21a226083854904fbb89a952da35d7cd6063d03ce0c714df9da658bb1026176b",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0615@0@RATE.tiff": {
+      "git_blob": "3752fe8348cdfc17593443fa09961b61f6e7fe87",
+      "sha256": "ef58677cdd8863d822418fb41e7953a15cfe6617a75c53b3db965f6a078f7f9c",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "a694905db48186941102366509a198ace267d68bd86fd10fca5fbe57ffb82585",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0630@0@RATE.h5": {
+      "git_blob": "2a86c8046055aef22ddb3bb8d25724ab5d7a61cd",
+      "sha256": "5802dc014baec2ffe5b7852d777c307e41e16b030e5562f4ccfb4869fb37324f",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "2b12f5af18a78f6796a38d8ea31f1118ea45e08f11b9ea9fcff6afc354430efe",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0630@0@RATE.tiff": {
+      "git_blob": "f0129956a4db1402c5d1e2cec122634592f92a34",
+      "sha256": "05d3963e44be721bf43f16b3184f9759f041a4071739da6bc432a0e0c8ae5005",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "ae9b8c9f655b1b7afcb907a3a0ab87a2734ef20b8fed4d6c65a1ff9db2bcba68",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0645@0@RATE.h5": {
+      "git_blob": "2b4a6f4544406970bfc1e24cf2ab95deef3c775e",
+      "sha256": "c1d96cf14cabc2a6e5bdf983a5a85459fb0ca81eedfef400f9796058b3206a04",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "10247027b690c96fb59f7290a72ec5ba7f4b8864359d923bdcf5005e08162ae9",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0645@0@RATE.tiff": {
+      "git_blob": "ba4269ae582a202e2f6476bd5d709e498a124ed8",
+      "sha256": "506d134ab6ca7b8f6a010611e71e36b6538ec723a74c0246c112e2642a9d897a",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "68fd00cacdb890f2983290b4fd517c43e1440421e9f67ec6adb350ec9da7818f",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0700@0@RATE.h5": {
+      "git_blob": "49d259e2320d8ba552015b5246130788048591ff",
+      "sha256": "44658c7f79b38b0aaf426142dc35931561525abe311fc2c5adb144f1c43bec95",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "5664f59b71cd43faf7c6ba38ba55b4905591bb5ea341d495393cccf87a1a9ae7",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0700@0@RATE.tiff": {
+      "git_blob": "08ff7bd3fd8d9702af9721ea7fd83895184de075",
+      "sha256": "a52cd10e55ee8cf8f44f94bc37f00d5c10612b8c4572da44535de3c0cbbd4022",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "cc0b29ef8e5b6c254d5a0ab15ff8286cc75de4755f08eb912c5773bb4365caa4",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0715@0@RATE.h5": {
+      "git_blob": "a3d2446ccb30eafca09f312313ed418d9f9f1413",
+      "sha256": "5b73f0d23b0e3cd7d4573b3ccad7e28dfc2d14e9102e8e47984db379b31f2411",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "28b60991b913ed6374412318b570173f33d339cf3a95f2bd187891ef50610c33",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0715@0@RATE.tiff": {
+      "git_blob": "d144655f1e62e6e137903ce670cc7300605240d2",
+      "sha256": "33ee6dcda2a218c6cba7b01ff9c2e728e33533cb31960dd16767101a2f7dab8b",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "0d1ffdacf8271d349bc4b868f18167f67e1233b74d6c68bfd82741e54096bdae",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0730@0@RATE.h5": {
+      "git_blob": "b70ef710dbb7db28b876d4050676577f05197672",
+      "sha256": "6056eae6e9484a72eec3532f156f12af213617e8a7b295bbf675da28772fc460",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "1d81f20d0eb789886478695ecc63cef27aae37a7b6d3dbdf77e776bc329997c2",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/2026-10-26/OPERA@20261026T0730@0@RATE.tiff": {
+      "git_blob": "3ce4cbcb3c0e783a6aa8db8abec123bc22aee988",
+      "sha256": "ec32a37b1036a98e9b26a6de4b633cda180955af9a244b9d3f094fd2c0232052",
+      "bytes": 132,
+      "lf_text": true,
+      "lfs_oid": "e58be27c0e74f39557965a6b9e0f0c27608e2493adf421a52b8633379ca3e0eb",
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/README.md": {
+      "git_blob": "7f07c746054207b66afa971ab05f396b2386a538",
+      "sha256": "0ceb850550e673ff72452dc845b6dc7304f4c77575ff596ae2cdf77f7909956a",
+      "bytes": 1104,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/fixtures/opera/manifest.json": {
+      "git_blob": "113921ea71c7eed9f8e87729a0415a4513ea1a6a",
+      "sha256": "a0d16c5a75305345005a7f359bed1c58e274af1d301ab622cef2b97b3b18b42d",
+      "bytes": 2665,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/opera_science_ci.py": {
+      "git_blob": "4d44ab06eb30dca65a4726fdf0fcd1da1143d5c6",
+      "sha256": "846a2899e994e8992ebe958bebd642470c1b036f1f20fb2c017c2cf7eb186399",
+      "bytes": 7295,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_consumer_routing_policy.py": {
+      "git_blob": "a0cd48d20cc2fd86776acb8769dbee9a17e4bf18",
+      "sha256": "85eeb83b487f11ead93c6931d9768c5a99b3839a4277109ff80bfec6d2f7a5c8",
+      "bytes": 12101,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_coverage_semantics.py": {
+      "git_blob": "d7cb72462a386e011cfe3a791561cbf44af67096",
+      "sha256": "64d5f87be2a3d21303456919416bc1216b91441237499794303ccdbc98f6bc07",
+      "bytes": 6941,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_diagnostic_semantics_contract.py": {
+      "git_blob": "5a46f436333a0664a4d5573860ea7f9cd7167e2e",
+      "sha256": "a213707b4ba0b8b487101c3e510933ccb93aa00db85352b7aa0960fcc6522427",
+      "bytes": 5414,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_eccc_visibility_availability_semantics.py": {
+      "git_blob": "220d2a2ae90614005f24fd0a23f0c43ba022be08",
+      "sha256": "5702d8d03317caad0fc8d66bec945c7dc88c0868a2602eda4e90108636601928",
+      "bytes": 2677,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_git_export_frontend.cjs": {
+      "git_blob": "03af12c9143aed52bb67eb4f954ff0376bc39e4c",
+      "sha256": "af9b1e6789e01afbc6d9b2d5b18c33d2e553f6b154c23ffba309b17fb792bd7d",
+      "bytes": 5633,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_log_git_default_targets.py": {
+      "git_blob": "f85209faa6bea7d7b058572253e48667fb3d458f",
+      "sha256": "c716e0e620ac87b8ede0472750198cd169bfa9181adff7dcfc69a6447a10b370",
+      "bytes": 13473,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_moon_distance.py": {
+      "git_blob": "7534cdc1f6fb84b703b2bca64b0bca2623c65921",
+      "sha256": "11131e8c9281e6a8dea56186cee2d14e9c9c6c5a43b5d29def11316f7b9333ce",
+      "bytes": 1476,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_moon_engine.py": {
+      "git_blob": "d092655e12a16d77a63ac79d142b57b3410950b1",
+      "sha256": "1d746683aff604125bb68d484d3ba0bc5b465b9e0a157c2a3703fcfb38f8fe3b",
+      "bytes": 6488,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_moon_websocket.py": {
+      "git_blob": "d9a1659974fd8a490ef14b1b9c2be3d7514dc1e9",
+      "sha256": "4da37abec911e3d7c8d9793cdc832c8286987498b193cb12cc51283c295834c6",
+      "bytes": 5137,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_observation_semantics.py": {
+      "git_blob": "813875510d5a08157430803dae4b8dfd141d77ce",
+      "sha256": "74053181d9a512d4a7a9d4a605dccecba327ba3929b046eba13ccd5c5a3d606d",
+      "bytes": 4101,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_opera_defaults.py": {
+      "git_blob": "71a6472b7e9829979213e9bd7132165bc933a06b",
+      "sha256": "7b7b9d65a3ee42c88ddd6247c6da83808a3139fcd4f5007f6f9c495a21930a0a",
+      "bytes": 2160,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_opera_public_contract_reference.py": {
+      "git_blob": "ae42fde3cedfcfce61896e888b4aa1bacb5d566e",
+      "sha256": "1f3c84479d936ea2487d475fad5101a76a3fa32138e37e03bdcfdd057801a53f",
+      "bytes": 7449,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_cloud_implementation.py": {
+      "git_blob": "4cf8f9a21d42534a4d4e4d618a42c032343d3fe7",
+      "sha256": "14eb5b59bef102b76d6f582dbf54a913471bbeb5fcf3211bf1446e41450e29c3",
+      "bytes": 8118,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_cloud_intent_design.py": {
+      "git_blob": "d2a1417b887e88faf27ee8e9cd15e13d77a03566",
+      "sha256": "5a2e9f464fdc438a066691b46b712e5e14a0e3dbb5217887845e1c985d58e30f",
+      "bytes": 3098,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_cloud_semantics.py": {
+      "git_blob": "5f8ce5474445b2d589efd7cf2c653a88c786e36a",
+      "sha256": "2b1e76ada47273f830dc08e2929c2318adac6d64c6a55dae6ba6a5a9fe4ff5a2",
+      "bytes": 4079,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_snow_implementation.py": {
+      "git_blob": "720db66bbe95a075ddbb7203c21d1ffecba36951",
+      "sha256": "05846b90d2c3cb9ec285119bb44d7e511dbd0f30190a136673b525251fabe6e7",
+      "bytes": 7551,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_snow_intent_design.py": {
+      "git_blob": "604a3c4666a969fc3323f501aae82195c74a3991",
+      "sha256": "cb5408358ec906087936c738b367d1dcc125a378ac0298b4d81d790ea9097ca7",
+      "bytes": 2730,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_snow_semantics.py": {
+      "git_blob": "ac28dad770f6ec22a068266b4134536846682863",
+      "sha256": "ea1c434ffcdf6eb8350b2160b0899afdae7499b38e7717ac5d9af2eb21118419",
+      "bytes": 3978,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_temperature_implementation.py": {
+      "git_blob": "081270c490fdbf09469d3cd5c2ba106166a7e839",
+      "sha256": "fd8bb926553e1ce6bf519520b70906910fb39addcda4103b29e21400905abd44",
+      "bytes": 6217,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_temperature_intent_design.py": {
+      "git_blob": "b81a5e8305b4b51fc28ef37e5aedddf077c1f909",
+      "sha256": "4565e62cb5738661abf9edbf1ecfe06b03b80792eb1f44d643e4d45c33655159",
+      "bytes": 2276,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_temperature_semantics.py": {
+      "git_blob": "4cdb9d5e25f335050857db7f4724399f781f772b",
+      "sha256": "88ced2bf0154258c4cf0422953adc1d2c3a78df1b1ae1b454b7a782a7a2c6d4c",
+      "bytes": 3343,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_uv_implementation.py": {
+      "git_blob": "6562b458db43f398b93a137c14ce09f036d5ed83",
+      "sha256": "7bb77b751e1e6c1bd754f5f005af12719dee6a1ec3d9c5f65d05956e442bc79c",
+      "bytes": 8614,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_uv_intent_design.py": {
+      "git_blob": "d9c81fd2e4070e5016cf14536b163df3d00ab2c3",
+      "sha256": "d52c64fa5a7504508445de07f56714246464645519f78cb5e18b7769c52d8a95",
+      "bytes": 3661,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_uv_semantics.py": {
+      "git_blob": "07ee7fe2fedf278c8589137dd93f6cb0928c6c23",
+      "sha256": "12b5c29af88d214b70757caadb482439931de677d3fa5f0c4001c87af246c8a8",
+      "bytes": 3511,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_visibility_implementation.py": {
+      "git_blob": "a1937a7a9e46839efc23f393b90be7d0781ea909",
+      "sha256": "54f0f61c26068b6dbff17f179395b63727eab006ecdbee3060669151fbb4cd29",
+      "bytes": 6520,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_visibility_intent_design.py": {
+      "git_blob": "fb2be43e1c3f16be56434af2236b8dd431182a8f",
+      "sha256": "a7d05b651f26aa01c2c0bf7c305e7ea993125544e50a5e1314a61faa5235fb0a",
+      "bytes": 3406,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_visibility_semantics.py": {
+      "git_blob": "f4d80d20be5189b592a5da257fb3177ca44031f9",
+      "sha256": "705fd15506ae50642c54b268df13a64a31f473051c2b06d1096ab598254bb216",
+      "bytes": 3107,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_wind_implementation.py": {
+      "git_blob": "008a7db8e1eb06e1684f97e3e5e51cbfaf06596f",
+      "sha256": "06a53602e8c8aa8575a2991730d4ae29b07e98ebda4fc0dbe30d52419011d97d",
+      "bytes": 6550,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p2_wind_semantics.py": {
+      "git_blob": "3020addf69a98677e2c1aaa6d7819360ad68ba23",
+      "sha256": "d5b09860e14933dfea799000aca7d82af4a61473784880f1c9b21037441f6729",
+      "bytes": 3204,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_hail_implementation.py": {
+      "git_blob": "f5ea7a9f9a141346f10e17cad78fa34954b42c01",
+      "sha256": "4b5573909a5b8c14f14f1695032ec4189eca81778fdc4ff6c510b57bd7337b8a",
+      "bytes": 9258,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_hail_intent_design.py": {
+      "git_blob": "ec73f34c0598db4686ebe38020eb83e4e3ee2c4d",
+      "sha256": "654e57e57b1808a0c4f4f007d175503bccac02cf89f2d6a06456a8136b99374b",
+      "bytes": 4643,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_hail_inventory.py": {
+      "git_blob": "726f24fa497e62acb0c894f4e5ac663b29944c0a",
+      "sha256": "44efcc8778b13f07e2fe8f050334b9b15c664ed6476ccee399e9cb53b5acb9e8",
+      "bytes": 5677,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_hail_semantics.py": {
+      "git_blob": "8b54e29e8f200305dace433ac301c63502007774",
+      "sha256": "77bf37d9b4c98f62a5d58862410cd5bd61bd80410ebc96b5646edeabf32f16dc",
+      "bytes": 4919,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_hail_static_acceptance.py": {
+      "git_blob": "7b25d5216400ef9f0e382da85dfbb134deb0d4c6",
+      "sha256": "a9cc02a8828f21d94853199a8fab3e67c0030000ea00ed0e196f0d1c668783a1",
+      "bytes": 8800,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_lightning_implementation.py": {
+      "git_blob": "def767743f2762d5d9a943ae86b89b80de9e56e7",
+      "sha256": "777b1912bd8b651f53b5671e2370dc3806c501850a763cd4448e311ea693eee6",
+      "bytes": 8718,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_lightning_intent_design.py": {
+      "git_blob": "889e7525ba948328eb72f7a8e067972ee8937ad7",
+      "sha256": "10a4e3900e2e2d6232ddaf1700c7cda0080b19bdb416de51e4cbfc369db03f49",
+      "bytes": 5596,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_lightning_semantics.py": {
+      "git_blob": "3cfd81fc21b4980fcd05f7d65524d3664aa80ed7",
+      "sha256": "b0888478395591bb8a350344e5d33b05f3e0ffa9e464f09022563740f0c67c51",
+      "bytes": 5296,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_supercell_implementation.py": {
+      "git_blob": "7e7cff9ba763ffe51e250aede267664a4f7b545b",
+      "sha256": "78b064049e1e97916d7d30205bd43a401a4117437d16c587835fc395f8b4e48d",
+      "bytes": 10829,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_supercell_intent_design.py": {
+      "git_blob": "5338dca75ff7f83044c529be0ba20bce4c11d719",
+      "sha256": "7fda40bfa350848bf58030bd48e2f37f47eeda407b18845ceed978968e47426a",
+      "bytes": 5089,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_supercell_inventory.py": {
+      "git_blob": "4539b47722f4b7fdc3a09f4899617aed90083bc9",
+      "sha256": "9c010d05520a19309187fccc12cba364d34bf2c28bd213a4590491eda1459ea0",
+      "bytes": 8709,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_supercell_semantics.py": {
+      "git_blob": "57b7a64412aef6136d29a3032121ed1b2038161e",
+      "sha256": "f8dfc6b6f724c03075bba053d6a4424585ea1e68a59e4deff721a3a2a508504b",
+      "bytes": 5630,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_supercell_static_acceptance.py": {
+      "git_blob": "b777bc72fe76a6e9613c529cfe0347fe43dfabed",
+      "sha256": "180d0127d14a0b85cd222aa8c32cc34da43da216e0edb3f98f2fe8bed1872f6a",
+      "bytes": 13056,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_thunder_implementation.py": {
+      "git_blob": "2b3e7a31f6f1cc9233b28e6d0f11844737a998ec",
+      "sha256": "2836ab70c66b51742ba432449abdcc5b43c2601c8d08070e9bd8462852fbf45f",
+      "bytes": 8641,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_thunder_intent_design.py": {
+      "git_blob": "f2c2db27cffebe00d16ffcf8883bb7dd8f19192f",
+      "sha256": "347b559983b5888cc40ca379e4846ae26b5827afe23591d5a71fd77a2d145dcd",
+      "bytes": 4285,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_thunder_semantics.py": {
+      "git_blob": "1e13d1cc1e6f44ae9b60b9728a52311662d39c72",
+      "sha256": "e409af9ff19133e7b58a290529a33f88dfa83ea865c8eac36594447bfc1f779f",
+      "bytes": 4243,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_tornado_implementation.py": {
+      "git_blob": "235e1f643bb130a81bef9d4d7a0d785bfc78f013",
+      "sha256": "e547f996f298664049354c731034823cc84cc034ba9f1f4d1b666d4ddb1dc878",
+      "bytes": 8704,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_tornado_intent_design.py": {
+      "git_blob": "780215562e01a3868e8f62215da8cc981e40b462",
+      "sha256": "309a23f6ccced50363d3d06a723dd0d6c6ad7718cd478ce5a03f8b742c872092",
+      "bytes": 4157,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_tornado_inventory.py": {
+      "git_blob": "10999d4067e1fd188968bf25231338c4130bd710",
+      "sha256": "94814f1d7911466cd41107540e6dfa6668119ce4a1288045abcd1a3d9cc8a9db",
+      "bytes": 5162,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_tornado_semantics.py": {
+      "git_blob": "90acb487d09fd1072ef5d9a704b87dcd3c40451e",
+      "sha256": "e0a622cb2ddb3f4c4c80ec7f6fe4461d06307273289c1b7ced280693ec4d13dc",
+      "bytes": 4844,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_warn_implementation.py": {
+      "git_blob": "09816abc447f2f15e68d4e548a4db7cb34d4f64b",
+      "sha256": "e071d885643a18e0a9f39d37d25c56bf8f89ffaeb8d94ce81a1e376a2f0e1802",
+      "bytes": 9090,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_warn_intent_design.py": {
+      "git_blob": "806baeb57e53ba828b14e914ca039ca024fe67d3",
+      "sha256": "2db720005385cdeba845e5866cccb67b519221b171ee88b6240aa90882136008",
+      "bytes": 4578,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_warn_semantics.py": {
+      "git_blob": "52482ed4b09550f820a356d46a89e184f1ef1192",
+      "sha256": "a528b41227dc6bcdaf2569f236f01a656ed89029692ff8a7377715d858d1737b",
+      "bytes": 5264,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_windhaz_implementation.py": {
+      "git_blob": "8887e56583c20775094299425d578b2834840572",
+      "sha256": "dfcae48977204b5dd349748bc0ad5375e4e2e4d3c147292de147dfbe254adc57",
+      "bytes": 11455,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_windhaz_intent_design.py": {
+      "git_blob": "212c82ccfb22abb873f2d02e23f182d811be5ecc",
+      "sha256": "04e2db26f0d2a0936df719f09e6e72bfcb0945c922145641e1ee5b040719b4c7",
+      "bytes": 4980,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_windhaz_inventory.py": {
+      "git_blob": "e984a70e9cfac8836cce991abc981e680df85ad5",
+      "sha256": "674502729c2403381c3cda2c67f096dbfa517582165d2a541d30445b4c2bc9e1",
+      "bytes": 6211,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_windhaz_semantics.py": {
+      "git_blob": "e86edc7e6437388170636ee3f48c0fec0647dd26",
+      "sha256": "6385dcb4a7239b73eb5f87ae62aac90323a819205ee169706a4ce31fb3fe1e73",
+      "bytes": 4549,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p3_windhaz_static_acceptance.py": {
+      "git_blob": "32635612ebaa8b3da1f28e959ba1b214ac916f04",
+      "sha256": "ff7cf8906219fcf4a0c0c2988d35e2d3c372c285bc78fdbfe42c4bfd3f65ffe4",
+      "bytes": 11197,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_flood_implementation.py": {
+      "git_blob": "ceed7035b172f2957893eab0cb1f768dc9fdf549",
+      "sha256": "c5cd2c492d69a910732707ab4dc564f8d032b08fa42b84da20ceca36b8ca4a40",
+      "bytes": 12274,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_flood_intent_design.py": {
+      "git_blob": "b47d67d0a6d043967ef7580adbaa4cf4fd3247a9",
+      "sha256": "78080628120f0d1d29676f62c4395c3dff750dd74e603a113391e4744f768db7",
+      "bytes": 4430,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_flood_inventory.py": {
+      "git_blob": "db4baa8d13770da70708fea9d43393efe47367d6",
+      "sha256": "490813bd2e5df06193a90d05acfc21a18905c2eaac071849f559f95c2ea652dc",
+      "bytes": 6989,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_flood_semantics.py": {
+      "git_blob": "16148c0db1a0fd85b45d3566cf8e1765bcd33f1e",
+      "sha256": "f9da48cdaebb15c73c110628a5bc004aa0f69a9b286097c57fce59948fb1ebae",
+      "bytes": 4546,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_flood_static_acceptance.py": {
+      "git_blob": "e36f44e1b3f7e767b5654334c895b2e10810bc6f",
+      "sha256": "5c3423fb99cbb5a40233bdf253810eaae029b22e6e181e1b5a8d76389609efc9",
+      "bytes": 13829,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_quake_implementation.py": {
+      "git_blob": "22b5d9fc3ca64ad25395147ce0129912e23e9c99",
+      "sha256": "7e59dadd76f8f94284daf5c35699d7081a7e793ee7c0ac7226ace64ccbf2a8a9",
+      "bytes": 7107,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_quake_intent_design.py": {
+      "git_blob": "c153f6e1a66cce1ed328e64c3d6264de2f41acff",
+      "sha256": "3bbd9641b0797c6b729e2c9fe3614e1ffe488bc6a045670f856deb22bcc38393",
+      "bytes": 4611,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_quake_inventory.py": {
+      "git_blob": "82dac2d73441aa45b2f05058a2a543cda26e05e8",
+      "sha256": "da70fb2cea5151bf2163b737a38903bffffaa256f3b884557d38a880a7fcd104",
+      "bytes": 10659,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_quake_semantics.py": {
+      "git_blob": "ed5d429c6b2bdffe4731238bc7d26506b2d2e076",
+      "sha256": "bbf3cb1353cd8d7bf000f2236efcaff41ae972b94889bc049147faba728a9dcb",
+      "bytes": 5977,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_quake_static_acceptance.py": {
+      "git_blob": "abb32b2b0be05af46e33d4879672eab55e61adf5",
+      "sha256": "78ac944d2ebfe2375eb44bc48e4930f54d7a0b37d98b3b9b55f93345ad9eb772",
+      "bytes": 9697,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_tropical_implementation.py": {
+      "git_blob": "0979ee1d5f6c9504f74c9364e581bbcdf80092a9",
+      "sha256": "250ae4fdc456071e6215d6ce149fe78e2d541b2f9a22640b138156b1356971c4",
+      "bytes": 13251,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_tropical_intent_design.py": {
+      "git_blob": "67e4dda4ab57f02e3c1ccf215918b3255a4d6a3d",
+      "sha256": "7b1e80889066626370e34eaec8da2c6069f4b85c42777c63fbc253d6b34456b0",
+      "bytes": 5005,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_tropical_inventory.py": {
+      "git_blob": "ec847db36b9af59aef6a64230932dac64db8ea32",
+      "sha256": "b94127f9885a127d16066c12e46413362152913f967fdf15de2e4d1028e648b6",
+      "bytes": 6357,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_tropical_semantics.py": {
+      "git_blob": "1a827598a4fc160ef27cd1d8ad10912a8a8c57af",
+      "sha256": "9497c2b03db72406ba50f3f5daca4d5b8e4545cc506aa2b5d3be11efaf01e1ce",
+      "bytes": 4640,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_tropical_static_acceptance.py": {
+      "git_blob": "303bf4ad4021466c3b5f4fe0826c7a3364a9f914",
+      "sha256": "30e766f16d8ce85eb37f0253990454cd5f833d12d45fb72676d6d1d339b1354f",
+      "bytes": 14380,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_tsunami_implementation.py": {
+      "git_blob": "b516f0566e05a4c8ad1e8e3bd514928db0b6c5a1",
+      "sha256": "3433443d5a3ba97ba703b3718965b0c9c2ba62982ac0945611f30a308d01c605",
+      "bytes": 8273,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_tsunami_intent_design.py": {
+      "git_blob": "4ec73a040c3e75f5c65eb71fb41acd9e2ffc09c8",
+      "sha256": "759971473d4e914ab9b8c579b3e7f662dd78b07253b41c4a62f6c9b1e0058068",
+      "bytes": 5554,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_tsunami_inventory.py": {
+      "git_blob": "99e363c55bd3679163792d62708ed2ba13a3aa7e",
+      "sha256": "1d1cd972662c2e8fa8369e7df3aa2a006bb4d7ac7319fc28387238f70b6bddac",
+      "bytes": 7237,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_tsunami_semantics.py": {
+      "git_blob": "81ffe374c88e66c5fb7db04534daeb46b165a405",
+      "sha256": "6763caf69298d39d5e576a17c13020478891cffbc6c1a0a820fa77a8657dfd2c",
+      "bytes": 5519,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_tsunami_static_acceptance.py": {
+      "git_blob": "45d21ee4e790492ac981371b6bd387b8c45b7849",
+      "sha256": "f84250d769de31adace1a2ee5891f2ea0a1911f19f515343f49a380fbbf69478",
+      "bytes": 12161,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_volcano_implementation.py": {
+      "git_blob": "9083c41768099c42b39c069407fdfec434f01c20",
+      "sha256": "1a6b3ac2b742fc3b65512ec1ab61402460465bb74c21f2755f6249649a8a98bb",
+      "bytes": 6510,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p4_volcano_static_acceptance.py": {
+      "git_blob": "5eafa680bdfbbc0b6fbdeb8bac7af841aced6613",
+      "sha256": "defd1167c7ab2a0aa69b638472bc8592b17840c3a14453ae05c1c69414546f71",
+      "bytes": 12681,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_aviation_implementation.py": {
+      "git_blob": "37ffd35c7392b33c30a2cb730fe40c0f642154da",
+      "sha256": "3e8ffdd602f35435727600aeda47f2d86fc21752d3fb14043ad798b47a4a8ca7",
+      "bytes": 2763,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_aviation_intent_design.py": {
+      "git_blob": "004ba1ce0c82d8ac0b9d9b957751425251e729e7",
+      "sha256": "a4fa101ef0c94b440db35cf7a342c46d4821adc2f3ab5e47a9dd2afd714d2395",
+      "bytes": 2812,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_aviation_inventory.py": {
+      "git_blob": "7e36b9f5cdb254e9e662729baf279f765bcf1e2c",
+      "sha256": "e6d55f951f0e2db5dc191205e7f34c3f8595ee84f61f2b7210c026db7ba64125",
+      "bytes": 5155,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_aviation_provider_contact_diagnostics_hotfix.py": {
+      "git_blob": "ad0be0b72ed6909b31141eca69528753fc640309",
+      "sha256": "7f7b7528c39b47b7a2a1f62e3c6c0ef553f43b315ced5fe39adc652dbe6bcdee",
+      "bytes": 3336,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_aviation_semantics.py": {
+      "git_blob": "8e7ed10f18ae72ff4877eae7343401bd74982811",
+      "sha256": "d7c330dcfdd8bd2cd664d387d472ffedf5d33324c7f37b40ea04d7820bcc173e",
+      "bytes": 3500,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_aviation_static_acceptance.py": {
+      "git_blob": "a7457defea68a37eafe29107d3f2315c2c021db0",
+      "sha256": "b7524c5748e455eb6e0a7ef81ecf9194c0cb63f478ba6796e646d1da6a597b9e",
+      "bytes": 6706,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_bio_implementation.py": {
+      "git_blob": "5dc10096b886a269112a0817dbf8b1113a8d2bf8",
+      "sha256": "43637d10a5d493e1b938ee7db2bb30b0948430c7c45b0423564a2463099979ee",
+      "bytes": 5516,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_bio_intent_design.py": {
+      "git_blob": "1addf3a155fd019eec60fc61490a01b90b05d2a2",
+      "sha256": "1f509cae6edf0df9ca6f2a7c0ad09e162f038befcd3cab5ef15f607deccb3c75",
+      "bytes": 5569,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_bio_inventory.py": {
+      "git_blob": "73a39e57b27eb605bb8ddeec7f883de9cc971696",
+      "sha256": "b6e9ea8384f9ea82af40262a409be3929ef4235ad58c41ce39eecda3562b2c0e",
+      "bytes": 7613,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_bio_semantics.py": {
+      "git_blob": "4d944e5828b99a1ecd567959c83b0c9159af8e92",
+      "sha256": "4d3f1b822131456962abc9be2fdb1238ea74e3ef3cc51823fd39d35a0af379c1",
+      "bytes": 8126,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_bio_static_acceptance.py": {
+      "git_blob": "b4ed26708c75f999e30137e538db703804254d4d",
+      "sha256": "e9bcf76d4233ec20a2919a5ad2eafb1326099a7a0dd82abc6b45c0ca24d984e6",
+      "bytes": 8447,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_civil_implementation.py": {
+      "git_blob": "469a8536b5b11bea2f451941c5e25ccba23d0d8a",
+      "sha256": "4ff54d8ffc82a8a6d3e7d3eb8c4628ff1b83f5f9b191b803e0fe49b92d384820",
+      "bytes": 3605,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_civil_intent_design.py": {
+      "git_blob": "09f545bfcdd7ee405948467d232c6f9ede49f8ea",
+      "sha256": "6ce9c8f1d19ebecfdb631e2eff5dc158fb3879d69da33d3b1748b0a6b65889ce",
+      "bytes": 3441,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_civil_inventory.py": {
+      "git_blob": "c5f4e6b3ae586700f41edb1d140b77f1b4ae7512",
+      "sha256": "7c8db346dff007891652d769f5e4fdd450cee65b7feeb676515cdf64d4abbd26",
+      "bytes": 5433,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_civil_semantics.py": {
+      "git_blob": "cf6fedb63ec48587e635aedf227410d8b5c761f3",
+      "sha256": "efb9f7bb2ae2074eac3f655e116f5b97c74eefa635d4c900ccd46a2b911e021d",
+      "bytes": 4615,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_civil_static_acceptance.py": {
+      "git_blob": "cd8b7090df4b89b02d24c51df61da8493c337d99",
+      "sha256": "769990e1a6edb323a65fc66a9af70573686258b84755061512008f96d470ecdb",
+      "bytes": 6306,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_pollen_implementation.py": {
+      "git_blob": "19860d1df8bf9d424f2db57468388d8d4c3289ca",
+      "sha256": "03986c07e6e3f464043fadb960a670780bdb3e94a5ec72a258bbc76e369a233f",
+      "bytes": 5963,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_pollen_static_acceptance.py": {
+      "git_blob": "2a85672fd5ae79b061f52302a920bbc3cc6f0633",
+      "sha256": "ab31acad142bebb4bf52934d9d5bb779ef08fc361666229bb58d1ac15cbd218a",
+      "bytes": 7682,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_security_implementation.py": {
+      "git_blob": "64322e1f17dcac928a7ffb8b26a7f5759b581906",
+      "sha256": "c00ddb1736caec3a7d800fb18dacbb636c9479f5833e576743860b080f88c0c6",
+      "bytes": 3582,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_security_static_acceptance.py": {
+      "git_blob": "593cd3cdc2b323d56315eae5dd33d010917bd1e4",
+      "sha256": "00790d222c0bb464705796af6c452cd0a83fdfce1d59f578498c61f95fb5ccf0",
+      "bytes": 4681,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_space_astronomy_phase_hotfix.py": {
+      "git_blob": "0525e4e7ada0ab398ded8abfa9cc7801261f1d7e",
+      "sha256": "7bd9c90f9f846fe2d7e391c0661a715ff58d3055298ff3a688026fd4832c8906",
+      "bytes": 1877,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_space_diagnostics_hotfix.py": {
+      "git_blob": "760057ff750e1f31ed24517d3a4a434e0a55959c",
+      "sha256": "5671f716fabfc450ffbcdc639f66cab3dfd8dc6119fb7278a26eea301edefebe",
+      "bytes": 1571,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_space_implementation.py": {
+      "git_blob": "9f4859e1b2a6da5c8ee9b311ccbc4466586e7e66",
+      "sha256": "bf9996f2b41bc9feb6129bf3e25038cb10d3466b3c6a21a459a4d79d0a41eb63",
+      "bytes": 6552,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_space_intent_design.py": {
+      "git_blob": "191d2cd884965915909ecc51fcf3ff1e1055826f",
+      "sha256": "c33c2c1508ad7baeed9f8b01bc6fe20bfa6ab34a9893434a6b23abbe4efde67b",
+      "bytes": 4835,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_space_inventory.py": {
+      "git_blob": "6174c03f69a2070de549f13d1015cd475717e6fe",
+      "sha256": "c433dc023ec092e192c6cd39b9f6a77eb2e4e4f38af7f0c532d97a3f003a077f",
+      "bytes": 5117,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_space_semantics.py": {
+      "git_blob": "2535a2e11274c12aea95315afe313aa5e053998d",
+      "sha256": "039de8919e2d8b0ee3056394055b0ccab5c7495e64fe230b437adc3aa3b941ad",
+      "bytes": 3969,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p5_space_static_acceptance.py": {
+      "git_blob": "0cf7059dc995ea5b014803e0092920627853bfe6",
+      "sha256": "31c4e296e965f3b624b698659bac1eb5c9a99e459eb8c1d2edb35ff72e432705",
+      "bytes": 8645,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p6_010_island_classification.py": {
+      "git_blob": "eb2fc72e9894d86d9e8829fa238e397051827e83",
+      "sha256": "b7d3da6bf0f0a5dbb1d8da7df9a744e795afef50efd2f1fe14901555d14958e2",
+      "bytes": 6644,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p6_010_island_inventory.py": {
+      "git_blob": "8f6b6715eef23fe0384b285ed75c5dc57a9f7f84",
+      "sha256": "bc0b17aac3c7865a5d736e4020501b964048e37c3e79418e040d98b9160f7db0",
+      "bytes": 4151,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p6_020_provider_utility.py": {
+      "git_blob": "5773a6549bd19d53a575c3cb1bfc7b33c4703669",
+      "sha256": "f89fd054e533513ba3d35a6339179a3af751ed03102c00bd83c426cfca2e22a5",
+      "bytes": 4418,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_p6_030_orphan_graph.py": {
+      "git_blob": "1e90219598e312351177c027a5c03dcba1620e31",
+      "sha256": "0eda932773297864d92d99fffc0ed87ea70a787a6f127fcdfae6e2a833d405b7",
+      "bytes": 5035,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_physical_semantics.py": {
+      "git_blob": "3fe64abe4008a5788a1882bfe7ce9d05649d4961",
+      "sha256": "3e66e2837026b530a4811e4ecf3957a86ea0d81c4d52224b96612770fbfcae06",
+      "bytes": 4705,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_resource_types.py": {
+      "git_blob": "1b656e8522014f3cd8de3296933364117657ae30",
+      "sha256": "81b2dd1759ab3101a5a673d41664fa330a12827379be65ae0462e521e486508f",
+      "bytes": 4249,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_routing_diagnostic_core.py": {
+      "git_blob": "67ac869c857a1dc84fc59e0c3744a1585cea3029",
+      "sha256": "9967d32648a9176af5f5f4bf620fed7c25f173dc3e67e1678d6f7bf3f981b252",
+      "bytes": 16635,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_routing_diagnostics_responsive.py": {
+      "git_blob": "a8984a0239c8efa9c18dbc4c79eb76287ea51480",
+      "sha256": "3f486006d96cbcf870d06b2f39edd74ae8484125f6a77e15cae1e686c90bf82c",
+      "bytes": 4337,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_routing_invariants.py": {
+      "git_blob": "32a1c311c279b80906e7ef6c7d2cf50b51d8c882",
+      "sha256": "e9da4c347022f8e842e8f08f875d69a21d2574e60940c10257d070f395ede161",
+      "bytes": 8065,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_source_semantics.py": {
+      "git_blob": "4f5ef32d2d59610f3c5070d5c54d69d787316b8b",
+      "sha256": "09742604aea431749e3dec4c327e4f4cc41dd7ada570d787a8c28cdd6c034bb2",
+      "bytes": 4551,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_spatial_coverage.py": {
+      "git_blob": "0f448338dc05adbdf991e8eee246bd1410b63040",
+      "sha256": "b31f8c3d3ab987991a9e490ef24945868bbc8bb0fd038c3f298db35abc35a256",
+      "bytes": 14656,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_time_semantics.py": {
+      "git_blob": "c7bbdcb9b3debbf544caa737341a1abe170a6461",
+      "sha256": "c090b4b8e9aad030a64c2eee590d5711d891fe45d631b13e30b4baff874b0afc",
+      "bytes": 5867,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/test_topic_taxonomy.py": {
+      "git_blob": "eb9cae56d31890bdb1222d065355acf22a0ac21e",
+      "sha256": "4534f8111cacd6fe049e2d64790c1f8178f2ac3cad8435b97e0d5eecb4e2616b",
+      "bytes": 6912,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/wr_public_distribution_guard.py": {
+      "git_blob": "54fd1988ffbe07552f2b7120f91ae92415b7701d",
+      "sha256": "f24f60ffd96dfbcc7488ae6a5dea8eaba41da8e50d217190c0edbb81a1d6f403",
+      "bytes": 2254,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/wr_public_evidence_contract.py": {
+      "git_blob": "a19381c291a8b1a8d0a74415672fa41480e5b339",
+      "sha256": "f9ba36227a702c1efbdefeb4719903d6f765cd29ef65c89d623e827e4203a88b",
+      "bytes": 1456,
+      "lf_text": true,
+      "git_mode": "100644"
+    },
+    "tests/wr_public_version_contract.py": {
+      "git_blob": "5cfc275531e9c66faec6708c45e88aa83e3f8168",
+      "sha256": "644ce087004e0cb4ebc19ead989fc82b27fe46fb784297d85296dd09b684d90c",
+      "bytes": 1236,
+      "lf_text": true,
+      "git_mode": "100644"
+    }
+  }
+}

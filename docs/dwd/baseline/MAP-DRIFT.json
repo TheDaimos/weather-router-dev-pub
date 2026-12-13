@@ -1,0 +1,111 @@
+{
+  "source": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+  "authoritative_semantics_not_yet_decided": true,
+  "differences": [
+    {
+      "path": [
+        "candidate_semantics",
+        "opera/opera_dbzh_discovery"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "candidate_semantics",
+        "opera/opera_rate_discovery"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "candidate_semantics",
+        "opera/opera_rate_history"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "capability_coverage_semantics",
+        "providers",
+        "opera"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "capability_observation_semantics",
+        "providers",
+        "opera"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "capability_physical_semantics",
+        "providers",
+        "opera"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "capability_resource_types",
+        "providers",
+        "opera"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "capability_source_semantics",
+        "providers",
+        "opera"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "capability_time_semantics",
+        "providers",
+        "opera"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "capability_topic_assignments",
+        "providers",
+        "opera"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "providers",
+        "opera"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "public_capabilities",
+        "weather.opera.dbzh_discovery"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "public_capabilities",
+        "weather.opera.rate_discovery"
+      ],
+      "kind": "runtime_only"
+    },
+    {
+      "path": [
+        "public_capabilities",
+        "weather.opera.rate_history"
+      ],
+      "kind": "runtime_only"
+    }
+  ]
+}

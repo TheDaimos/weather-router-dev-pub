@@ -1,0 +1,144 @@
+{
+  "creator": "Christian Köhler",
+  "storage": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13; independent of checkout/branch, same machine (no off-device backup claimed)",
+  "artifacts": [
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery103-complete/source.bundle",
+      "bytes": 2254854,
+      "sha256": "af6a901c785b2d2eabad44c52fc87170e4cf80256c9b65bf16139906a097a931"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery103-complete/source.zip",
+      "bytes": 2779856,
+      "sha256": "430d68c268f22e210e5bfb63a6b452a64b4249a8143b895ed1834aba759d7354"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery103-complete/lfs.zip",
+      "bytes": 91167895,
+      "sha256": "7d10651f16a2f7dd2d5e0cf8ad838d8b32460e40a76dd14d38c32dff6629efcd"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery103-complete/inventory.json",
+      "bytes": 111388,
+      "sha256": "95618c9b14e35c367189fc645c99af4d7f236de9efbf86c10576b347cccb0c79"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery103-complete/restore-result.json",
+      "bytes": 292,
+      "sha256": "149ce0ba99735e754f7a1412058580abb315fa15fb380087a375ec2580ed0dc4"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery102-complete/source.bundle",
+      "bytes": 7620466,
+      "sha256": "47407f827defbc76680bd1bb5b7c22ee92db27625876caffda0080197bfcad61"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery102-complete/source.zip",
+      "bytes": 7984129,
+      "sha256": "da20ec0893c2941b18999a3d5470cd3bd65cdc5976600743034c01d247c4a905"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery102-complete/lfs.zip",
+      "bytes": 22,
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery102-complete/inventory.json",
+      "bytes": 51566,
+      "sha256": "094a5e14b686655ddbfb292f2f955c4acaade3c91c165798b33f56d06cac5bb9"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery102-complete/restore-result.json",
+      "bytes": 291,
+      "sha256": "0098bb6bae8a6af487187522d9e3a35c94617932298e7abe6598a677ca303ec4"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/WeatherRouter-1.0.3-original-ci-artifact.zip",
+      "bytes": 2192836,
+      "sha256": "1706fdd69906d1b1018f911dd9cf2e1ad993a4605b21174a270c5b8e69b47373"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/WeatherRouter-1.0.3-FINAL.zip",
+      "bytes": 2224713,
+      "sha256": "9d9482a741bc85e2ca008c0855321334fa27b8618b8a05dde2625e57afc69042"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/WeatherRouter-1.0.2-RECOVERY-reconstructed.zip",
+      "bytes": 2211167,
+      "sha256": "163919d5505129553519b8dfbd081e49e0f05c40793974dfa56bad6edec32080"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/environment-windows-py312.txt",
+      "bytes": 163,
+      "sha256": "874a01b850e2f55570ceaf8a39c44b832c63c7bde19fb9691d5499353e094a97"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/wheelhouse/astronomy_engine-2.1.19-py3-none-any.whl",
+      "bytes": 155449,
+      "sha256": "232ba7dd2bbf42225c48be6721b676e8c6c079dbd4588d2781dfa68adcb6f67f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/wheelhouse/cffi-2.1.1-cp312-cp312-win_amd64.whl",
+      "bytes": 185919,
+      "sha256": "f53e442b08449d42821fa4a4fba000095af9f62742a500f978a9f557ec44339a"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/wheelhouse/flatbuffers-26.12.11-py3-none-any.whl",
+      "bytes": 30962,
+      "sha256": "d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/wheelhouse/h3-4.5.1-cp312-cp312-win_amd64.whl",
+      "bytes": 847031,
+      "sha256": "b3105bac92b5b31909f278e9bdefbce50394b15d030314780b85547b6e5668e1"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/wheelhouse/numpy-2.5.5-cp312-cp312-win_amd64.whl",
+      "bytes": 12580189,
+      "sha256": "919eb420662b0b4ba34889df503f3d5329775b0c1d5f7e5f5af4fba8315b1e30"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/wheelhouse/pycparser-3.12-py3-none-any.whl",
+      "bytes": 62600,
+      "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/wheelhouse/timezonefinder-8.2.0-cp312-cp312-win_amd64.whl",
+      "bytes": 53080989,
+      "sha256": "ac2228338c8ae213b57c467476a6b25318995f4ca4a83fc166d49bcd685f4405"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/wheelhouse/tzdata-2026.6-py2.py3-none-any.whl",
+      "bytes": 348210,
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/wheelhouse/voluptuous-0.16.0-py3-none-any.whl",
+      "bytes": 31931,
+      "sha256": "ee342095263e1b5afbd4d418cb5adc92810eebfd07696bb033a261210df33db4"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery-tools.zip",
+      "bytes": 52924,
+      "sha256": "ae5f06c3da3beae7c06a1e1a923de93549f9ba1efb2d3b4018d2ef7ba1a4b142"
+    }
+  ],
+  "original_install_package": {
+    "version": "1.0.3",
+    "artifact_id": 14950067686,
+    "run_id": 45457608843,
+    "package_sha256": "9d9482a741bc85e2ca008c0855321334fa27b8618b8a05dde2625e57afc69042",
+    "runtime_blobs_verified": 183
+  },
+  "fallback102_package": {
+    "original_release_assets_available": false,
+    "original_ci_artifacts_returned": 0,
+    "provided_package": "WeatherRouter-1.0.2-RECOVERY-reconstructed.zip",
+    "reconstructed": true,
+    "tag_commit": "11ef4633f02b77198f0c065cdba09cb76c72b943"
+  },
+  "private_source_backup": false,
+  "ha_restore_performed": false,
+  "offline_environment_rebuilt": true,
+  "additional_verified_working_copy": "C:/Git/Work/WR-DWD-BASELINE-01/stage1-local"
+}

@@ -1,0 +1,43 @@
+name: DWD Baseline Stage 1 - Preservation
+on:
+  push:
+    branches: ['feature/dwd-baseline-repair']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preservation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install astronomy-engine==2.1.19 timezonefinder==8.2.0 voluptuous==0.16.0 tzdata
+      - name: Frozen source and executable preservation (not the full regression)
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          mkdir -p stage1-results
+          set -o pipefail
+          python -B scripts/dwd_baseline/preservation.py --functional 2>&1 | tee stage1-results/preservation.log
+      - name: Preserve the full regression outcome without suppressing failures
+        if: always()
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python -B scripts/dwd_baseline/regression.py --output stage1-results/full-regression.json > stage1-results/full-regression.log 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dwd-baseline-stage1-${{ matrix.python-version }}
+          path: stage1-results/
+          if-no-files-found: error
+          retention-days: 30

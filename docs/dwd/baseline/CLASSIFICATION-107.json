@@ -1,0 +1,2720 @@
+{
+  "creator": "Christian Köhler",
+  "source_commit": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+  "category_names": {
+    "1": "Veraltete Versionsprüfung",
+    "2": "Veralteter Test-Sollwert (nur konkret fehlgeschlagene Zählassertion)",
+    "3": "Belegt veraltete Vertragskopie",
+    "4": "Belegter Runtime-/Vertragsfehler",
+    "5": "Fehlerhafte Testumgebung",
+    "6": "Fehlender/nicht mehr gültiger Testbestand",
+    "7": "Noch ungeklärte fachliche Abweichung"
+  },
+  "counts": {
+    "2": 23,
+    "7": 47,
+    "1": 33,
+    "6": 4
+  },
+  "items": [
+    {
+      "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_every_internal_capability_has_coverage_semantics",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_coverage_semantics.py:32",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_coverage_semantics.py",
+          "line": 53,
+          "function": "test_every_internal_capability_has_coverage_semantics"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "6be9f424ea3f8397fc894aee78d4d6ab8fb7ba8a84a058f5885228032abff0ab"
+    },
+    {
+      "id": "test_coverage_semantics.CoverageSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_coverage_semantics.py:29",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_coverage_semantics.py",
+          "line": 30,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_observation_semantics.ObservationSemanticsContractTest.test_every_internal_capability_has_observation_kind",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_observation_semantics.py:39",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_observation_semantics.py",
+          "line": 58,
+          "function": "test_every_internal_capability_has_observation_kind"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "6be9f424ea3f8397fc894aee78d4d6ab8fb7ba8a84a058f5885228032abff0ab"
+    },
+    {
+      "id": "test_observation_semantics.ObservationSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_observation_semantics.py:36",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_observation_semantics.py",
+          "line": 37,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p2_snow_implementation.P2SnowImplementationTest.test_runtime_map_equals_contract_mirror",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p2_snow_implementation.py:60",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p2_snow_implementation.py",
+          "line": 61,
+          "function": "test_runtime_map_equals_contract_mirror"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p2_uv_implementation.P2UvImplementationTest.test_runtime_and_contract_maps_match",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p2_uv_implementation.py:47",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p2_uv_implementation.py",
+          "line": 48,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_hail_implementation.P3HailImplementationTest.test_public_contract_count_and_candidate_set_remain_unchanged",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p3_hail_implementation.py:58",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_hail_implementation.py",
+          "line": 59,
+          "function": "test_public_contract_count_and_candidate_set_remain_unchanged"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_hail_implementation.P3HailImplementationTest.test_runtime_version_is_bumped",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p3_hail_implementation.py:218",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_hail_implementation.py",
+          "line": 219,
+          "function": "test_runtime_version_is_bumped"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "ce95408c849cfc02092f851038f87c830cd8e69a25d2b113e9bd8aa12d8ec8fe"
+    },
+    {
+      "id": "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_design_and_runtime_keep_public_contract_unchanged",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p3_hail_static_acceptance.py:76",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_hail_static_acceptance.py",
+          "line": 77,
+          "function": "test_design_and_runtime_keep_public_contract_unchanged"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_hail_static_acceptance.P3HailStaticAcceptanceTest.test_runtime_version_is_exact",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p3_hail_static_acceptance.py:198",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_hail_static_acceptance.py",
+          "line": 199,
+          "function": "test_runtime_version_is_exact"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "ce95408c849cfc02092f851038f87c830cd8e69a25d2b113e9bd8aa12d8ec8fe"
+    },
+    {
+      "id": "test_p3_lightning_implementation.P3LightningImplementationTest.test_runtime_and_contract_maps_match",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p3_lightning_implementation.py:45",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_lightning_implementation.py",
+          "line": 46,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_supercell_implementation.P3SupercellImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p3_supercell_implementation.py:74",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_supercell_implementation.py",
+          "line": 75,
+          "function": "test_public_contract_and_warning_candidates_remain_unchanged"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_supercell_implementation.P3SupercellImplementationTest.test_runtime_version_is_bumped",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p3_supercell_implementation.py:242",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_supercell_implementation.py",
+          "line": 243,
+          "function": "test_runtime_version_is_bumped"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "ce95408c849cfc02092f851038f87c830cd8e69a25d2b113e9bd8aa12d8ec8fe"
+    },
+    {
+      "id": "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p3_supercell_static_acceptance.py:76",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_supercell_static_acceptance.py",
+          "line": 77,
+          "function": "test_public_contract_and_candidate_set_are_unchanged"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_supercell_static_acceptance.P3SupercellStaticAcceptanceTest.test_runtime_version_is_exact",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p3_supercell_static_acceptance.py:275",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_supercell_static_acceptance.py",
+          "line": 276,
+          "function": "test_runtime_version_is_exact"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "ce95408c849cfc02092f851038f87c830cd8e69a25d2b113e9bd8aa12d8ec8fe"
+    },
+    {
+      "id": "test_p3_thunder_implementation.P3ThunderImplementationTest.test_runtime_and_contract_maps_match",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p3_thunder_implementation.py:49",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_thunder_implementation.py",
+          "line": 50,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_tornado_implementation.P3TornadoImplementationTest.test_public_contract_count_and_map_remain_unchanged",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p3_tornado_implementation.py:48",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_tornado_implementation.py",
+          "line": 49,
+          "function": "test_public_contract_count_and_map_remain_unchanged"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_tornado_implementation.P3TornadoImplementationTest.test_runtime_version_is_bumped",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p3_tornado_implementation.py:211",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_tornado_implementation.py",
+          "line": 212,
+          "function": "test_runtime_version_is_bumped"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "ce95408c849cfc02092f851038f87c830cd8e69a25d2b113e9bd8aa12d8ec8fe"
+    },
+    {
+      "id": "test_p3_warn_implementation.P3WarnImplementationTest.test_build_and_loader_are_not_older_than_warning_runtime",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p3_warn_implementation.py:195",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_warn_implementation.py",
+          "line": 204,
+          "function": "test_build_and_loader_are_not_older_than_warning_runtime"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "0a95f3fcc78be1d69f18de71d2c328c548d098ec1cad90655079ab4522bd35d6"
+    },
+    {
+      "id": "test_p3_warn_implementation.P3WarnImplementationTest.test_runtime_and_contract_maps_stay_identical",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p3_warn_implementation.py:59",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_warn_implementation.py",
+          "line": 60,
+          "function": "test_runtime_and_contract_maps_stay_identical"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_public_contract_and_warning_candidates_remain_unchanged",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p3_windhaz_implementation.py:74",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_windhaz_implementation.py",
+          "line": 75,
+          "function": "test_public_contract_and_warning_candidates_remain_unchanged"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_windhaz_implementation.P3WindHazImplementationTest.test_runtime_version_is_bumped",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p3_windhaz_implementation.py:259",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_windhaz_implementation.py",
+          "line": 260,
+          "function": "test_runtime_version_is_bumped"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "ce95408c849cfc02092f851038f87c830cd8e69a25d2b113e9bd8aa12d8ec8fe"
+    },
+    {
+      "id": "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_public_contract_and_candidate_set_are_unchanged",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p3_windhaz_static_acceptance.py:76",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_windhaz_static_acceptance.py",
+          "line": 77,
+          "function": "test_public_contract_and_candidate_set_are_unchanged"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p3_windhaz_static_acceptance.P3WindHazStaticAcceptanceTest.test_runtime_version_is_exact",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p3_windhaz_static_acceptance.py:245",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p3_windhaz_static_acceptance.py",
+          "line": 246,
+          "function": "test_runtime_version_is_exact"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "ce95408c849cfc02092f851038f87c830cd8e69a25d2b113e9bd8aa12d8ec8fe"
+    },
+    {
+      "id": "test_p4_flood_implementation.P4FloodImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p4_flood_implementation.py:253",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_flood_implementation.py",
+          "line": 259,
+          "function": "test_backend_frontend_and_loader_are_version_synchronized"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "0a95f3fcc78be1d69f18de71d2c328c548d098ec1cad90655079ab4522bd35d6"
+    },
+    {
+      "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_glofas_is_opt_in",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p4_flood_inventory.py:133",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_flood_inventory.py",
+          "line": 135,
+          "function": "test_glofas_is_opt_in"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p4_flood_inventory.P4FloodInventoryContractTest.test_nina_is_official_warning_and_opt_in",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p4_flood_inventory.py:106",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_flood_inventory.py",
+          "line": 110,
+          "function": "test_nina_is_official_warning_and_opt_in"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_backend_lab_and_loader_versions_are_synchronized_without_future_pin",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p4_flood_static_acceptance.py:297",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_flood_static_acceptance.py",
+          "line": 305,
+          "function": "test_backend_lab_and_loader_versions_are_synchronized_without_future_pin"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "0a95f3fcc78be1d69f18de71d2c328c548d098ec1cad90655079ab4522bd35d6"
+    },
+    {
+      "id": "test_p4_flood_static_acceptance.P4FloodStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_id_was_added",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p4_flood_static_acceptance.py:87",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_flood_static_acceptance.py",
+          "line": 88,
+          "function": "test_public_map_is_synchronized_and_no_new_id_was_added"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p4_quake_implementation.P4QuakeImplementationTest.test_versions",
+      "result": "error",
+      "category": 1,
+      "evidence": [
+        "tests/test_p4_quake_implementation.py:139",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_quake_implementation.py",
+          "line": 140,
+          "function": "test_versions"
+        }
+      ],
+      "exception_type": "AttributeError",
+      "detail_sha256": "fc952c37b66859e2123864eb9a89e2debbeed792d0829851f71755e29d47c0a3"
+    },
+    {
+      "id": "test_p4_quake_inventory.P4QuakeInventoryContractTest.test_provider_defaults_are_inventory_truth",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p4_quake_inventory.py:115",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_quake_inventory.py",
+          "line": 118,
+          "function": "test_provider_defaults_are_inventory_truth"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p4_quake_static_acceptance.P4QuakeStaticAcceptance.test_versions_are_synchronized",
+      "result": "error",
+      "category": 1,
+      "evidence": [
+        "tests/test_p4_quake_static_acceptance.py:185",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_quake_static_acceptance.py",
+          "line": 186,
+          "function": "test_versions_are_synchronized"
+        }
+      ],
+      "exception_type": "AttributeError",
+      "detail_sha256": "fc952c37b66859e2123864eb9a89e2debbeed792d0829851f71755e29d47c0a3"
+    },
+    {
+      "id": "test_p4_tropical_implementation.P4TropicalImplementationTest.test_backend_frontend_and_loader_are_version_synchronized",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p4_tropical_implementation.py:254",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_tropical_implementation.py",
+          "line": 260,
+          "function": "test_backend_frontend_and_loader_are_version_synchronized"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "0a95f3fcc78be1d69f18de71d2c328c548d098ec1cad90655079ab4522bd35d6"
+    },
+    {
+      "id": "test_p4_tropical_inventory.P4TropicalInventoryContractTest.test_gdacs_tc_is_disaster_awareness_not_primary_authority",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p4_tropical_inventory.py:98",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Abweichung muss gegen die fachlich freigegebene Semantik geklärt werden.",
+      "stage2_plan": "Gezielte Soll-/Ist- und Herkunftsprüfung vor jeder Änderung; keine automatische Übernahme neuerer Runtime als Soll.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_tropical_inventory.py",
+          "line": 104,
+          "function": "test_gdacs_tc_is_disaster_awareness_not_primary_authority"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p4_tropical_static_acceptance.py:297",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_tropical_static_acceptance.py",
+          "line": 304,
+          "function": "test_backend_lab_loader_are_synchronized"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "0a95f3fcc78be1d69f18de71d2c328c548d098ec1cad90655079ab4522bd35d6"
+    },
+    {
+      "id": "test_p4_tropical_static_acceptance.P4TropicalStaticAcceptanceTest.test_public_map_is_synchronized_and_no_new_public_id_exists",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p4_tropical_static_acceptance.py:86",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_tropical_static_acceptance.py",
+          "line": 87,
+          "function": "test_public_map_is_synchronized_and_no_new_public_id_exists"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p4_tsunami_implementation.P4TsunamiImplementationTest.test_versions_are_synchronized",
+      "result": "error",
+      "category": 1,
+      "evidence": [
+        "tests/test_p4_tsunami_implementation.py:152",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_tsunami_implementation.py",
+          "line": 153,
+          "function": "test_versions_are_synchronized"
+        }
+      ],
+      "exception_type": "AttributeError",
+      "detail_sha256": "fc952c37b66859e2123864eb9a89e2debbeed792d0829851f71755e29d47c0a3"
+    },
+    {
+      "id": "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_backend_lab_loader_are_synchronized",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p4_tsunami_static_acceptance.py:216",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_tsunami_static_acceptance.py",
+          "line": 223,
+          "function": "test_backend_lab_loader_are_synchronized"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "0a95f3fcc78be1d69f18de71d2c328c548d098ec1cad90655079ab4522bd35d6"
+    },
+    {
+      "id": "test_p4_tsunami_static_acceptance.P4TsunamiStaticAcceptanceTest.test_public_map_is_synchronized_and_count_stays_226",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p4_tsunami_static_acceptance.py:84",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_tsunami_static_acceptance.py",
+          "line": 85,
+          "function": "test_public_map_is_synchronized_and_count_stays_226"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_provider_roles",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p4_volcano_implementation.py:59",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_volcano_implementation.py",
+          "line": 67,
+          "function": "test_provider_roles"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "13025087cfd5257d02b80e343acc62db030788a817f4ac1b5322ef62e5482519"
+    },
+    {
+      "id": "test_p4_volcano_implementation.P4VolcanoImplementationTest.test_versions",
+      "result": "error",
+      "category": 1,
+      "evidence": [
+        "tests/test_p4_volcano_implementation.py:117",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_volcano_implementation.py",
+          "line": 118,
+          "function": "test_versions"
+        }
+      ],
+      "exception_type": "AttributeError",
+      "detail_sha256": "fc952c37b66859e2123864eb9a89e2debbeed792d0829851f71755e29d47c0a3"
+    },
+    {
+      "id": "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_gvp_is_weekly_report_role_only",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p4_volcano_static_acceptance.py:102",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_volcano_static_acceptance.py",
+          "line": 104,
+          "function": "test_gvp_is_weekly_report_role_only"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "13025087cfd5257d02b80e343acc62db030788a817f4ac1b5322ef62e5482519"
+    },
+    {
+      "id": "test_p4_volcano_static_acceptance.P4VolcanoStaticAcceptance.test_versions_are_exactly_synchronized",
+      "result": "error",
+      "category": 1,
+      "evidence": [
+        "tests/test_p4_volcano_static_acceptance.py:245",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p4_volcano_static_acceptance.py",
+          "line": 246,
+          "function": "test_versions_are_exactly_synchronized"
+        }
+      ],
+      "exception_type": "AttributeError",
+      "detail_sha256": "fc952c37b66859e2123864eb9a89e2debbeed792d0829851f71755e29d47c0a3"
+    },
+    {
+      "id": "test_p5_aviation_implementation.P5AviationImplementationTest.test_public_catalog_remains_227_with_three_aviation_ids",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_aviation_implementation.py:59",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_implementation.py",
+          "line": 60,
+          "function": "test_public_catalog_remains_227_with_three_aviation_ids"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_aviation_implementation.P5AviationImplementationTest.test_version_surfaces_are_010138_loader141",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_aviation_implementation.py:74",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_implementation.py",
+          "line": 75,
+          "function": "test_version_surfaces_are_010138_loader141"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_aviation_inventory.P5AviationInventoryContractTest.test_single_aviation_provider_is_default_disabled",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_aviation_inventory.py:41",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_inventory.py",
+          "line": 45,
+          "function": "test_single_aviation_provider_is_default_disabled"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p5_aviation_provider_contact_diagnostics_hotfix.P5AviationProviderContactDiagnosticsHotfixTest.test_version_surfaces_are_010139_loader142",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_aviation_provider_contact_diagnostics_hotfix.py:75",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_provider_contact_diagnostics_hotfix.py",
+          "line": 76,
+          "function": "test_version_surfaces_are_010139_loader142"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_01_catalog_remains_227_with_exact_three_aviation_ids",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_aviation_static_acceptance.py:43",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_static_acceptance.py",
+          "line": 44,
+          "function": "test_01_catalog_remains_227_with_exact_three_aviation_ids"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_11_runtime_and_draft_maps_remain_identical",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_aviation_static_acceptance.py:139",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_static_acceptance.py",
+          "line": 140,
+          "function": "test_11_runtime_and_draft_maps_remain_identical"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p5_aviation_static_acceptance.P5AviationStaticAcceptanceTest.test_12_version_surfaces_are_010138_loader141",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_aviation_static_acceptance.py:142",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_aviation_static_acceptance.py",
+          "line": 143,
+          "function": "test_12_version_surfaces_are_010138_loader141"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_bio_implementation.P5BioImplementationTest.test_specialized_provider_and_catalog_are_unchanged",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_bio_implementation.py:45",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_implementation.py",
+          "line": 46,
+          "function": "test_specialized_provider_and_catalog_are_unchanged"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_bio_implementation.P5BioImplementationTest.test_version_synced_for_backend_and_lab",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_bio_implementation.py:117",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_implementation.py",
+          "line": 118,
+          "function": "test_version_synced_for_backend_and_lab"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_opt_in_and_dynamic_admin_query_are_kept_separate",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_bio_intent_design.py:75",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_intent_design.py",
+          "line": 81,
+          "function": "test_opt_in_and_dynamic_admin_query_are_kept_separate"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_scope_preserves_88_existing_single_rasters",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_bio_intent_design.py:31",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_intent_design.py",
+          "line": 36,
+          "function": "test_scope_preserves_88_existing_single_rasters"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_exact_provider_identity_and_opt_in_gate",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_bio_inventory.py:50",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_inventory.py",
+          "line": 54,
+          "function": "test_exact_provider_identity_and_opt_in_gate"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "ab8e006f6910bac4841eb14d56d1882bfd6486e4cbfc246f588324ca4c628ff3"
+    },
+    {
+      "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_schema_and_exact_baseline_counts",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_bio_inventory.py:37",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_inventory.py",
+          "line": 47,
+          "function": "test_schema_and_exact_baseline_counts"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_01_public_count_stays_227_and_biological_88",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_bio_static_acceptance.py:31",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_static_acceptance.py",
+          "line": 33,
+          "function": "test_01_public_count_stays_227_and_biological_88"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_02_provider_opt_in_and_correct_domain",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_bio_static_acceptance.py:38",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_static_acceptance.py",
+          "line": 43,
+          "function": "test_02_provider_opt_in_and_correct_domain"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_15_build_lab_loader_are_exactly_synchronized",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_bio_static_acceptance.py:152",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_bio_static_acceptance.py",
+          "line": 153,
+          "function": "test_15_build_lab_loader_are_exactly_synchronized"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_civil_implementation.P5CivilImplementationTest.test_public_catalog_remains_227_and_aggregate",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_civil_implementation.py:81",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_implementation.py",
+          "line": 82,
+          "function": "test_public_catalog_remains_227_and_aggregate"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_civil_implementation.P5CivilImplementationTest.test_version_surfaces_are_010140_loader143",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_civil_implementation.py:87",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_implementation.py",
+          "line": 88,
+          "function": "test_version_surfaces_are_010140_loader143"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_civil_inventory.P5CivilInventoryContractTest.test_all_four_candidates_are_default_disabled",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_civil_inventory.py:53",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_inventory.py",
+          "line": 66,
+          "function": "test_all_four_candidates_are_default_disabled"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_01_exact_public_catalog_shape",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_civil_static_acceptance.py:43",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_static_acceptance.py",
+          "line": 44,
+          "function": "test_01_exact_public_catalog_shape"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_03_all_civil_sources_remain_default_disabled",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_civil_static_acceptance.py:68",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_static_acceptance.py",
+          "line": 78,
+          "function": "test_03_all_civil_sources_remain_default_disabled"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_civil_static_acceptance.py:147",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_static_acceptance.py",
+          "line": 148,
+          "function": "test_11_runtime_and_draft_maps_are_identical"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p5_civil_static_acceptance.P5CivilStaticAcceptanceTest.test_12_version_surfaces_are_010140_loader143",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_civil_static_acceptance.py:150",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_civil_static_acceptance.py",
+          "line": 151,
+          "function": "test_12_version_surfaces_are_010140_loader143"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_pollen_implementation.P5PollenImplementationTest.test_versions_are_synchronized",
+      "result": "error",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_pollen_implementation.py:110",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_pollen_implementation.py",
+          "line": 111,
+          "function": "test_versions_are_synchronized"
+        }
+      ],
+      "exception_type": "AttributeError",
+      "detail_sha256": "fc952c37b66859e2123864eb9a89e2debbeed792d0829851f71755e29d47c0a3"
+    },
+    {
+      "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_07_runtime_and_draft_maps_are_identical",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_pollen_static_acceptance.py:113",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_pollen_static_acceptance.py",
+          "line": 114,
+          "function": "test_07_runtime_and_draft_maps_are_identical"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_11_provider_remains_opt_in_pollen_domain",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_pollen_static_acceptance.py:136",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_pollen_static_acceptance.py",
+          "line": 139,
+          "function": "test_11_provider_remains_opt_in_pollen_domain"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "39625d9ce859e2277e32ea4ac80e8a0ff76173f37803a26491b0ff1c774fbef4"
+    },
+    {
+      "id": "test_p5_pollen_static_acceptance.P5PollenStaticAcceptance.test_12_versions_are_exactly_synchronized",
+      "result": "error",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_pollen_static_acceptance.py:141",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_pollen_static_acceptance.py",
+          "line": 142,
+          "function": "test_12_versions_are_exactly_synchronized"
+        }
+      ],
+      "exception_type": "AttributeError",
+      "detail_sha256": "fc952c37b66859e2123864eb9a89e2debbeed792d0829851f71755e29d47c0a3"
+    },
+    {
+      "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_police_provider_remains_opt_in",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_security_implementation.py:28",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_implementation.py",
+          "line": 30,
+          "function": "test_police_provider_remains_opt_in"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_public_contract_and_candidate_stay_stable",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_security_implementation.py:21",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_implementation.py",
+          "line": 22,
+          "function": "test_public_contract_and_candidate_stay_stable"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_security_implementation.P5SecurityImplementationTest.test_version_surfaces_are_synchronized",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_security_implementation.py:56",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_implementation.py",
+          "line": 57,
+          "function": "test_version_surfaces_are_synchronized"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_01_catalog_227",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_security_static_acceptance.py:22",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_static_acceptance.py",
+          "line": 23,
+          "function": "test_01_catalog_227"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_04_opt_in_only",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_security_static_acceptance.py:36",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_static_acceptance.py",
+          "line": 39,
+          "function": "test_04_opt_in_only"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_11_draft_mirror_kept",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_security_static_acceptance.py:79",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_static_acceptance.py",
+          "line": 80,
+          "function": "test_11_draft_mirror_kept"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "a34135a261b8bdabed90d963ab94d8aaadd9e81754815a8d071cc9c97308dc67"
+    },
+    {
+      "id": "test_p5_security_static_acceptance.P5SecurityStaticAcceptance.test_12_all_build_surfaces_synchronized",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_security_static_acceptance.py:83",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_security_static_acceptance.py",
+          "line": 84,
+          "function": "test_12_all_build_surfaces_synchronized"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_space_astronomy_phase_hotfix.P5SpaceAstronomyPhaseHotfixTest.test_version_surfaces_are_010137_loader140",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_space_astronomy_phase_hotfix.py:41",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_astronomy_phase_hotfix.py",
+          "line": 42,
+          "function": "test_version_surfaces_are_010137_loader140"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_space_diagnostics_hotfix.P5SpaceDiagnosticsHotfixTest.test_build_surfaces_are_010136_loader139",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_space_diagnostics_hotfix.py:36",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_diagnostics_hotfix.py",
+          "line": 37,
+          "function": "test_build_surfaces_are_010136_loader139"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_aurora_time_semantics_preserve_observation_and_forecast_time",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_space_implementation.py:84",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Test sucht eine konkrete ältere _iso_time-Zuweisung; Runtime benutzt inzwischen registrierte Provider-Zeitnormalisierung.",
+      "stage2_plan": "Beobachtungs- und Vorhersagezeit mit echten Normalizer-Fixtures vergleichen; danach äquivalente Funktionsprüfung statt Stringsuche, sofern Semantik belegt gleich bleibt.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_implementation.py",
+          "line": 93,
+          "function": "test_aurora_time_semantics_preserve_observation_and_forecast_time"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "ab39c19816100e5208615dffd316a54e346ed16c558cdb95cf6ab8a05b6eadca"
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_build_lab_and_loader_are_version_synchronized",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_space_implementation.py:127",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_implementation.py",
+          "line": 128,
+          "function": "test_build_lab_and_loader_are_version_synchronized"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_public_catalog_is_227_with_one_aurora_grid_intent",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_space_implementation.py:35",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_implementation.py",
+          "line": 36,
+          "function": "test_public_catalog_is_227_with_one_aurora_grid_intent"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_space_implementation.P5SpaceImplementationTest.test_runtime_and_draft_maps_are_identical",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_space_implementation.py:44",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_implementation.py",
+          "line": 45,
+          "function": "test_runtime_and_draft_maps_are_identical"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p5_space_inventory.P5SpaceInventoryContractTest.test_current_space_provider_set_and_defaults",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_space_inventory.py:42",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Vorhandene Registry-/Providerdefaults weichen von historischen Opt-in-/Rollenanforderungen ab; Freigabe und Netzwerkschranken getrennt prüfen.",
+      "stage2_plan": "Historische Betreiberfreigabe und neue Installationsdefaults gegenüber gespeicherten Entscheidungen sowie wissenschaftlichen Gates nachweisen. Keine Quelle abschalten und kein Opt-in entfernen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_inventory.py",
+          "line": 52,
+          "function": "test_current_space_provider_set_and_defaults"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "65b57bd3607bd4999f9194e86a6f578276ee3679a027f04628a980874befa5ee"
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_01_catalog_is_227_and_existing_space_contracts_are_preserved",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p5_space_static_acceptance.py:45",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_static_acceptance.py",
+          "line": 46,
+          "function": "test_01_catalog_is_227_and_existing_space_contracts_are_preserved"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "dc01763f90d9f6ec845b0e5a79419ea5b752678a73cae9053c1cfa99131a882e"
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_06_observation_and_forecast_time_remain_separate",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_space_static_acceptance.py:98",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Test sucht eine konkrete ältere _iso_time-Zuweisung; Runtime benutzt inzwischen registrierte Provider-Zeitnormalisierung.",
+      "stage2_plan": "Beobachtungs- und Vorhersagezeit mit echten Normalizer-Fixtures vergleichen; danach äquivalente Funktionsprüfung statt Stringsuche, sofern Semantik belegt gleich bleibt.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_static_acceptance.py",
+          "line": 107,
+          "function": "test_06_observation_and_forecast_time_remain_separate"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "ab39c19816100e5208615dffd316a54e346ed16c558cdb95cf6ab8a05b6eadca"
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_11_runtime_and_draft_maps_are_identical",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_p5_space_static_acceptance.py:150",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_static_acceptance.py",
+          "line": 151,
+          "function": "test_11_runtime_and_draft_maps_are_identical"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_p5_space_static_acceptance.P5SpaceStaticAcceptanceTest.test_13_version_surfaces_are_synchronized",
+      "result": "failure",
+      "category": 1,
+      "evidence": [
+        "tests/test_p5_space_static_acceptance.py:165",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Versionsprüfung erwartet alte 0.10-Literale/RegEx statt der manifestbasierten 1.0.3-Version und Loader 333.",
+      "stage2_plan": "Manifest als Produktversion lesen; Backend, Lab und Loader auf echte Konsistenz prüfen, negative Inkonsistenzfälle ergänzen. Keine Runtime-Rückversionierung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p5_space_static_acceptance.py",
+          "line": 166,
+          "function": "test_13_version_surfaces_are_synchronized"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 13,
+          "function": "assert_current_version_surfaces"
+        },
+        {
+          "path": "tests/wr_public_version_contract.py",
+          "line": 8,
+          "function": "_value"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "639dbe5d7ff165f444a515addaffec283df66b19f92ccdb11f071a6023789afd"
+    },
+    {
+      "id": "test_p6_010_island_classification.P6010IslandClassificationTest.test_complete_and_no_unclassified_public_route",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p6_010_island_classification.py:24",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_010_island_classification.py",
+          "line": 28,
+          "function": "test_complete_and_no_unclassified_public_route"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "05a044b6bae9c514ba38ae6f4210d2146e5c5dd1da0eade5bff6a81893a3276f"
+    },
+    {
+      "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_each_public_route_has_actual_candidate",
+      "result": "failure",
+      "category": 6,
+      "evidence": [
+        "tests/test_p6_010_island_inventory.py:27",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "P6-Testinventar enthält keinen vollständigen OPERA-Eintrag, obwohl die eingefrorene Runtime drei OPERA-Capabilities enthält.",
+      "stage2_plan": "OPERA-Inventar, Providerrolle, Resource-/Zeit-/Coverage-Semantik aus zugelassener Herkunft vervollständigen; StopIteration fail-closed in verständliche Vollständigkeitsprüfung überführen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_010_island_inventory.py",
+          "line": 35,
+          "function": "test_each_public_route_has_actual_candidate"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "bcc86c839d874fb7b772c551b97a74cd5c9111e3ce989e0825629ff2bd9405d9"
+    },
+    {
+      "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_schema_and_current_scope",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_p6_010_island_inventory.py:19",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_010_island_inventory.py",
+          "line": 23,
+          "function": "test_schema_and_current_scope"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "2990c619c659511b0c69a761db86061e8c5d9f60aa40580b1d692246c0507d80"
+    },
+    {
+      "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_every_provider_has_concrete_consumer_contract",
+      "result": "error",
+      "category": 6,
+      "evidence": [
+        "tests/test_p6_020_provider_utility.py:29",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "P6-Testinventar enthält keinen vollständigen OPERA-Eintrag, obwohl die eingefrorene Runtime drei OPERA-Capabilities enthält.",
+      "stage2_plan": "OPERA-Inventar, Providerrolle, Resource-/Zeit-/Coverage-Semantik aus zugelassener Herkunft vervollständigen; StopIteration fail-closed in verständliche Vollständigkeitsprüfung überführen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_020_provider_utility.py",
+          "line": 32,
+          "function": "test_every_provider_has_concrete_consumer_contract"
+        }
+      ],
+      "exception_type": "StopIteration",
+      "detail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "test_p6_020_provider_utility.P6020ProviderUtility.test_exact_provider_coverage",
+      "result": "failure",
+      "category": 6,
+      "evidence": [
+        "tests/test_p6_020_provider_utility.py:19",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "P6-Testinventar enthält keinen vollständigen OPERA-Eintrag, obwohl die eingefrorene Runtime drei OPERA-Capabilities enthält.",
+      "stage2_plan": "OPERA-Inventar, Providerrolle, Resource-/Zeit-/Coverage-Semantik aus zugelassener Herkunft vervollständigen; StopIteration fail-closed in verständliche Vollständigkeitsprüfung überführen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_020_provider_utility.py",
+          "line": 23,
+          "function": "test_exact_provider_coverage"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "78a4901e4ec70e3f23d9f37463731a515bdd73abc4d4dfadf13effc93bb863da"
+    },
+    {
+      "id": "test_p6_030_orphan_graph.P6030OrphanGraphTest.test_exact_internal_public_and_provider_sets",
+      "result": "failure",
+      "category": 6,
+      "evidence": [
+        "tests/test_p6_030_orphan_graph.py:21",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "P6-Testinventar enthält keinen vollständigen OPERA-Eintrag, obwohl die eingefrorene Runtime drei OPERA-Capabilities enthält.",
+      "stage2_plan": "OPERA-Inventar, Providerrolle, Resource-/Zeit-/Coverage-Semantik aus zugelassener Herkunft vervollständigen; StopIteration fail-closed in verständliche Vollständigkeitsprüfung überführen.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_p6_030_orphan_graph.py",
+          "line": 30,
+          "function": "test_exact_internal_public_and_provider_sets"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "563ac8fc009034a285b125666e798ab8ba4a914bf8a667dfa1d409e83a120e34"
+    },
+    {
+      "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_every_internal_capability_has_physical_semantics",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_physical_semantics.py:28",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_physical_semantics.py",
+          "line": 61,
+          "function": "test_every_internal_capability_has_physical_semantics"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "7c40313a2d4402974a4817060b03e27c404d74ac64689df12feeed510e74f512"
+    },
+    {
+      "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_explicit_pilot_quantities_match_normalized_contract",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_physical_semantics.py:64",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Abweichung muss gegen die fachlich freigegebene Semantik geklärt werden.",
+      "stage2_plan": "Gezielte Soll-/Ist- und Herkunftsprüfung vor jeder Änderung; keine automatische Übernahme neuerer Runtime als Soll.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_physical_semantics.py",
+          "line": 70,
+          "function": "test_explicit_pilot_quantities_match_normalized_contract"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "a78932769bd5a7687d6791f0d2e5ac04eed392334fe9ae5c897bb1d61fd048a3"
+    },
+    {
+      "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_physical_semantics.py:25",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_physical_semantics.py",
+          "line": 26,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_resource_types.ResourceTypeContractTest.test_every_internal_capability_has_exactly_one_resource_type",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_resource_types.py:38",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_resource_types.py",
+          "line": 57,
+          "function": "test_every_internal_capability_has_exactly_one_resource_type"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "6be9f424ea3f8397fc894aee78d4d6ab8fb7ba8a84a058f5885228032abff0ab"
+    },
+    {
+      "id": "test_resource_types.ResourceTypeContractTest.test_runtime_and_contract_maps_match",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_resource_types.py:35",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_resource_types.py",
+          "line": 36,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_routing_diagnostics_responsive.RoutingDiagnosticsResponsiveTest.test_git_export_is_first_quick_action_and_marks_current_trace",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_routing_diagnostics_responsive.py:116",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Diagnostik-Assertion sucht einen früheren UI-Statusstring.",
+      "stage2_plan": "Archivstatus und Tracebezug funktional prüfen; keine Umbenennung der Runtime nur für den alten Texttest.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_routing_diagnostics_responsive.py",
+          "line": 122,
+          "function": "test_git_export_is_first_quick_action_and_marks_current_trace"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "65d5313c82b872ae2fc1e146748ab614523c0d7de458f14741479d15b07c965e"
+    },
+    {
+      "id": "test_routing_invariants.RoutingInvariantTest.test_every_candidate_has_topic_and_resource_compatible_public_mapping",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_routing_invariants.py:107",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_routing_invariants.py",
+          "line": 123,
+          "function": "test_every_candidate_has_topic_and_resource_compatible_public_mapping"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "6be9f424ea3f8397fc894aee78d4d6ab8fb7ba8a84a058f5885228032abff0ab"
+    },
+    {
+      "id": "test_routing_invariants.RoutingInvariantTest.test_machine_audit_and_runtime_mapping_are_structurally_synchronized",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_routing_invariants.py:138",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_routing_invariants.py",
+          "line": 141,
+          "function": "test_machine_audit_and_runtime_mapping_are_structurally_synchronized"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "2990c619c659511b0c69a761db86061e8c5d9f60aa40580b1d692246c0507d80"
+    },
+    {
+      "id": "test_source_semantics.SourceSemanticsContractTest.test_every_internal_capability_has_source_semantics",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_source_semantics.py:28",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_source_semantics.py",
+          "line": 50,
+          "function": "test_every_internal_capability_has_source_semantics"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "6be9f424ea3f8397fc894aee78d4d6ab8fb7ba8a84a058f5885228032abff0ab"
+    },
+    {
+      "id": "test_source_semantics.SourceSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_source_semantics.py:25",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_source_semantics.py",
+          "line": 26,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_time_semantics.TimeSemanticsContractTest.test_every_internal_capability_has_time_semantics",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_time_semantics.py:34",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_time_semantics.py",
+          "line": 72,
+          "function": "test_every_internal_capability_has_time_semantics"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "6be9f424ea3f8397fc894aee78d4d6ab8fb7ba8a84a058f5885228032abff0ab"
+    },
+    {
+      "id": "test_time_semantics.TimeSemanticsContractTest.test_runtime_and_contract_maps_match",
+      "result": "failure",
+      "category": 7,
+      "evidence": [
+        "tests/test_time_semantics.py:31",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Runtime und Vertragskopie unterscheiden sich. Der formale Drift ist bewiesen, die fachlich autoritative Sollfassung noch nicht.",
+      "stage2_plan": "Vertragsabweichungen feldweise auditieren, insbesondere OPERA RATE/DBZH/History. Nur belegte veraltete Kopien Kategorie 3 zuordnen; echte Semantikabweichungen bleiben eigenes Vertragsgate.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_time_semantics.py",
+          "line": 32,
+          "function": "test_runtime_and_contract_maps_match"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "83fbe76d8274e8c4c4ce794a476e83949b0b5a87554786f41e25856c0f7af349"
+    },
+    {
+      "id": "test_topic_taxonomy.TopicTaxonomyContractTest.test_every_internal_capability_has_valid_topic_assignment",
+      "result": "failure",
+      "category": 2,
+      "evidence": [
+        "tests/test_topic_taxonomy.py:119",
+        "docs/dwd/baseline/PRE-CHANGE.json",
+        "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
+      ],
+      "observed_cause": "Assertion stoppt an einer eingefrorenen historischen Bestandszahl; gemessene Istzahlen sind durch PRE-CHANGE.json und Runtimeinventar belegt.",
+      "stage2_plan": "Historischen Bestands-Sollwert fachlich gegen vollständiges gültiges Inventar prüfen; Mengen-/Semantikprüfungen erhalten und Erweiterungen explizit bilanzieren. Keine reine Zahlenerhöhung.",
+      "stage2_authorized": false,
+      "historically_identical_failure": true,
+      "harmlessness_proven": false,
+      "failure_locations": [
+        {
+          "path": "tests/test_topic_taxonomy.py",
+          "line": 153,
+          "function": "test_every_internal_capability_has_valid_topic_assignment"
+        }
+      ],
+      "exception_type": "AssertionError",
+      "detail_sha256": "6be9f424ea3f8397fc894aee78d4d6ab8fb7ba8a84a058f5885228032abff0ab"
+    }
+  ],
+  "policy": "Klassifikation ist keine Reparatur und keine fachliche Unbedenklichkeitsfreigabe; Kategorie 7 ist ausdrücklich zulässig und bleibt offen."
+}
