@@ -1,57 +1,47 @@
-# WR-DWD-BASELINE-01 – Übergabestatus
+# WR-DWD-BASELINE-01 – R1–R8: Übergabestatus / STOPP
 
-**Aktuelle Iteration: kontrollierte Einzelfreigaben R1–R8 werden umgesetzt.**
-S2-01..06 ist abgenommen. Genehmigter Umfang: [R1-R8-AUFTRAG.md](R1-R8-AUFTRAG.md).
-Aktueller Bericht: [R1-R8-PRUEFBERICHT.md](R1-R8-PRUEFBERICHT.md).
-R3/GBIF bleibt wegen spezieller Opt-in-Pflicht zurückgestellt; R8b nur Untersuchung.
-Die folgende Stufe-2A-Übergabe ist historischer Vorgänger, keine Sperre dieser
-mittlerweile ausdrücklich freigegebenen Einzelarbeiten. Nach CI erneuter STOPP.
+**Christian Köhler – Auftraggeber, ursprünglicher Schöpfer und Projektgründer.**
 
-
-**Christian Köhler – Auftraggeber und ursprünglicher Projektgründer.**
-
-| Feld | Stand |
+| Feld | Verifizierter Stand |
 |---|---|
-| Arbeitsbranch | `feature/dwd-baseline-repair` |
-| Verbindliche Runtimebasis | `4cd553e0140fe61e32a18b1802db6d46ce06f2ce` / WeatherRouter 1.0.3 / Loader 333 |
-| Bestätigte Stufe-1-Übergabe | `e06cac62400f097ff6a85da6291f826aedcdfb96`, durch Christian abgenommen |
-| Stufe 2A / S2-01 und S2-02 | **ABGESCHLOSSEN – STOPP zur Betreiberentscheidung** |
-| Stufe 2B / S2-03..06 | Nur Untersuchung/Gegenproben/Vorschläge, umgesetzt; keine fachliche Reparatur |
-| Weitere Reparaturen | **GESPERRT bis zur Einzelfreigabe** |
-| DWD 2a.2 | **WEITERHIN ZURÜCKGESTELLT** |
-| Alte Dateien | 430/451 unverändert; 21 einzeln verankerte Testdateiausnahmen; alle 183 Runtimeblobs unverändert |
-| Versionsprobleme | 33/33 behoben, final lokal und CI 3.12/3.13 keine zusätzliche Problemidentität |
-| Offene Probleme | 1.171 Tests / 1.097 bestanden / 73 Fehlschläge / ein Fehler / null übersprungen; Struktur-/Mapdrift und Node 206 != 001 bleiben rot |
-| Preservation | **95/95 lokal und je CI 3.12/3.13 bestanden**, einschließlich bisheriger 74 Prüfungen |
-| Recovery | Neuer bestätigter Übergabestand aus Bundle und ZIP tatsächlich wiederhergestellt, LFS geprüft; alte Sicherungen erhalten |
-| Externe Sicherung | Betreiberpaket lokal vorbereitet und gehasht; physisch externe Kopie **nicht durchgeführt** |
-| HA/DRA | Reale Wiederherstellung weiterhin **nicht geprüft**, keine VM kontaktiert |
+| Repository / Branch | `TheDaimos/weather-router-dev-pub` / ausschließlich `feature/dwd-baseline-repair` |
+| Bestätigter Ausgangsstand | `1fc00b07519b9a50975f55141d0e159dbd380d7b` |
+| Geprüfter Codecommit | `707f05229577731f03e86d67719e2bd67504b08d`; danach nur Abschlussdokumentation/Evidenz |
+| Vorige Stufen | Stufe 1, S2-01..06 durch Christian abgenommen; 33 Versionsprobleme unverändert behoben |
+| R1 | Historische Metadaten-Semantik bestätigt; exakt 14 Vertragspfade ergänzt, kein OPERA-Runtimeeingriff |
+| R2 / R6 | Historische Inventare unverändert, explizite additive Delta-Bilanzen/current views und strenge nicht numerische Metadatenprüfungen |
+| R3 | Elf eindeutige Testidentitäten korrigiert; drei GBIF-Identitäten wegen spezieller Domain-Opt-in-Pflicht unverändert zurückgestellt |
+| R4 | Einzige Runtimeänderung: genau eine GVP-Header-URL; andere 182/183 Runtimeblobs unverändert |
+| R5 / R7 / R8a | Autorisierte Verhaltens-/Text-/Katalog-Testkorrekturen umgesetzt, betreffende Runtime unverändert |
+| R8b | Acht Gegenproben und konkreter minimaler Vorschlag; Runtime-/Formatreparatur weiterhin **NICHT freigegeben** |
+| Preservation | **105/105** lokal und je CI Python 3.12/3.13, alle vorherigen 95 Identitäten erhalten |
+| Volle Regression | **1.181 durchgeführt / 1.178 bestanden / drei Fehlschläge / null Fehler / null übersprungen**, lokal und beide CI-Versionen |
+| Historische Probleme | 104/107 behoben, exakt drei GBIF-Probleme verbleiben; keine neue finale Pythonproblemidentität |
+| Node / JS / Distribution | Bestanden; auch alle 18 Mondtests unverändert grün |
+| Struktur | Mapkonflikt behoben; erstmals alte `0.10.0`-Versionsschranke erreicht, Skript unverändert und weiter rot |
+| Öffentliche Gesamt-CI | Weiterhin **ROT**, keine Freigabe behauptet |
+| Recovery | Neuer Ausgangsstand und neuer Code jeweils tatsächlich aus Bundle/ZIP/LFS wiederhergestellt; alle alten Sicherungen erhalten |
+| Externe Sicherung / HA-DRA | Neues Betreiberpaket lokal vorbereitet und intern gehasht; physisch externe Kopie und reale HA-/DRA-Wiederherstellung weiterhin **nicht durchgeführt** |
+| Weitere Reparaturen / DWD 2a.2 | **GESPERRT** bis zur jeweiligen gesonderten Freigabe |
 
-Aktuelle Freigabe: [AUFTRAG-STUFE2A.md](AUFTRAG-STUFE2A.md).
-Änderungen und QA: [PRUEFBERICHT-STUFE2A.md](PRUEFBERICHT-STUFE2A.md).
-Alle 21 Ausnahmen: [PRESERVATION-AUSNAHMEN-STUFE2A.md](PRESERVATION-AUSNAHMEN-STUFE2A.md).
-Offene Identitäten: [STAGE2B-FINDINGS.json](STAGE2B-FINDINGS.json).
-Vorschläge R1..R8: [REPARATURVORSCHLAEGE-STUFE2B.md](REPARATURVORSCHLAEGE-STUFE2B.md).
-Sicherungen: [STAGE2A-RECOVERY.json](STAGE2A-RECOVERY.json), bisheriger [Recovery-Leitfaden](RECOVERY-LEITFADEN.md).
+Aktueller [Auftrag](R1-R8-AUFTRAG.md), [vollständiger Prüfbericht](R1-R8-PRUEFBERICHT.md),
+[einzelne Ausnahmen](R1-R8-EXCEPTIONS.json), [Identitäten/Folgebefunde](R1-R8-FINDINGS.json),
+[R8b-Vorschlag](R8B-AENDERUNGSVORSCHLAG.md), [Recovery und Hashes](R1-R8-RECOVERY.json).
 
-**Geprüfter Code-/Workflowcommit:** `f7ed43eeed7c6e1875bae4b371bce75644b90406`.
-[Preservation/Untersuchung 49108186389](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49108186389)
-und [originaler public-ci 49108186360](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49108186360)
-sind vollständig geprüft. Gesamtworkflows bleiben wegen dokumentierter Restfehler rot.
-Vollnachweise: [STAGE2A-CI-RESULTS.json](STAGE2A-CI-RESULTS.json),
-[STAGE2A-REGRESSION.json](STAGE2A-REGRESSION.json),
-[STAGE2A-PROTECTED-REFS.json](STAGE2A-PROTECTED-REFS.json).
-Der separate Abschlusscommit ändert nur Dokumentation/Evidenz; sein tatsächlicher
-Remote-HEAD wird nach dem Push erneut gelesen und im lokalen Liefernachweis gesichert.
+Öffentliche Nachweise zum exakten Codecommit:
+[Preservation 49134516373](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49134516373),
+[public-ci 49134516438](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49134516438),
+[CI-Artefakte/Jobs](R1-R8-CI-RESULTS.json), [lokale Gesamtregression](R1-R8-REGRESSION.json),
+[unveränderte geschützte Referenzen](R1-R8-PROTECTED-REFS.json).
 
-**VERBINDLICHER STOPP. Auf Christians Einzelfreigabe zu konkreten Vorschlägen warten.**
-Keine Gesamt-CI als grün bezeichnen, solange die dokumentierten Fehler bestehen.
-`feature/dwd-core`, `feature/wr103-release-check`, main, bestehende Tags/Releases,
-private Entwicklungsbranches und PROD VM101 bleiben unverändert.
+**VERBINDLICHER STOPP zur gemeinsamen Prüfung durch Christian, ChatGPT und Claude.**
+Keine eigenständige Folgekorrektur von GBIF-Opt-in, R8b-Export oder dem neu
+sichtbaren historischen Struktur-Versionsgate. Keine Übernahme nach `feature/dwd-core`,
+kein main, keine bestehenden Tags/Releases oder privaten Actions verändert.
+Keine VM kontaktiert, PROD VM101 unangetastet. Keine automatische DWD-Kernfreigabe.
 
-
-Finales Betreiberpaket und dessen SHA256 stehen im Prüfbericht und Recovery-Inventar.
-Es ersetzt keine physisch externe Kopie und keine reale HA-/DRA-Abnahme.
-Die zwei isolierten Fehler des neuen Prüfablaufs in Zwischenrunden (AST-Darstellung,
-vorzeitig erzeugte Ergebnisdatei) sind behoben und offen dokumentiert; im endgültigen
-Stand keine neuen Problemidentitäten. Keine fachlichen Altprüfungen dafür geändert.
+Der separate Abschlusscommit enthält nur Dokumentation/Evidenz. Nach dessen Push
+werden tatsächlicher Remote-HEAD und sauberer Arbeitsbaum erneut geprüft; ein
+zusätzliches finales Bundle und der lokale versionierte Übergabenachweis sichern
+auch diesen Dokumentationsstand. Alle vorherigen Prüfberichte und Aufträge bleiben
+als historische Nachweise unverändert verfügbar.

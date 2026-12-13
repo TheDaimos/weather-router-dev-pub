@@ -5,7 +5,9 @@
 Ausgangsstand `1fc00b07519b9a50975f55141d0e159dbd380d7b`, ausschließlich
 `feature/dwd-baseline-repair` in `TheDaimos/weather-router-dev-pub`.
 Freigabe: [R1-R8-AUFTRAG.md](R1-R8-AUFTRAG.md).
-Code-/CI-/Abschlusscommit werden nach dem tatsächlichen Lauf ergänzt.
+**Umgesetzt und geprüft – verbindlicher STOPP.**
+Geprüfter Codecommit: `707f05229577731f03e86d67719e2bd67504b08d`.
+Abschließende Dokumentation folgt separat; keine Codeänderung seit diesem Stand.
 
 ## Umsetzung und Freigabegrenzen
 
@@ -88,10 +90,10 @@ Keine alten Tests gelöscht, deaktiviert oder übersprungen.
 
 ## Aktuelle lokale Ergebnisse
 
-| Prüfung | Ergebnis vor öffentlicher Commitprüfung |
+| Prüfung | Endgültiges Ergebnis |
 |---|---|
 | Frühere Preservation-Matrix | Alle 95 Identitäten unverändert vorhanden und bestanden |
-| Neue Gegenproben | Zehn zusätzliche Prüfungen, einschließlich R4-HTTP, genauer 14-Pfade-Differenz, negativer Semantik-/Ausnahmekontrollen und R8b-Grenzen |
+| Neue Gegenproben | Zehn zusätzliche bestandene Prüfungen, einschließlich R4-HTTP, genauer 14-Pfade-Differenz, negativer Semantik-/Ausnahmekontrollen und R8b-Grenzen |
 | Volle Pythonregression | **1.181 durchgeführt, 1.178 bestanden, drei Fehlschläge, null Fehler, null übersprungen** |
 | Historische Problemidentitäten | 33 früher behoben + 71 jetzt behoben = 104/107; exakt drei GBIF-Identitäten bleiben zurückgestellt |
 | Node-Exporttest | Bestanden, einschließlich Archivzielschutz, echter Katalognummer und fehlender unbekannter Nummer |
@@ -103,8 +105,8 @@ Deltahelper und zwei fehlende Testhelper-Imports durch die volle Regression
 aufgedeckt und korrigiert. Diese waren Prüfcodeschnittstellenfehler, keine
 Runtime-/Providerregression. Die Endregression muss ausschließlich die drei
 unverändert zurückgestellten GBIF-Probleme enthalten; keine neue Pythonidentität
-darf als grüner Abschluss verdeckt werden. Öffentliche CI und exakter Code-SHA
-werden nach dem Commit ergänzt, beide Gesamtworkflows bleiben bei Restfehlern rot.
+darf als grüner Abschluss verdeckt werden. Öffentliche CI für den exakten Commit bestätigt beide Pythonversionen; beide
+Gesamtworkflows bleiben wegen der zurückgestellten Restfehler rot.
 
 ## Offene Einzelfälle
 
@@ -134,10 +136,77 @@ Vor Änderungen neuen, tatsächlich wiederhergestellten Checkpoint angelegt:
 `C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-prechange-1fc00b0`.
 Bundle und Quell-ZIP: 488 Dateien, alle 183 damaligen Runtimeblobs, 38 separat
 überprüfte LFS-Payloads. Commit, Tree und Blobidentitäten stimmen überein.
-Alle früheren Sicherungen bleiben erhalten. Für den geprüften neuen Code folgt
-ein zusätzlicher Checkpoint, kein Überschreiben des originalen 1.0.3-Pakets.
+Alle früheren Sicherungen bleiben erhalten. Der geprüfte neue Code ist zusätzlich aus Bundle und ZIP tatsächlich wiederhergestellt:
+`C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-code-707f052`, 503 Dateien, 183 Runtimekomponenten,
+38 LFS-Payloads. Alle Blobs entsprechen dem neuen Codecommit; genau ein Runtimeblob
+weicht wegen R4 vom Original ab. Originales 1.0.3-Paket nicht überschrieben.
 
 Keine physisch externe Kopie und keine reale HA-/DRA-Wiederherstellung behauptet.
 Keine VM angesprochen. Nach finaler lokaler/öffentlicher Prüfung, Abschlussbericht,
 Commit und Remote-HEAD-Abgleich **verbindlicher STOPP**. Keine Übernahme nach
 `feature/dwd-core`, kein main/Tag/Release/PR/Merge und keine DWD-Kernfreigabe.
+
+
+## Endgültige öffentliche CI und Integrität
+
+- [Preservation/Untersuchung – Run 49134516373](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49134516373):
+  **105/105** je Python 3.12/3.13 erfolgreich, einschließlich aller 95 bisherigen
+  Prüfidentitäten und zehn neuer Gegenproben. Gesamttestschritt bleibt rot wegen
+  exakt der drei unverändert zurückgestellten GBIF-Fehlschläge.
+- [Originaler public-ci – Run 49134516438](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49134516438):
+  je **1.181/1.178/3/0/0**. Moon 18/18, Distribution-Guard, JS-Syntax und der
+  originale Node-Exporttest erfolgreich. Strukturprüfung scheitert an der alten
+  0.10.0-Versionsbedingung. Keine neue Gesamt-CI-Freigabe behauptet.
+- Die vier tatsächlichen CI-Artefakt-ZIPs wurden heruntergeladen, ihre SHA256
+  mit GitHub-Metadaten verglichen und Inhalte/Identitäten unabhängig geprüft.
+  [R1-R8-CI-RESULTS.json](R1-R8-CI-RESULTS.json) enthält exakte Job-/Artefaktbelege.
+  [R1-R8-REGRESSION.json](R1-R8-REGRESSION.json) ist die lokale volle Regression
+  zum gleichen Commit. Keine neue finale Pythonproblemidentität, keine Skips.
+- Ursprüngliche Strukturprüfung und ursprünglicher `public-ci` wurden nicht
+  geändert. Der vorhandene branchgebundene Preservation-Workflow trägt noch
+  seinen historischen Namen „Stage 2A“, prüft über das weiterentwickelte Gate
+  aber explizit den aktuellen R1–R8-Code. Kein privater Action-Lauf gestartet.
+- [R1-R8-RECOVERY.json](R1-R8-RECOVERY.json) erfasst zusätzliche Sicherungen und
+  Hashes. Sämtliche **74** bisherigen Artefakthashes wurden erneut bestätigt.
+  Geschützte öffentliche Branches und FINAL-Tags wurden erneut remote gelesen
+  und unverändert bestätigt; der Abschluss-HEAD wird nach dem Push erneut gelesen.
+
+## Tatsächlich ausgeführte Befehle
+
+```powershell
+python -B scripts/dwd_baseline/preservation.py --functional
+python -B scripts/dwd_baseline/regression.py --output <Prüfverzeichnis-außerhalb-des-Checkouts>/full-regression.json
+python -B scripts/verify_m2_structure.py
+python -B tests/wr_public_distribution_guard.py
+node tests/test_git_export_frontend.cjs
+node scripts/dwd_baseline/r8b_counterprobe.cjs
+Get-ChildItem custom_components/weather_router/frontend -Filter *.js | ForEach-Object { node --check $_.FullName }
+```
+
+Gesamtregression und Strukturprüfung behalten ihren Fehlerexit. Kein Installieren
+auf einer VM, kein tatsächlicher Git-Export und keine Consumer-/Geräte-Realabnahme.
+Für die unabhängige Übernahme liegen alle Quell-/Teständerungen, exakte Dateiausnahmen,
+aktuelle Inventaransichten, verbleibende Identitäten und Reparaturempfehlungen im
+Arbeitsbranch. Weiter offen sind nur die expliziten Folgeentscheidungen zu GBIF,
+R8b und dem neu erreichten historischen Struktur-Versionsgate.
+
+
+## Aktualisiertes Betreiberpaket und Abschlusscheckpoint
+
+`C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-R1-R8-707f052/WR-DWD-Recovery-Operator-R1-R8-707f052.zip`
+
+SHA256: **7f3c3b7a4af37afbb9140f287f8f7da763a7d5b609ff69905f8e4ad3e7a0f36c**.
+483.612.850 Bytes, ZIP-CRC und alle 20 enthaltenen Artefakthashes geprüft.
+Enthält das bisherige vollständige Recovery-Paket mit Originalinstallationspaket,
+Rückfallquellen und Offline-Wheels, zusätzlich den tatsächlich wiederhergestellten
+neuen Code (Bundle/Quell-ZIP/LFS), vier endgültige CI-Artefakte und Abschlussbefunde.
+Dies ist eine Quell-/Prüfsicherung, **kein neues Installationspaket oder Release**.
+`SHA256SUMS.txt` und `TRANSFER-MANIFEST.json` liegen daneben. Externe physische
+Kopie weiterhin nicht durchgeführt; keine reale HA-/DRA-Wiederherstellung.
+
+Der endgültige Dokumentations-HEAD wird nach dem Push erneut gelesen und ein
+zusätzliches vollständiges Bundle mit geschützten Branchreferenzen außerhalb
+des Arbeitsbaums erzeugt. Hashes, sauberer Arbeitsbaum, getesteter Codecommit
+und tatsächlicher Remote-HEAD stehen im versionierten lokalen Übergabenachweis.
+Seit geprüftem Codecommit 707f052 werden ausschließlich Dokumentation und
+Evidenz ergänzt. **STOPP zur gemeinsamen Prüfung.**

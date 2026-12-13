@@ -26,3 +26,15 @@ Stufe 2 und DWD 2a.2 bleiben gesperrt/zurückgestellt.
 - Sämtliche 74 offenen Identitäten und 14 Map-Pfade untersucht; R1..R8 zur gesonderten Freigabe vorgelegt. Öffentliche CI für f7ed43e: 95/95 gezielte Prüfungen je Python 3.12/3.13; Gesamtregression 1171/1097/73/1/0 weiterhin rot. Keine neue finale Problemidentität. Zwischenrunden mit AST-/Ergebnisdatei-Prüffehlern und deren gezielten Korrekturen vollständig dokumentiert.
 - Endgültigen Code aus Bundle/ZIP/LFS wiederhergestellt, finales externes Betreiberpaket separat erzeugt und intern gehasht; physische externe Kopie und reale HA-/DRA-Abnahme bleiben offen.
 - STOPP zur Betreiberentscheidung; nur Dokumentation seit geprüftem Commit.
+
+
+## 13.12.2026 – kontrollierte Einzelfreigaben R1–R8
+
+- Historische OPERA-Metadatensemantik und allgemeine FINAL-Neuinstallationspolicy anhand geschützter Dokumentanker verifiziert, ohne private Text-/Quellkopien.
+- R1 exakt 14 fehlende Metadaten-Vertragspfade; R2 datierte Inventare erhalten, explizite Delta-Bilanzen und aktuelle P6-Ansichten; R6 nicht numerische OPERA-Metadaten streng geprüft.
+- R3 elf Default-Testidentitäten korrigiert, drei GBIF-Opt-in-Identitäten ausdrücklich unverändert zurückgestellt. Keine Registry-/Defaultänderung.
+- R4 ausschließlich GVP-HTTP-Identifikationslink auf offizielles öffentliches Projekt; die weiteren 182 Runtimeblobs unverändert. Kein Manifest-/Loader-/Revisionswechsel.
+- R5/R7/R8a freigegebene Verhaltens-/Text-/Katalog-Assertions korrigiert; R8b acht reale Funktionsgegenproben mit synthetischen Kontrollen und separater Änderungsvorschlag, keine Runtime-/Formatreparatur.
+- Code 707f052: 105/105 Preservation/Gegenproben lokal und je CI 3.12/3.13; volle Regression 1181/1178/3/0/0. Node/JS/Distribution/Mond bestanden. Struktur erreicht nun alte 0.10.0-Schranke; Gesamt-CI bleibt rot.
+- Ausgangsstand und Code aus neuen Bundle-/ZIP-/LFS-Checkpoints tatsächlich wiederhergestellt, alte 74 Artefakthashes bestätigt, aktualisiertes Betreiberpaket gehasht. Externe physische Kopie und reale HA-/DRA-Abnahme offen.
+- Abschlussdokumentation folgt separat ohne Codeänderung; verbindlicher STOPP. Keine Übernahme, kein Release, kein DWD-Kern.

@@ -1,0 +1,148 @@
+{
+  "creator": "Christian Köhler",
+  "handoff_commit": "1fc00b07519b9a50975f55141d0e159dbd380d7b",
+  "tested_code_commit": "707f05229577731f03e86d67719e2bd67504b08d",
+  "previous_74_artifact_hashes_reverified": true,
+  "prechange_git_zip_restore": {
+    "source_files": 488,
+    "runtime_blobs_identical": 183,
+    "lfs_payloads": 38,
+    "tree": "0487aaa5ccf056d6b1e0ff10d7456100f573378e"
+  },
+  "new_code_git_zip_restore": {
+    "source_files": 503,
+    "runtime_components": 183,
+    "runtime_blobs_identical_to_baseline": 182,
+    "authorized_runtime_blob_url_only": 1,
+    "lfs_payloads": 38,
+    "tree": "46b6c3b9f59ecb1a5e68c8de2c40861ffff94f30"
+  },
+  "ha_dra_restore_tested": false,
+  "physical_external_copy": "NOT_PERFORMED; updated complete operator transfer package prepared and internally verified locally",
+  "artifacts": [
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-prechange-1fc00b0/source.bundle",
+      "bytes": 2450270,
+      "sha256": "4796a69fb260909254a961cd6b27b868b2a355c25e96cfecb50d926024b24b33"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-prechange-1fc00b0/source.zip",
+      "bytes": 2950292,
+      "sha256": "b1163ba5e4a8dcb94094bdf4b6618b206b783904619338c6d357aef52b1e8739"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-prechange-1fc00b0/lfs.zip",
+      "bytes": 91167895,
+      "sha256": "509db1894e0d601570173901c14916f94c8fa4f4352be97e4a68e20c510a4131"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-prechange-1fc00b0/inventory.json",
+      "bytes": 119797,
+      "sha256": "879ee8fec8033bf2044d328ec8f2593e0206e537f70ca5173ba17f011f74c8b6"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-prechange-1fc00b0/restore-result.json",
+      "bytes": 292,
+      "sha256": "49108b8f82e94572634eeef829a693e721e2825278f6c46f732382f5b7acb6c9"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-code-707f052/source.bundle",
+      "bytes": 2581215,
+      "sha256": "9b4b5080c1ff247aabac1a3053b1c3c77c7b0c659e2b6106320c8e414e16dcbe"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-code-707f052/source.zip",
+      "bytes": 3071027,
+      "sha256": "56e2790392f68b97363234166b292f6aa570b57d7503c5154f2614baf6ac9b67"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-code-707f052/lfs.zip",
+      "bytes": 91167895,
+      "sha256": "ed85450cb9bf39558f4a65730a7b0107bfeb5b29b2b088ee1031d3e69e92a05c"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-code-707f052/inventory.json",
+      "bytes": 123227,
+      "sha256": "dcec3f17dff6df20d4a20a37ef3c64ec1ff35d0b57bf8eca890fd481a916f9a8"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-code-707f052/restore-result.json",
+      "bytes": 292,
+      "sha256": "a22fd4e3a8750e9419e43783fbfd9609296b9e5f794219cbcb8b78668d67fb22"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-r1-r8-707f052/49134516373-dwd-baseline-stage2a-3.12.zip",
+      "bytes": 30466,
+      "sha256": "b7539eb741c865a379dd909ac0d66555969b01de347fe9bce7028abc4634fd8d"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-r1-r8-707f052/49134516373-dwd-baseline-stage2a-3.13.zip",
+      "bytes": 30525,
+      "sha256": "0d7da1027d02f7394eb1d2b1ec76bb0b67aeec6432205e228b46d418e89edde3"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-r1-r8-707f052/49134516438-weather-router-public-ci-3.12.zip",
+      "bytes": 24522,
+      "sha256": "2ca1ffdab35e8826ac4a689f611bb747909a9d68a5c3d4701e8d58a7f3318f70"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-r1-r8-707f052/49134516438-weather-router-public-ci-3.13.zip",
+      "bytes": 24573,
+      "sha256": "1355618c8804a7535133e19fddb3677278e27a56a8286d35073206d834465038"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-r1-r8-707f052/CI-R1-R8.json",
+      "bytes": 24333,
+      "sha256": "027884cdac414101fd5a2c369d4f32ed802f70c5087cbc84f21eb1ac5bef7fca"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-local-results-707f052/r1-r8-preservation-707f052.log",
+      "bytes": 18443,
+      "sha256": "b53e98fb69ace8f0e56f3ad4feb3f4d2bda9e972d7ecdcabbc2a152a02aa95eb"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-local-results-707f052/r1-r8-regression-707f052.json",
+      "bytes": 1710,
+      "sha256": "0594ba65a9de6a5be1519e4dffc4622336e3d17b3e86b1b46047a0c3e90de38a"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-local-results-707f052/r1-r8-regression-707f052.log",
+      "bytes": 198425,
+      "sha256": "d1b6335e1c8526be5053e6e0cc40f87ea081e7cfc87189f0220af351f80d5189"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-local-results-707f052/r1-r8-structure.log",
+      "bytes": 71,
+      "sha256": "baabcb33991126953389632810be537c2135c8d65c4754cdbd6966263b8e68a9"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R1-R8-local-results-707f052/r8b-counterprobes.json",
+      "bytes": 2803,
+      "sha256": "e0b1f348f8164ecdee1bdf0c6e3daf6ddee9faaa9cd672f3aa4e9bb92a15bbdd"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-r1-r8-707f052/PROTECTED-REMOTE-REFS.json",
+      "bytes": 691,
+      "sha256": "7a9b7a2cc07a11b0294f9949533f6f2093bd2d472c38e98227ce36d8cf8d7e85"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-R1-R8-707f052/SHA256SUMS.txt",
+      "bytes": 110,
+      "sha256": "c77dc9941ce4662e325df2302eae86f458ec81488f145baff3c2e8d220063fdd"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-R1-R8-707f052/TRANSFER-MANIFEST.json",
+      "bytes": 3692,
+      "sha256": "4bfc8fc8c0e278af58acbf500e09e36984da6f537482e2bc41b5d95782fa2085"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-R1-R8-707f052/WR-DWD-Recovery-Operator-R1-R8-707f052.zip",
+      "bytes": 483612850,
+      "sha256": "7f3c3b7a4af37afbb9140f287f8f7da763a7d5b609ff69905f8e4ad3e7a0f36c"
+    }
+  ],
+  "operator_package_entries_hash_verified": 20,
+  "operator_package_sha256": "7f3c3b7a4af37afbb9140f287f8f7da763a7d5b609ff69905f8e4ad3e7a0f36c",
+  "operator_package_bytes": 483612850,
+  "final_documentation_bundle": "Additional reviewed-R1-R8-final.bundle and actual remote HEAD verification recorded outside worktree after final documentation commit."
+}

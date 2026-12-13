@@ -1,0 +1,51 @@
+{
+  "source_commit": "707f05229577731f03e86d67719e2bd67504b08d",
+  "python": "3.12.10",
+  "run": 1181,
+  "passed": 1178,
+  "failures": 3,
+  "errors": 0,
+  "skipped": 0,
+  "problems": [
+    {
+      "id": "test_p5_bio_intent_design.P5BioIntentDesignTest.test_opt_in_and_dynamic_admin_query_are_kept_separate",
+      "result": "failure",
+      "exception": "AssertionError",
+      "locations": [
+        {
+          "path": "tests/test_p5_bio_intent_design.py",
+          "line": 83,
+          "function": "test_opt_in_and_dynamic_admin_query_are_kept_separate"
+        }
+      ],
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    },
+    {
+      "id": "test_p5_bio_inventory.P5BioInventoryContractTest.test_exact_provider_identity_and_opt_in_gate",
+      "result": "failure",
+      "exception": "AssertionError",
+      "locations": [
+        {
+          "path": "tests/test_p5_bio_inventory.py",
+          "line": 56,
+          "function": "test_exact_provider_identity_and_opt_in_gate"
+        }
+      ],
+      "detail_sha256": "ab8e006f6910bac4841eb14d56d1882bfd6486e4cbfc246f588324ca4c628ff3"
+    },
+    {
+      "id": "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_02_provider_opt_in_and_correct_domain",
+      "result": "failure",
+      "exception": "AssertionError",
+      "locations": [
+        {
+          "path": "tests/test_p5_bio_static_acceptance.py",
+          "line": 45,
+          "function": "test_02_provider_opt_in_and_correct_domain"
+        }
+      ],
+      "detail_sha256": "92e2305db90d14d2332410b86d68e493e223c846553885d97e1fda49d37337ee"
+    }
+  ],
+  "full_regression_green": false
+}

@@ -777,5 +777,14 @@
       "repair_authorized": false
     }
   ],
-  "runtime_change_scope": "Only one GVP User-Agent URL, no provider logic change."
+  "runtime_change_scope": "Only one GVP User-Agent URL, no provider logic change.",
+  "final_tested_code_commit": "707f05229577731f03e86d67719e2bd67504b08d",
+  "final_counts_each_local_and_ci_py312_py313": {
+    "run": 1181,
+    "passed": 1178,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 0
+  },
+  "preservation_each": 105
 }
