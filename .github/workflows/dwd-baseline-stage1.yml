@@ -31,15 +31,15 @@ jobs:
           mkdir -p stage1-results
           set -o pipefail
           python -B scripts/dwd_baseline/preservation.py --functional 2>&1 | tee stage1-results/preservation.log
-      - name: Reproduce read-only semantic counterprobes (no repair approval)
-        if: always()
-        run: python -B scripts/dwd_baseline/investigate.py --output stage1-results/semantic-counterprobes.json
       - name: Preserve the full regression outcome without suppressing failures
         if: always()
         env:
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
           python -B scripts/dwd_baseline/regression.py --output stage1-results/full-regression.json > stage1-results/full-regression.log 2>&1
+      - name: Reproduce read-only semantic counterprobes (no repair approval)
+        if: always()
+        run: python -B scripts/dwd_baseline/investigate.py --output stage1-results/semantic-counterprobes.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

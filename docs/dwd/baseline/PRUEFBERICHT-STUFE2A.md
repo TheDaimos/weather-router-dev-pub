@@ -79,6 +79,17 @@ Gegenproben unterscheiden leere Liste/None und geänderte Assertion-Werte.
 Keine Altassertion oder Runtime wird zur Behebung dieses Prüfcodefehlers geändert.
 Abschließende erneute CI für beide Pythonversionen ist Pflicht.
 
+Zweiter isolierter Workflowbefund: Der neue Gegenproben-Schritt schrieb sein
+JSON vor der Gesamtregression in den Checkout. Der unverändert strenge
+Bestandsschutz verweigerte diese unversionierte Ergebnisdatei korrekt als
+`unapproved_addition:stage1-results/semantic-counterprobes.json`. Dadurch gab es
+im eigenen Workflow eine weitere neue Testidentität, auch unter Python 3.12.
+Sie betrifft kein Modul/keinen Vertrag. Der originale `public-ci` erzeugt diese
+Datei nicht. Korrektur ausschließlich im neuen Workflow: Gegenprobenergebnis
+**nach** der Gesamtregression erzeugen. Kein zusätzliches Dateipräfix freigegeben,
+keine alte `.gitignore` geändert, keine Assertion abgeschwächt. Die Zwischenläufe
+werden einschließlich ihrer tatsächlich zusätzlichen Identitäten dokumentiert.
+
 ## Fachliche Untersuchung
 
 [STAGE2B-FINDINGS.json](STAGE2B-FINDINGS.json) erfasst jede der 107 historischen
