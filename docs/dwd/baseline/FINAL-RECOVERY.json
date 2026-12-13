@@ -1,0 +1,159 @@
+{
+  "creator": "Christian Köhler",
+  "handoff_commit": "ae18b4239c8957efa390a285e79b392bb2d34dde",
+  "tested_code_commit": "378aadcad63da15a25cd271ea0606adf597df1a1",
+  "old_99_artifact_hashes_reverified": true,
+  "prechange_git_zip_restored": {
+    "source_files": 507,
+    "runtime_components": 183,
+    "lfs_payloads": 38,
+    "tree": "5786807b3fd7d03ba8100bf8f8b2ee69cea126a0"
+  },
+  "new_code_git_zip_restored": {
+    "source_files": 519,
+    "runtime_components": 183,
+    "lfs_payloads": 38,
+    "tree": "7fb12e3acfcb26099cbc91726c006445fb283088",
+    "original_runtime_blobs_identical": 181,
+    "authorized_runtime_changes": [
+      "prior GVP header URL retained",
+      "current _rdGitExport only"
+    ]
+  },
+  "ha_dra_real_restore_tested": false,
+  "physical_external_copy": "NOT_PERFORMED",
+  "artifacts": [
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R9-R8b-R10-prechange-ae18b42/source.bundle",
+      "bytes": 2589579,
+      "sha256": "37f625e7207c007bde1463d779cd638a6df2f5b60bada8c6f46f269a5beaa063"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R9-R8b-R10-prechange-ae18b42/source.zip",
+      "bytes": 3079550,
+      "sha256": "04bf771952ba5427ad5b3fad9c329e7079411160c8a26414cfe8727c28a056c8"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R9-R8b-R10-prechange-ae18b42/lfs.zip",
+      "bytes": 91167895,
+      "sha256": "9489a025eaa5b978ba0b8edcacb74549e4be168c2fd5d538681685753688245c"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R9-R8b-R10-prechange-ae18b42/inventory.json",
+      "bytes": 124137,
+      "sha256": "d2f2617ef5a13021d87b9599a169aa3eadb7b3533700fa5090061db2e20c51b9"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/R9-R8b-R10-prechange-ae18b42/restore-result.json",
+      "bytes": 292,
+      "sha256": "d0c8d3b7d6151abd9795aa36ab562d1363e2ce588a05f984f6d23f8db7f2a9f8"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/final-code-378aadc/source.bundle",
+      "bytes": 2635789,
+      "sha256": "b48ad1c898b3d88b6c92873e06d539b80f6e3040f3a130944e59289a810d1416"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/final-code-378aadc/source.zip",
+      "bytes": 3127451,
+      "sha256": "3336e7458318a80fd788099daa212f3ea97bcd7eb4f399c5fe60c8e5e7937626"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/final-code-378aadc/lfs.zip",
+      "bytes": 91167895,
+      "sha256": "db6b781e8f003d4817dbc28c1a0df2432ce628a85b745ee3a24c8d7157451b3b"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/final-code-378aadc/inventory.json",
+      "bytes": 126881,
+      "sha256": "1bff983c088a287bde60964c49306fa179533ee0cefce31e30bb5ec9020a7a83"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/final-code-378aadc/restore-result.json",
+      "bytes": 292,
+      "sha256": "55ab8b8c314b1e705895f87fc960f2055aaacc44de893034ce19f26a71643c96"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-final-378aadc/49138637717-weather-router-public-ci-3.12.zip",
+      "bytes": 24761,
+      "sha256": "0efc2fb3d4ee2c3353c9c37abaac776c5d5d024771444831adc36a7b4aae0a94"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-final-378aadc/49138637717-weather-router-public-ci-3.13.zip",
+      "bytes": 24813,
+      "sha256": "4be6ba4a0388ae9903a3dfaffd4ffc31d984cc4e49bdd77b674d17f774b7cbb3"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-final-378aadc/49138637819-dwd-baseline-stage2a-3.12.zip",
+      "bytes": 31403,
+      "sha256": "0a2ace339c9e4734f0bf1fdf271eae2d9600861a16a469e1b82a4e33e42db4b7"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-final-378aadc/49138637819-dwd-baseline-stage2a-3.13.zip",
+      "bytes": 31070,
+      "sha256": "f76659a7f4ee1d1bbe6d719097b54d872f5c928c5658ea182f4876c863853253"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-final-378aadc/CI-FINAL.json",
+      "bytes": 24325,
+      "sha256": "a5cc16cccc9032132d8873c716b4f19403534c05ed28dd3e161e78454b0df52e"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/final-local-results-378aadc/final-node-export.log",
+      "bytes": 93,
+      "sha256": "e654c064a132331247e4d33fd0a170a0ab8587ccdd54ddde09226bfed092ed12"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/final-local-results-378aadc/final-preservation-378aadc.log",
+      "bytes": 20629,
+      "sha256": "869c89ebf84bebf8539aeb13476cd80dddf820e8d28cc5844ccf82c0083c6ea6"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/final-local-results-378aadc/final-regression-378aadc.json",
+      "bytes": 1710,
+      "sha256": "a52fb9d50f0b72509582d86ad53f6030942e439581e42bd5c436e0bc53f3bc56"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/final-local-results-378aadc/final-regression-378aadc.log",
+      "bytes": 200481,
+      "sha256": "6ddfb373d691c912b93a599052ad051f49e7a13a0e230ad409a06ff05c04a45f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/final-local-results-378aadc/final-structure.log",
+      "bytes": 50,
+      "sha256": "9b6d3c43fd78315d6d52af37857f2cd8e9b5997b56ae03b1d9cac7645d20c0d6"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-final-378aadc/PROTECTED-REMOTE-REFS.json",
+      "bytes": 691,
+      "sha256": "7a9b7a2cc07a11b0294f9949533f6f2093bd2d472c38e98227ce36d8cf8d7e85"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-final-378aadc/WR-DWD-Recovery-Operator-final-378aadc.zip",
+      "bytes": 581264482,
+      "sha256": "4042433aae1789cc89405d0a761357175503afa9cdabd75523799b2f4d684e88"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-final-378aadc/TRANSFER-MANIFEST.json",
+      "bytes": 6398,
+      "sha256": "2a4a3ec6c5dca112fd613fad85cb2bc36b3f4ed10a155c5a38a55a2d543d6254"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-final-378aadc/SHA256SUMS.txt",
+      "bytes": 109,
+      "sha256": "b8064f501374493a4f1b332a5b48b2bd8b6e4dcd8bc4469f46d78f8bab954376"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-final-378aadc/README.md",
+      "bytes": 2345,
+      "sha256": "15cf643ffbe481d491aa4d9f6f331db1d39e2129de20a8f35ef5afeb846b1389"
+    }
+  ],
+  "operator_transfer": {
+    "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-final-378aadc/WR-DWD-Recovery-Operator-final-378aadc.zip",
+    "bytes": 581264482,
+    "sha256": "4042433aae1789cc89405d0a761357175503afa9cdabd75523799b2f4d684e88",
+    "internal_crc_and_sha256_verified": true,
+    "physical_external_copy": "NOT_PERFORMED"
+  }
+}

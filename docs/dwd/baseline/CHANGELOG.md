@@ -38,3 +38,13 @@ Stufe 2 und DWD 2a.2 bleiben gesperrt/zurückgestellt.
 - Code 707f052: 105/105 Preservation/Gegenproben lokal und je CI 3.12/3.13; volle Regression 1181/1178/3/0/0. Node/JS/Distribution/Mond bestanden. Struktur erreicht nun alte 0.10.0-Schranke; Gesamt-CI bleibt rot.
 - Ausgangsstand und Code aus neuen Bundle-/ZIP-/LFS-Checkpoints tatsächlich wiederhergestellt, alte 74 Artefakthashes bestätigt, aktualisiertes Betreiberpaket gehasht. Externe physische Kopie und reale HA-/DRA-Abnahme offen.
 - Abschlussdokumentation folgt separat ohne Codeänderung; verbindlicher STOPP. Keine Übernahme, kein Release, kein DWD-Kern.
+
+## 13.12.2026 – abschließende Restfehlerbearbeitung R9 / R8b / R10
+
+- Bestätigten ae18b42-Ausgangsstand erneut gesichert und tatsächlich aus Bundle/ZIP/LFS wiederhergestellt; vorherige 99 Artefakthashes bestätigt.
+- R9 nur Produktversionsprüfungen modernisiert; alle übrigen Strukturprüfungen durch AST-Gegenprobe erhalten. Jetzt erreichter historischer 38/39-Inventarbefund dokumentiert, nicht repariert.
+- R8b nur `_rdGitExport` geändert: Testmetadaten kopieren, alte Nummer aus Kopie entfernen, ausschließlich registrierte gültige historische Nummer erneut setzen. Backend/Schemas/Archive unverändert; begrenzte Frontendwirkung dokumentiert.
+- R10 mit zehn synthetischen HTTP-/HA-Fällen und echten unveränderten Funktionen untersucht: Fall B bestätigt. Drei historische GBIF-Testidentitäten unverändert rot; minimalen Vorschlag ohne Runtimeänderung vorgelegt.
+- Codecommit 378aadcad63da15a25cd271ea0606adf597df1a1: 115/115 Preservation; volle Regression 1191/1188/3/0/0 lokal und öffentlich Python 3.12/3.13. Node/JS/Verteilungsschutz/18 Mondtests bestanden; Gesamt-CI bleibt rot.
+- Neuen Code aus Bundle/ZIP/LFS tatsächlich wiederhergestellt: 519 Quelldateien, 183 Runtimekomponenten, 38 LFS-Payloads. 181/183 Originalruntimeblobs identisch; genehmigte GVP-URL unverändert, nur neue Frontendfunktion zusätzlich.
+- Finale CI-/Recovery-/Integritätsnachweise dauerhaft dokumentiert; Betreibertransfer lokal vorbereitet. Physisch externe Kopie und reale HA-/DRA-Wiederherstellung offen. Verbindlicher STOPP.

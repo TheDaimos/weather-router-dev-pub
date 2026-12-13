@@ -1,0 +1,30 @@
+{
+  "creator": "Christian Köhler",
+  "tested_code_commit": "378aadcad63da15a25cd271ea0606adf597df1a1",
+  "counts_each_local_ci_py312_py313": {
+    "run": 1191,
+    "passed": 1188,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 0
+  },
+  "preservation_each": 115,
+  "prior_105_preserved": true,
+  "historical_python_identities_resolved": 104,
+  "remaining_python_ids": [
+    "test_p5_bio_intent_design.P5BioIntentDesignTest.test_opt_in_and_dynamic_admin_query_are_kept_separate",
+    "test_p5_bio_inventory.P5BioInventoryContractTest.test_exact_provider_identity_and_opt_in_gate",
+    "test_p5_bio_static_acceptance.P5BioStaticAcceptance.test_02_provider_opt_in_and_correct_domain"
+  ],
+  "new_python_problem_ids": [],
+  "r9_product_version_issue": "resolved with shared manifest-based helper; all nonversion checks preserved",
+  "new_structure_issue": {
+    "id": "STRUCTURE-REGISTRY-38-39",
+    "message": "provider registry: expected 38 providers, got 39",
+    "classification": "historical inventory assertion, after R9 now reached; protected 39-provider runtime including OPERA unchanged",
+    "repair_authorized": false
+  },
+  "r8b": "authorized function fixed; eight prior cases, eleven extra negative cases and trace sequence/inflight capture verified",
+  "r10": "FALL_B; ordinary disabled/profile gates effective, explicit special opt-in absent in fresh defaults; no runtime or historical-test correction",
+  "further_runtime_work_authorized": false
+}

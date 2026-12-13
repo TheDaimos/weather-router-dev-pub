@@ -4,8 +4,8 @@
 
 Bestätigte Basis `ae18b4239c8957efa390a285e79b392bb2d34dde`, ausschließlich
 `feature/dwd-baseline-repair` in `TheDaimos/weather-router-dev-pub`.
-[Auftrag und Grenzen](FINAL-AUFTRAG.md). Code-/CI-/Abschlussnachweise werden nach
-den tatsächlichen Commitprüfungen ergänzt.
+[Auftrag und Grenzen](FINAL-AUFTRAG.md). Geprüfter und öffentlich gepushter Codecommit:
+`378aadcad63da15a25cd271ea0606adf597df1a1`. Der nachfolgende Abschlusscommit enthält ausschließlich Dokumentation und Nachweise.
 
 ## R9 – gezielte Struktur-Versionsmodernisierung
 
@@ -108,7 +108,7 @@ weitere genehmigte Funktion im Diagnosefrontend. DWD, OPERA, NASA, Mond,
 Extensions, Backendexport, öffentliche Consumer-Verträge, Schemas, Manifest,
 Loader, ursprünglicher public-ci und branchgebundener Prüfworkflow unverändert.
 
-## Lokale Endprüfung vor öffentlichem Commitnachweis
+## Ausgeführte lokale und öffentliche Endprüfung
 
 | Prüfung | Ergebnis |
 |---|---|
@@ -121,9 +121,26 @@ Loader, ursprünglicher public-ci und branchgebundener Prüfworkflow unveränder
 | Mond / OPERA | Vorige 18 Mondtests und sechs OPERA-Default-/Freigabe-/Aktualitätsprüfungen Bestandteil der erhaltenen Matrix |
 | R10 | Zehn Fälle mit echten unveränderten Funktionen; Fall B belegt, kein Runtimeeingriff |
 
-Die öffentliche CI muss den exakten Codecommit unter Python 3.12 und 3.13 prüfen.
-Gesamtregression und Struktur behalten ihre Fehlerexits; keine grüne Gesamt-CI
-behaupten. Nach dem tatsächlichen Lauf folgen exakte Job-/Artefakt-/SHA256-Belege.
+Öffentliche CI zum oben genannten exakten Codecommit, jeweils Python 3.12 und 3.13:
+
+- [Preservation/Regression 49138637819](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49138637819): Preservation-Schritt jeweils **115/115 bestanden**, Gesamtregression jeweils **1191/1188/3/0/0**. Der gesamte Job bleibt wegen der drei GBIF-Fehlschläge rot.
+- [public-ci 49138637717](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49138637717): dieselben drei Pythonfehlschläge, Struktur rot wegen 38/39; Node-Export, JavaScript-Syntax aller Frontenddateien, Verteilungsschutz und alle 18 Mondtests bestanden.
+- Alle vier CI-Artefaktarchive heruntergeladen, ihre SHA256 gegen die GitHub-Artefaktdigests und ihren Inhalt gegen die erwarteten Ergebnisse geprüft. [Job-/Artefaktnachweise](FINAL-CI-RESULTS.json), [lokale Gesamtregression und drei genaue Identitäten](FINAL-REGRESSION.json), [Befundvergleich](FINAL-FINDINGS.json).
+
+Gesamt-CI ausdrücklich **ROT**. 104/107 historische Pythonproblemidentitäten bleiben behoben; keine neue finale Pythonproblemidentität. Der zusätzliche Strukturfolgebefund ist separat klassifiziert und nicht eigenmächtig korrigiert. Vertragsprüfungen in der Pythonregression/Preservation bestehen; eine vollständig grüne Strukturprüfung wird nicht behauptet.
+
+Ausgeführte Prüfpfade (aus dem Repository, Bytecodeausgabe deaktiviert):
+
+```powershell
+python -B scripts/dwd_baseline/preservation.py --functional
+python -B scripts/dwd_baseline/regression.py --output C:/Git/Work/WR-DWD-BASELINE-01/final-regression-378aadc.json
+python -B scripts/verify_m2_structure.py
+python -B tests/wr_public_distribution_guard.py
+node scripts/dwd_baseline/r8b_counterprobe.cjs
+node tests/test_git_export_frontend.cjs
+```
+
+Die tatsächlichen CI-Befehle und Einzelschritte stehen zusätzlich im unveränderten Workflow und in FINAL-CI-RESULTS.json. Lokale Rohlogs liegen dauerhaft unter `C:/Git/Recovery/WR-DWD-BASELINE-01/final-local-results-378aadc` und sind einzeln gehasht.
 
 ## Recovery und STOPP
 
@@ -131,8 +148,20 @@ Vor Änderungen neuen Checkpoint erzeugt und tatsächlich aus Bundle, Quell-ZIP
 und LFS wiederhergestellt:
 `C:/Git/Recovery/WR-DWD-BASELINE-01/R9-R8b-R10-prechange-ae18b42`.
 507 Quelldateien, 183 Runtimekomponenten und 38 LFS-Payloads gegen Commit/Tree/
-Blob-/SHA256-Identitäten geprüft. Alle alten Sicherungen erhalten. Für den geprüften
-neuen Code folgt ein zusätzlicher eigener Checkpoint.
+Blob-/SHA256-Identitäten geprüft. Alle alten Sicherungen erhalten und die 99 Artefakthashes der vorigen Übergabe erneut vollständig verifiziert.
+
+Zusätzlich den tatsächlich geprüften Codecommit vollständig aus eigenem Bundle,
+Quell-ZIP und LFS wiederhergestellt:
+`C:/Git/Recovery/WR-DWD-BASELINE-01/final-code-378aadc`.
+**519 Quelldateien / 183 Runtimekomponenten / 38 LFS-Payloads**, Tree
+`7fb12e3acfcb26099cbc91726c006445fb283088`; Commit-, Tree-, Blob-, SHA256-
+Vergleich und Git-fsck bestanden. Das ist eine tatsächlich geprüfte Quellwiederherstellung,
+keine HA-Installation. [Artefaktpfade und SHA256](FINAL-RECOVERY.json).
+
+[Geschützte Remote-Referenzen](FINAL-PROTECTED-REFS.json) erneut lesend geprüft:
+`feature/dwd-core`, `feature/wr103-release-check`, main sowie die öffentlichen
+FINAL-Tags unverändert. Keine privaten Quellen oder Actions verwendet. Historische
+private Schutzreferenzen nur lesend verglichen; Belegtexte öffentlich identisch.
 
 Keine physisch externe Kopie und keine reale HA-/DRA-Wiederherstellung behauptet,
 keine VM kontaktiert. Nach finaler Regression, öffentlicher CI, Dokumentation,
@@ -140,3 +169,17 @@ Commit und tatsächlicher Remote-HEAD-Verifizierung verbindlicher **STOPP zur
 gemeinsamen Prüfung**. Keine automatische Übernahme, kein Merge/PR/Release/Tag,
 keine DWD-Kernfreigabe und keine private Action. Geschützte Branches und PROD
 VM101 bleiben unangetastet.
+
+## Unabhängig übertragbares Betreiberpaket
+
+Neues Paket, ohne alte Sicherungen zu überschreiben: `C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-final-378aadc/WR-DWD-Recovery-Operator-final-378aadc.zip`
+
+SHA256: `4042433aae1789cc89405d0a761357175503afa9cdabd75523799b2f4d684e88`; 581264482 Bytes.
+
+Enthält den vollständigen bisherigen Betreibertransfer unverändert, neuen Codecheckpoint,
+LFS, CI-Artefakte, lokale Rohlogs, Recoverywerkzeug/-leitfaden und Reviewunterlagen.
+ZIP-CRC und sämtliche internen SHA256 tatsächlich gelesen und verifiziert; äußere
+Prüfsumme liegt zusätzlich neben dem Archiv. Die Reviewunterlagen im Paket sind
+vor Ergänzung dieses äußeren Hashabschnitts eingefroren. Das spätere reine
+Dokumentations-HEAD wird gesondert durch finales Bundle/Übergabeprotokoll gesichert.
+**Nur lokal vorbereitet, nicht physisch extern kopiert. Kein neues Installations-ZIP.**
