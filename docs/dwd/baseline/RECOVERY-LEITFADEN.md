@@ -70,7 +70,7 @@ Der mitgelieferte Standardbibliothekshelfer
 `scripts/dwd_baseline/recovery.py` erzeugt ausschließlich **neue** Zielordner und
 prüft alle Artefakthashes, Git-Tree-/Dateiidentitäten, ZIP-CRC und LFS-OIDs.
 Er löscht oder überschreibt keine alten Restoreziele. Er ist auch im gesonderten
-`recovery-tools.zip` gesichert. Eine neue Endung je Durchlauf wählen:
+`recovery-tools-v2.zip` gesichert. Eine neue Endung je Durchlauf wählen:
 
 ```powershell
 python -B scripts/dwd_baseline/recovery.py --restore-only --suffix=-operator1 --output C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery103-complete

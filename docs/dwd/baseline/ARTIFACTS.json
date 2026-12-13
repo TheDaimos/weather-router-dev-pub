@@ -120,7 +120,18 @@
     {
       "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery-tools.zip",
       "bytes": 52924,
-      "sha256": "ae5f06c3da3beae7c06a1e1a923de93549f9ba1efb2d3b4018d2ef7ba1a4b142"
+      "sha256": "ae5f06c3da3beae7c06a1e1a923de93549f9ba1efb2d3b4018d2ef7ba1a4b142",
+      "role": "Initial helper snapshot; preservation anchor superseded by recovery-tools-v2.zip; kept unchanged"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/recovery-tools-v2.zip",
+      "bytes": 53088,
+      "sha256": "a51a5b45bdf5a6c1f9fd8553d97b9b8b630a982d2d6ee069b3494e88e1f68b11"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/2026-12-13/stage1-before-portability-fix.bundle",
+      "bytes": 2342798,
+      "sha256": "8899a864106fb5e693fb57afa1981667002f08479ab8ff9906c9c44836c69820"
     }
   ],
   "original_install_package": {

@@ -83,6 +83,13 @@ def sources(bad=None, mode="http", received=None):
 
 
 class SourceGuardTests(unittest.TestCase):
+    def test_inventory_anchor_is_portable_but_content_sensitive(self):
+        self.assertEqual(gate.inventory_digest(b'{"files": {}}\n'),
+                         gate.inventory_digest(b'{"files": {}}\r\n'))
+        self.assertNotEqual(gate.inventory_digest(b'{"files": {}}\n'),
+                            gate.inventory_digest(b'{"files": {"changed": 1}}\n'))
+        self.assertEqual(gate.inventory_digest(gate.SNAPSHOT.read_bytes()), gate.SNAPSHOT_SHA256)
+
     def test_all_original_files_are_preserved(self):
         self.assertEqual(gate.verify(), [])
 

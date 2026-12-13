@@ -11,7 +11,7 @@ import sys
 BASE = "4cd553e0140fe61e32a18b1802db6d46ce06f2ce"
 ROOT = Path(__file__).resolve().parents[2]
 SNAPSHOT = ROOT / "docs/dwd/baseline/PRE-CHANGE.json"
-SNAPSHOT_SHA256 = "00f4855e8c58f36027cc12abacbfd2f63aa0257acd39a5cc711120ad0a507001"
+SNAPSHOT_SHA256 = "1ee431fd11464fcdcacb84d517b00b69639373a97388a0620574aa4c10580f63"
 ADDITIONS = ("docs/dwd/", "scripts/dwd_baseline/",
              "tests/test_dwd_baseline_preservation.py",
              ".github/workflows/dwd-baseline-stage1.yml")
@@ -19,6 +19,12 @@ ADDITIONS = ("docs/dwd/", "scripts/dwd_baseline/",
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def inventory_digest(data):
+    # Git's text normalization also applies to the newly frozen JSON file.
+    # Content changes remain detectable on both Windows and POSIX checkouts.
+    return digest(data.replace(b"\r\n", b"\n"))
 
 
 def canonical(data, item):
@@ -32,7 +38,7 @@ def verify(root=ROOT, snapshot=None):
     errors = []
     if snapshot is None:
         raw = SNAPSHOT.read_bytes()
-        if digest(raw) != SNAPSHOT_SHA256:
+        if inventory_digest(raw) != SNAPSHOT_SHA256:
             errors.append("frozen_inventory_changed")
         snapshot = json.loads(raw.decode("utf-8"))
     if snapshot.get("source_commit") != BASE or snapshot.get("exceptions") != []:

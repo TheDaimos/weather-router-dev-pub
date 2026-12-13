@@ -1,8 +1,8 @@
 {
-  "source_commit": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+  "source_commit": "36bac74bba43681df325a3eada1db6e58d4b5453",
   "python": "3.12.10",
-  "run": 1149,
-  "passed": 1042,
+  "run": 1150,
+  "passed": 1043,
   "failures": 99,
   "errors": 8,
   "skipped": 0,
@@ -1305,7 +1305,7 @@
           "function": "test_each_public_route_has_actual_candidate"
         }
       ],
-      "detail_sha256": "bcc86c839d874fb7b772c551b97a74cd5c9111e3ce989e0825629ff2bd9405d9"
+      "detail_sha256": "e02d61b35f17e0310ba1f7a487a3739ceeb31e0d48affcbd5a55d419088a5936"
     },
     {
       "id": "test_p6_010_island_inventory.P6010IslandInventoryTest.test_schema_and_current_scope",
@@ -1357,7 +1357,7 @@
           "function": "test_exact_internal_public_and_provider_sets"
         }
       ],
-      "detail_sha256": "563ac8fc009034a285b125666e798ab8ba4a914bf8a667dfa1d409e83a120e34"
+      "detail_sha256": "0070d94831a6af3496a27420c83412ca9bc8969457c8c79d79ae4c21d819d689"
     },
     {
       "id": "test_physical_semantics.PhysicalSemanticsContractTest.test_every_internal_capability_has_physical_semantics",

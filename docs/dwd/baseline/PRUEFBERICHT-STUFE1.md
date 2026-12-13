@@ -34,7 +34,7 @@ LF-Textblobs kanonisiert; binäre Assets werden bytegenau geprüft. LFS-Zeiger
 oder passender OID-Inhalt sind erlaubt. Neue Runtime-/Providerdateien,
 veränderte alte Tests, Vertragskopien oder Workflows schlagen fehl.
 
-Ergänzt wurden nur neue Gate-/Recoverywerkzeuge, 23 additive Tests,
+Ergänzt wurden nur neue Gate-/Recoverywerkzeuge, 24 additive Tests,
 Dokumentation/Evidenz und ein eigener branchgebundener Prüfworkflow. Die
 bestehenden 451 Dateien, einschließlich ursprünglichem public-ci, bleiben
 unverändert. Kein Eingriff in geschützte Branches, Releases, Tags oder HA.
@@ -51,13 +51,13 @@ gesicherten `environment-windows-py312.txt` und Wheelhouse. Manifest unveränder
 | Originale 1.0.3-Gesamtregression | **1.126: 1.019 bestanden, 99 Fehlschläge, 8 Fehler, 0 übersprungen** vor Ergänzung eigener Tests. |
 | Wiederhergestelltes Bundle | Identischer kompletter Lauf **1.126/1.019/99/8/0**, alle 107 Identitäten samt Ergebnisart gleich; [JSON](restored103-regression.json). |
 | Separat extrahiertes Quell-ZIP mit offline neu installierter zweiter venv | Identischer kompletter Lauf **1.126/1.019/99/8/0**; [JSON](restored-zip-offline-regression.json). |
-| Gesamtlauf mit additiven Stufe-1-Tests | **1.149: 1.042 bestanden, dieselben 99 Fehlschläge und 8 Fehler, 0 übersprungen**; keine neue Fehleridentität; [JSON](stage1-regression-final.json). |
-| Additive Preservation-Tests | **23 bestanden**, u. a. manipulierte Quelle/Index, unzulässige Ergänzung, Registry-/Capabilitybestand, Optionspersistenz, Extension-Vertrag/-Fehlerisolation, echte DWD-Cache-/CAP-Funktionen und V2-Orchestrierung mit künstlichem I/O. |
+| Gesamtlauf mit additiven Stufe-1-Tests | **1.150: 1.043 bestanden, dieselben 99 Fehlschläge und 8 Fehler, 0 übersprungen**; keine neue Fehleridentität; [JSON](stage1-regression-final.json). |
+| Additive Preservation-Tests | **24 bestanden**, u. a. manipulierte Quelle/Index, unzulässige Ergänzung, Registry-/Capabilitybestand, Optionspersistenz, Extension-Vertrag/-Fehlerisolation, echte DWD-Cache-/CAP-Funktionen und V2-Orchestrierung mit künstlichem I/O. |
 | Bestehende Mondtests | **18 bestanden**; reale Engine und WebSocket-Handler mit minimalem HA-Adapter, kein installierter HA-Test. |
 | Bestehende OPERA-Defaults | **6 bestanden**, 1650/1651/3600, explizite Einstellungen und unabhängige wissenschaftliche Schranken. |
 | Bestehende Consumer-Routingpolicy | **15 bestanden**, insbesondere deny-only, providerneutrale Auswahl, getrennte Messsemantik. |
 | Bestehender Export2Git-Backend-/Datenschutztest | **11 bestanden**, keine echte Nachricht/kein Export versandt. |
-| Gezieltes Preservation-Gate insgesamt | **73 Tests bestanden** plus 451-Dateien-/Indexschutz. Kein Ersatz der roten Gesamtregression. |
+| Gezieltes Preservation-Gate insgesamt | **74 Tests bestanden** plus 451-Dateien-/Indexschutz. Kein Ersatz der roten Gesamtregression. |
 | Wiederhergestelltes 1.0.2 | **209 Git-/ZIP-Dateien, 181 Runtime-Blobs geprüft**, sechs vorhandene OPERA-Tests bestanden. Keine Moon Engine in 1.0.2. |
 | Originales 1.0.3-Installations-ZIP | CRC/Hash und **alle 183 Runtime-Blobs** stimmen; ursprüngliches CI-Artefakt zusätzlich gesichert. |
 | Verteilungsschutz | Bestanden; keine Veröffentlichungsfreigabe daraus abgeleitet. |
@@ -87,7 +87,7 @@ als geprüft markiert; diese Szenarien bleiben spätere Kern-/Hostgates.
 | Kriterium aus Detailauftrag §11 | Status | Konkreter Nachweis |
 |---|---|---|
 | RECOVERY-01 unabhängige Artefakte | Bestanden | Bundle, Quell-ZIP, LFS-ZIP, Inventare, originales CI-Paket, rekonstruierter 1.0.2-Rückfall, Tools und Offline-Wheels außerhalb der Worktrees, zusätzliche dauerhafte Kopie. |
-| RECOVERY-02 SHA-256 | Bestanden | Alle 24 ausgewählten Artefakte in [ARTIFACTS.json](ARTIFACTS.json); zweite Kopie gegen Hashes geprüft. |
+| RECOVERY-02 SHA-256 | Bestanden | Alle ausgewählten Artefakte in [ARTIFACTS.json](ARTIFACTS.json); zweite Kopie gegen Hashes geprüft. |
 | RECOVERY-03 Bundle tatsächlich wiederhergestellt | Bestanden | Neue Repositories für beide Versionen, expliziter Ref-Fetch, detached Checkout, `fsck --full`, Commit/Tree/alle Blobinhalte geprüft. |
 | RECOVERY-04 Quell-ZIP tatsächlich wiederhergestellt | Bestanden | Separate ZIP-Verzeichnisse, CRC und alle Dateihashes; 451 Git-Blob-IDs für 1.0.3 zusätzlich errechnet/verglichen. |
 | RECOVERY-05 Runtime identisch | Bestanden | 183 Blobs Arbeitsbasis/öffentlicher FINAL/privater Kandidat/originales Installations-ZIP; keine private Quelle übertragen. |
@@ -124,6 +124,19 @@ Fehlern. Er legt keine xfail-/Skip-Liste an. Der neue öffentliche
 **weiterhin rote** Gesamtregression. Der bestehende public-ci-Workflow ist
 unverändert. Tatsächliche neue Run-/Job-IDs und Ergebnisse werden nach dem
 Push im Abschlussnachweis erfasst, kein vorweggenommenes CI-Ergebnis.
+
+Der erste öffentliche Lauf auf `36bac74bba43681df325a3eada1db6e58d4b5453`
+([Preservation](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49092129933),
+[public-ci](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49092129843))
+fand zusätzlich `frozen_inventory_changed`: Der neue Inventaranker war lokal
+aus CRLF-Bytes berechnet, während Git denselben Text als LF speichert.
+Der direkte Bytevergleich bestätigte ausschließlich diese Zeilenendendifferenz;
+keine Runtime-/Test-/Vertragsdatei war geändert. Vor der Korrektur wurde ein
+separates Bundle des Stufe-1-Stands gesichert. Nur die neue Inventar-Hashprüfung
+wurde auf kanonische LF-Bytes korrigiert, mit zusätzlicher negativer Prüfung,
+dass echte Inhaltsänderungen weiterhin erkannt werden. Die historischen
+Prüfungen wurden dafür nicht geändert. Der korrigierte öffentliche Lauf ist
+separat zu prüfen; der fehlgeschlagene erste Versuch wird nicht ausgeblendet.
 
 Die in Stufe 1 ausdrücklich geforderte Reproduktion der bekannten 107 Probleme
 ist erreicht. Das ist keine Ausnahme für einen späteren Reparaturabschluss:
