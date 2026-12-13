@@ -111,3 +111,48 @@ späterer Installation zusätzlich gesichert und isoliert wiederhergestellt werd
 Nach Abschluss **STOPP**. Keine tatsächliche Produktversionsänderung, keine HA-
 Installation, kein Neustart, keine Veröffentlichung, kein Merge und kein DWD-Kern.
 PROD VM101 vollständig unangetastet.
+
+## Tatsächlich ausgeführter Abschluss
+
+Metadaten-/Werkzeugcommit `5fdb7574cd6d3af09d19807da2e5add04f76372b`.
+Runtime weiterhin exakt R12-Code a93d1a8, alle 184 Runtimeblobs und sämtliche
+Verträge unverändert. Nur root-Deploymentmanifest, dessen einzelne exakte Gate-
+Freigabe, PREP-Werkzeug und Dokumentation ergänzt. Keine pauschale Gateausnahme.
+
+Lokal **1237/1237 Python**, **161/161 Preservation**, keine Fehler/Fehlschläge/
+übersprungenen Tests. Öffentliche [CI 49172818895](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49172818895)
+und [CI 49172818843](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49172818843)
+unter Python 3.12/3.13 vollständig grün, einschließlich Struktur bis zum letzten
+Prüfpunkt, Verträgen, Mond18, OPERA6, GBIF-Admin/Abrufschutz, Node-Export, JS-Syntax
+und Verteilungsschutz. Vier CI-Artefakte gegen GitHub-SHA256 und tatsächliche
+Log-/JSON-Inhalte geprüft. [CI-Nachweise](CI-RESULTS.json), [Regression](REGRESSION.json).
+
+Die beiden lokalen DRA-Referenzengines wurden am selben Metadatencommit mit Manifest
+und eingefrorener Runtime geprüft. Damit ist der Engine-/Paketpfad nachgewiesen;
+tatsächlich auf VM109 installierte DRA-Version, UI/Admin-/Authentifizierungspfad
+und Linux-Importfähigkeit bleiben Gegenstand der späteren Realprüfung.
+
+Neuer Ausgangscheckpoint tatsächlich aus Bundle/ZIP/LFS wiederhergestellt:
+551 Quelldateien, 184 Runtimekomponenten, 38 LFS-Dateien. PREP-Quellcommit ebenfalls
+separat wiederhergestellt: 557 Quelldateien, 184 Runtimekomponenten, 38 LFS-Dateien,
+Tree `9479e18ab0636eb5fdcc134e7e9c9cb5bfa53113`. Git-fsck, Commit-/Tree-/Blob-/SHA256-
+Prüfungen bestanden. Alle bisherigen 192 Artefakthashes erneut bestätigt.
+
+Der anschließende reine Dokumentationscommit wird nach Push durch erneutes Lesen
+des tatsächlichen Remote-HEAD sowie finales Bundle/Übergabeprotokoll gesichert.
+Keine HA-/Produktfreigabe aus grüner PREP-CI ableiten.
+
+## Tatsächliche Artefakte und Prüfsummen
+
+Kandidat: `C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-candidate-5fdb757/WeatherRouter-REAL01-PREP-a93d1a8.zip`
+
+SHA256 `41a4a882bc22621977134cca331392b714ad25f66a5eaa688743ba65b0cdefd1` (2215878 Bytes).
+
+Vollständiger Operatortransfer: `C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-REAL01-5fdb757/WR-DWD-REAL01-PREP-Recovery-5fdb757.zip`
+
+SHA256 `d6a2ba08d8327401030548140d5c2291865c2e4856bc9255ea4774f6b7b77607` (1155540067 Bytes).
+
+Äußere Prüfsumme neben dem ZIP; interne Dateiliste/CRC/SHA256 vollständig
+verifiziert. Vorige Sicherungen unverändert, vollständiger R12-Transfer eingebettet.
+Keine physisch externe Kopie und keine reale HA-/DRA-Wiederherstellung behauptet.
+**Vorbereitung abgeschlossen – verbindlicher STOPP.**

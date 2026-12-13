@@ -1,0 +1,393 @@
+{
+  "creator": "Christian Köhler",
+  "metadata_commit": "5fdb7574cd6d3af09d19807da2e5add04f76372b",
+  "protected_runtime_code_commit": "a93d1a821b1de86083355b8a6b41eed006b4685f",
+  "protected_handoff_commit": "227b75346fecf446374574b91877926888674f54",
+  "old_192_artifact_hashes_reverified": true,
+  "prechange_restore": {
+    "source_commit": "227b75346fecf446374574b91877926888674f54",
+    "tree": "2379131e30a877480dc2746db8f1215392db2f24",
+    "verified_git_and_zip_files": 551,
+    "runtime_components": 184,
+    "lfs_objects_restored": 38,
+    "status": "source_restore_passed",
+    "ha_restore_tested": false
+  },
+  "prep_source_restore": {
+    "source_commit": "5fdb7574cd6d3af09d19807da2e5add04f76372b",
+    "tree": "9479e18ab0636eb5fdcc134e7e9c9cb5bfa53113",
+    "verified_git_and_zip_files": 557,
+    "runtime_components": 184,
+    "lfs_objects_restored": 38,
+    "status": "source_restore_passed",
+    "ha_restore_tested": false
+  },
+  "runtime_blobs_unchanged": 184,
+  "product_version_changed": false,
+  "ha_dra_real_restore_tested": false,
+  "physical_external_copy": "NOT_PERFORMED",
+  "artifacts": [
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-prechange-227b753/inventory.json",
+      "bytes": 134200,
+      "sha256": "5d374c8eea5cd336e324842ac97d3045d67f4945d6f911dccd6b025d683d9f0f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-prechange-227b753/lfs.zip",
+      "bytes": 91167895,
+      "sha256": "992c0eec82eb57ea5fed56ce4a1906c06c48b59163f93dd72dff8dbcabb18bc7"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-prechange-227b753/restore-result.json",
+      "bytes": 292,
+      "sha256": "a0cda4714505cbdf57dee6c92327929e3d94d208f6193e406c26f87fd69bc104"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-prechange-227b753/source.bundle",
+      "bytes": 2732290,
+      "sha256": "428710895e4ca2507a62d0319a623805d079005bd6a3c7c10bcab59dbe0e6ba8"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-prechange-227b753/source.zip",
+      "bytes": 3238464,
+      "sha256": "33570752178b1769bee34f886f020f3787e2d012dd960e4516d12ea622a69b15"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-source-5fdb757/inventory.json",
+      "bytes": 135522,
+      "sha256": "d684bc9fcdc6ab225ddb8edc6f28c85acb1dfaa33c5e9e848128e2c128734945"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-source-5fdb757/lfs.zip",
+      "bytes": 91167895,
+      "sha256": "482768cad12a62b5f75c00af8f40ba27db3c772b62eff0f8f0a2e8c106b7b98a"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-source-5fdb757/restore-result.json",
+      "bytes": 292,
+      "sha256": "73e371eeb2299ef7dd5eb334a22a8e7e9bca0d34dda71aec90d0da937ae98cfe"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-source-5fdb757/source.bundle",
+      "bytes": 2747871,
+      "sha256": "d3dcba0ffab6891c713c343b661766310f9a7c04e8659e1773d4c4ee8c1af76d"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-source-5fdb757/source.zip",
+      "bytes": 3252770,
+      "sha256": "950a2c41ee3d414efaa822d4fdb8f23ccbdb0e3b7ae2dca3e2dc3a9df92aea6b"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-REAL01-5fdb757/49172818843-weather-router-public-ci-3.12.zip",
+      "bytes": 25185,
+      "sha256": "a3e67eef3ce6ede193f0f2f7bbae98f9839959b19bfb0e5b07c6b74969923b85"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-REAL01-5fdb757/49172818843-weather-router-public-ci-3.13.zip",
+      "bytes": 25185,
+      "sha256": "8de8fec2ca379d04ee59b5867038f3f4e1a783342bcaff982d972c776f479793"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-REAL01-5fdb757/49172818895-dwd-baseline-stage2a-3.12.zip",
+      "bytes": 32513,
+      "sha256": "1892ba07cfa26f57b84d6969f0f0660ffc3d9b663017a88996c8a554dc263fe6"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-REAL01-5fdb757/49172818895-dwd-baseline-stage2a-3.13.zip",
+      "bytes": 32510,
+      "sha256": "7cfabf66e5bf194bc36dfd260f663f8af577e7ded0989f0484d0de80b6d8a738"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-REAL01-5fdb757/CI-REAL01.json",
+      "bytes": 22876,
+      "sha256": "2c8432b7a637085c4cf71d1703024bdfdcee54cc8868bf6e107057309684b181"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-REAL01-5fdb757/PROTECTED-REFS.json",
+      "bytes": 654,
+      "sha256": "00247af9b168dff7dfb075314b4331eb0522cb8db81401a2d864e86f820604cf"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-candidate-5fdb757/CANDIDATE.json",
+      "bytes": 53249,
+      "sha256": "eb027426dfeb761dab0cdeba81e716894147d514fda7b9c231fd53a43704678c"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-candidate-5fdb757/SHA256SUMS.txt",
+      "bytes": 105,
+      "sha256": "b029bb18ac4fcc22a65629eb2df2dfec65ca48682be19c29596ef72003e6ca2e"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-candidate-5fdb757/WeatherRouter-REAL01-PREP-a93d1a8.zip",
+      "bytes": 2215878,
+      "sha256": "41a4a882bc22621977134cca331392b714ad25f66a5eaa688743ba65b0cdefd1"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-reprocheck-5fdb757/CANDIDATE.json",
+      "bytes": 53250,
+      "sha256": "0c55d443f484f481730c4250870208c02145d03f9724290b24e66a0e3a43414d"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-reprocheck-5fdb757/SHA256SUMS.txt",
+      "bytes": 105,
+      "sha256": "b029bb18ac4fcc22a65629eb2df2dfec65ca48682be19c29596ef72003e6ca2e"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-reprocheck-5fdb757/WeatherRouter-REAL01-PREP-a93d1a8.zip",
+      "bytes": 2215878,
+      "sha256": "41a4a882bc22621977134cca331392b714ad25f66a5eaa688743ba65b0cdefd1"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-prep-evidence/TRANSPORT-DEPENDENCIES.json",
+      "bytes": 7746,
+      "sha256": "46bd344d5f47c5e4585cb7a0e0720091056058d53ddd10eab0b0e2dc149ea18d"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-local-5fdb757/prep-final-candidate-dra.log",
+      "bytes": 4003,
+      "sha256": "66c7a50bcfd00c50a7b69d731dca2ec49addaab42525e4510f1b6c16651d1cdc"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-local-5fdb757/prep-preservation-5fdb757.log",
+      "bytes": 28501,
+      "sha256": "0eb96e3e341a6e8f9e9755aef17ebdebe08fc824b84c8ddef18e410a85898f7b"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-local-5fdb757/prep-regression-5fdb757.json",
+      "bytes": 232,
+      "sha256": "07c1d4c1e3e64375d5adb97b37dba094c0b81988744c7fea2eb47a3029e465f4"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-local-5fdb757/prep-regression-5fdb757.log",
+      "bytes": 205819,
+      "sha256": "7b932e6eea44c3566d74caec609adfbd1d811d96644ca2181e40a19acfab57de"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-local-5fdb757/prep-tool-dependencies.log",
+      "bytes": 3283,
+      "sha256": "21d5b3404eca5a13eb64d71a78ae36aeda22852fbb6c4841b954f684cebaac33"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-local-5fdb757/prep-tool-wheels.log",
+      "bytes": 4537,
+      "sha256": "7d550109310fcec45a4dde46ae74c83d617d0c679ac0f5fba311d0671393b5a5"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-local-5fdb757/prep-wheel-cp312.log",
+      "bytes": 4224,
+      "sha256": "12ba2ccf999150dbf8d7cf70cce201a2ffd961df94eaba9fbafa437e90cedfa7"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-local-5fdb757/prep-wheel-cp313.log",
+      "bytes": 4148,
+      "sha256": "e4bf0ad9d46a438b5cd86795df6c12338427b66cbc33cbb4512f837895037817"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp312/astronomy_engine-2.1.19-py3-none-any.whl",
+      "bytes": 155449,
+      "sha256": "232ba7dd2bbf42225c48be6721b676e8c6c079dbd4588d2781dfa68adcb6f67f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp312/certifi-2026.11.20-py3-none-any.whl",
+      "bytes": 127913,
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp312/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 221822,
+      "sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp312/flatbuffers-26.12.11-py3-none-any.whl",
+      "bytes": 30962,
+      "sha256": "d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp312/h3-4.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 1087710,
+      "sha256": "e28c6a89de48c8048be789c92d860402f6636de6fd50af0da5710f4fe79ea53e"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp312/h5py-3.16.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "bytes": 5405250,
+      "sha256": "dfc21898ff025f1e8e67e194965a95a8d4754f452f83454538f98f8a3fcb207e"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp312/numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 15720599,
+      "sha256": "704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp312/pycparser-3.12-py3-none-any.whl",
+      "bytes": 62600,
+      "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp312/pyproj-3.8.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "bytes": 10037552,
+      "sha256": "6b34cec6bdd66b721980c003cc2a0fce0cab7949444ad037fc2a7ecb6f3b996c"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp312/timezonefinder-8.2.0-cp39-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 53093111,
+      "sha256": "282ef0571a29b70b92d38f8ca3e444cb0eff9fafd7322e08da0da298a9e35cc8"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp313/astronomy_engine-2.1.19-py3-none-any.whl",
+      "bytes": 155449,
+      "sha256": "232ba7dd2bbf42225c48be6721b676e8c6c079dbd4588d2781dfa68adcb6f67f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp313/certifi-2026.11.20-py3-none-any.whl",
+      "bytes": 127913,
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp313/cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 221824,
+      "sha256": "a931079504ecc49efed7744c476a5c343a92fabf66dec2db95edb1b2fdc770e2"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp313/flatbuffers-26.12.11-py3-none-any.whl",
+      "bytes": 30962,
+      "sha256": "d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp313/h3-4.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 1080072,
+      "sha256": "b99d8ffc3e08d5653f6c35071b13fd778578bb2af570e751f700171835def63f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp313/h5py-3.16.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+      "bytes": 5400417,
+      "sha256": "9300ad32dea9dfc5171f94d5f6948e159ed93e4701280b0f508773b3f582f402"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp313/numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 15713899,
+      "sha256": "824025655df929268bfe6b47ed91a00d14209a6f760847cf150be446829e1ce4"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp313/pycparser-3.12-py3-none-any.whl",
+      "bytes": 62600,
+      "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp313/pyproj-3.8.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+      "bytes": 9974666,
+      "sha256": "01a1601da9c6ad247a12d304f96f9e0b4ddd00b307636341c136442a70c5e218"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-dependencies-linux-cp313/timezonefinder-8.2.0-cp39-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 53093111,
+      "sha256": "282ef0571a29b70b92d38f8ca3e444cb0eff9fafd7322e08da0da298a9e35cc8"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/aiohappyeyeballs-2.7.1-py3-none-any.whl",
+      "bytes": 15038,
+      "sha256": "9243213661e29250eb41368e5daa826fc017156c3b8a11440826b2e3ed376472"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/aiohttp-3.13.3-cp312-cp312-win_amd64.whl",
+      "bytes": 455407,
+      "sha256": "e3531d63d3bdfa7e3ac5e9b27b2dd7ec9df3206a98e0b3445fa906f233264c57"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/aiosignal-1.4.0-py3-none-any.whl",
+      "bytes": 7490,
+      "sha256": "053243f8b92b990551949e63930a839ff0cf0b0ebbe0597b0f3fb19e1a0fe82e"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/attrs-26.1.0-py3-none-any.whl",
+      "bytes": 67548,
+      "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/frozenlist-1.8.0-cp312-cp312-win_amd64.whl",
+      "bytes": 44591,
+      "sha256": "34187385b08f866104f0c0617404c8eb08165ab1272e884abc89c112e9c00746"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/idna-3.22-py3-none-any.whl",
+      "bytes": 70668,
+      "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/jsonschema-4.26.0-py3-none-any.whl",
+      "bytes": 90630,
+      "sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/jsonschema_specifications-2025.9.1-py3-none-any.whl",
+      "bytes": 18437,
+      "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/multidict-6.9.1-cp312-cp312-win_amd64.whl",
+      "bytes": 59622,
+      "sha256": "a16a1dc8529f9e734a41c3b856f3eae7ebacdc061dde3f8a844e0c7889c97203"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/propcache-0.5.4-cp312-cp312-win_amd64.whl",
+      "bytes": 46190,
+      "sha256": "98914de2c4d7f0f9f4a8c6ea4bf05841f4175796941e3ef7d47eb718f22311fb"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/referencing-0.37.0-py3-none-any.whl",
+      "bytes": 26766,
+      "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/rpds_py-2026.9.1-cp312-cp312-win_amd64.whl",
+      "bytes": 222923,
+      "sha256": "5ce8943f79c2210f7abcc28e86367b03b28d95027fd01c46d2472373ae70c86f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/typing_extensions-4.16.0-py3-none-any.whl",
+      "bytes": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/REAL01-tool-wheels-win-cp312/yarl-1.25.1-cp312-cp312-win_amd64.whl",
+      "bytes": 102593,
+      "sha256": "7d575b54cb3863ef9bc290ea4b009999d55dc237326131e4853cf33e888fee03"
+    },
+    {
+      "path": "C:/Git/r1a-real01/DRA-RESULT.json",
+      "bytes": 1338,
+      "sha256": "9978b871487ec2e6cfbc683ca218a152470b656dd08969f812e82938b06a41d6"
+    },
+    {
+      "path": "C:/Git/r2a-real01/DRA-RESULT.json",
+      "bytes": 1335,
+      "sha256": "34494043a6d15ed2f9783619b11d80efe5149e9ca36e03e29121e3487847a81f"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-REAL01-5fdb757/WR-DWD-REAL01-PREP-Recovery-5fdb757.zip",
+      "bytes": 1155540067,
+      "sha256": "d6a2ba08d8327401030548140d5c2291865c2e4856bc9255ea4774f6b7b77607"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-REAL01-5fdb757/TRANSFER-MANIFEST.json",
+      "bytes": 14746,
+      "sha256": "727368071f5138a994b5f05bc429a1278e6cfcfdb75adab6dc05743df5057b38"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-REAL01-5fdb757/README.md",
+      "bytes": 2685,
+      "sha256": "cb2eed0540d9fef420e451451a122eba609bc1a3900f427e2f9ffecd2f95020a"
+    },
+    {
+      "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-REAL01-5fdb757/SHA256SUMS.txt",
+      "bytes": 106,
+      "sha256": "ba3c49876e626d04f342deff54e7b7d2a16f41b9753460ea59aa28cacabda828"
+    }
+  ],
+  "operator_transfer": {
+    "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-REAL01-5fdb757/WR-DWD-REAL01-PREP-Recovery-5fdb757.zip",
+    "bytes": 1155540067,
+    "sha256": "d6a2ba08d8327401030548140d5c2291865c2e4856bc9255ea4774f6b7b77607",
+    "internal_crc_and_sha256_verified": true,
+    "physical_external_copy": "NOT_PERFORMED"
+  }
+}

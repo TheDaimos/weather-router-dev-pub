@@ -1,39 +1,30 @@
-# WR-DWD-BASELINE-01 – R12 Strukturabschluss
+# WeatherRouter – WR-DWD-REAL-01-PREP abgeschlossen
 
 Christian Köhler – ursprünglicher Schöpfer, Projektgründer und Auftraggeber.
 
-**VERBINDLICHER STOPP zur gemeinsamen Prüfung durch Christian, ChatGPT und Claude.**
+**VERBINDLICHER STOPP nach Vorbereitung.** Keine HA-Installation, keine Produkt-
+versionsänderung, kein Merge/Release und keine DWD-Kernimplementierung freigegeben.
 
 | Feld | Verifizierter Stand |
 |---|---|
-| Repository / Branch | `TheDaimos/weather-router-dev-pub` / ausschließlich `feature/dwd-baseline-repair` |
-| Bestätigter Ausgangsstand | `ec72ceb781f949eda30c643d89ed0cffc3931345` |
-| Geprüfter Codecommit | `a93d1a821b1de86083355b8a6b41eed006b4685f`; danach ausschließlich Dokumentation/Evidenz |
-| R12 | Vollständige historische 38/280/227-Identitäten und Semantik plus genau genehmigtes OPERA-Delta; strikter JSON-Duplikatschutz |
-| Weitere gedeckte Altannahmen | Zweite Provider-ID-Liste plus OPERA; allgemeine Initialdefaults mit tatsächlichem R3-Verhaltensnachweis und Erhalt gespeicherter AUS-/Leerlistenentscheidungen |
-| Python gesamt | **1237/1237 bestanden**, null Fehler/Fehlschläge/übersprungen, lokal und öffentliche Python 3.12/3.13 |
-| Preservation | **161/161 bestanden**, alle bisherigen 139 Identitäten erhalten |
-| Historische Probleme | **107/107 behoben**, keine neue finale Pythonproblemidentität |
-| Struktur / Verträge | Vollständig bis zum letzten Prüfpunkt **grün**, keine offenen Strukturblocker |
-| Öffentliche CI | Beide Workflows und beide Pythonversionen **vollständig grün** |
-| Runtime / Verträge | **184/184 aktuelle Runtimeblobs und sämtliche Vertragsdateien unverändert** gegenüber ec72ceb; GBIF/GVP/Exportfix erhalten |
-| Node / JS / Datenschutz / Distribution | Bestanden, Originalexport unverändert |
-| Mond / OPERA / GBIF | Mond18, OPERA6 und bestehende GBIF-Admin-/Abrufschutzmatrix bestanden |
-| Recovery | Ausgangsstand und neuer Code tatsächlich aus Bundle/ZIP/LFS wiederhergestellt; alte 160 Artefakthashes erneut verifiziert, neuer lokaler Betreibertransfer vorbereitet |
-| VM109-Realabnahme | Konkreter eigenständig ausführbarer Plan erstellt; **nicht ausgeführt**, Installation weiterhin gesperrt |
-| Grenzen | Keine physisch externe Kopie und keine reale HA-/DRA-Wiederherstellung, keine VM kontaktiert, PROD VM101 unverändert |
-| Freigabegrenze | Auch grüne CI autorisiert keinen Merge/Release, keine HA-Installation und keinen DWD-Kern |
+| Branch | ausschließlich `feature/dwd-baseline-repair` |
+| Geschützter R12-Code | `a93d1a821b1de86083355b8a6b41eed006b4685f` |
+| Geschützte R12-Übergabe | `227b75346fecf446374574b91877926888674f54`, durch Christian technisch abgenommen |
+| PREP-Metadaten-/Werkzeugcommit | `5fdb7574cd6d3af09d19807da2e5add04f76372b` |
+| Runtime/Verträge | 184/184 aktuelle Komponentenblobs und alle Verträge unverändert |
+| Tatsächliche Produkt-/Loaderidentität | weiterhin 1.0.3 / 1.0-loader-333 |
+| Späterer DEV-Vorschlag | 1.0.4.dev1 / 1.0-loader-334, noch nicht umgesetzt |
+| Kandidat | echtes PREP-ZIP mit 188 Einträgen, zweimal byteidentisch gebaut, alle Payloads verifiziert |
+| DRA V1/V2 | vorhandene Referenzengines: Inventar/Plan/Staging/Backup/Austausch/Nachprüfung/Rückfall synthetisch bestanden, fremder Zielbereich unverändert |
+| Regression/CI | lokal und öffentlich Python3.12/3.13: 1237/1237 Python, 161/161 Preservation und vollständige Struktur/Verträge/Node/JS/Datenschutz grün |
+| Abhängigkeiten | Linux-x86_64-Wheels je Python3.12/3.13 aufgelöst/gehasht; tatsächliche VM109-Architektur/HA-Version/Imports noch nicht real geprüft |
+| Realtest | 33 nummerierte Bedienfälle und Installations-/Rückfallverfahren vorbereitet, alle Realzeilen NICHT GEPRÜFT |
+| Recovery | vollständiger neuer Operatortransfer mit Kandidat/Wheels/Referenzen/Quellen/LFS/alten Rollbacks lokal erstellt und geprüft; alte192 Artefakte erneut gehasht |
+| Grenzen | physisch externe Kopie und tatsächliche HA-/DRA-Wiederherstellung nicht erfolgt, keine VM kontaktiert, PROD VM101 unverändert |
 
-[Vollständiger Prüfbericht](R12-PRUEFBERICHT.md), [HA-DEV-Realabnahmeplan](R12-HA-DEV-REALABNAHMEPLAN.md),
-[einzelne Ausnahmen/strikter Bestandsschutz](R12-PRESERVATION.json),
-[vollständige Runtime-/Vertragsidentitäten](R12-RUNTIME-IDENTITY.json),
-[107 IDs und Befundvergleich](R12-FINDINGS.json), [Recovery und SHA256](R12-RECOVERY.json).
-
-[Preservation 49166723994](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49166723994),
-[public-ci 49166724081](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49166724081),
-[CI-Artefakte/Jobs](R12-CI-RESULTS.json), [lokale Regression](R12-REGRESSION.json).
-
-Nach reinem Dokumentationsabschluss tatsächlichen Remote-HEAD erneut lesen und
-geschützte Referenzen bestätigen. Finales Bundle und versionierter lokaler
-Übergabenachweis sichern diesen Stand. Alle früheren Nachweise und Sicherungen bleiben
-erhalten. Keine main-/Tag-/Release-/geschützte Branchänderung und keine private Action.
+[PREP-Bericht](../real01/REAL01-PREP.md), [nummerierte Realtestmatrix](../real01/REALTESTMATRIX.md),
+[Installation/Rückfall](../real01/INSTALLATION-ROLLBACK.md), [Kandidat/Hashes](../real01/CANDIDATE.json),
+[DRA-Nachweise](../real01/DRA-COMPATIBILITY.json), [Recovery](../real01/RECOVERY.json).
+R12-Berichte und historische Nachweise bleiben unverändert erhalten. Nach reinem
+Dokumentationsabschluss tatsächlichen Remote-HEAD erneut verifizieren und unabhängigen
+versionierten Übergabenachweis erstellen. Geschützte Branches/main/Tags/Releases unverändert.

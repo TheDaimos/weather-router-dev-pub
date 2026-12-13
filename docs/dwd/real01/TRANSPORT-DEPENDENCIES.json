@@ -1,0 +1,212 @@
+{
+  "creator": "Christian Köhler",
+  "code_commit": "a93d1a821b1de86083355b8a6b41eed006b4685f",
+  "runtime_png_files": [
+    {
+      "path": "custom_components/weather_router/brand/icon.png",
+      "bytes": 122935,
+      "sha256": "5b06d1e8aee8274909f407291273ca1001cafa148084d1de55805fe04d647062",
+      "actual_raw_contents_payload_verified": true,
+      "git_lfs_pointer": false
+    },
+    {
+      "path": "custom_components/weather_router/brand/icon@2x.png",
+      "bytes": 423994,
+      "sha256": "dca82fb2eb1aafe7c368b2d4a7a2adfa9ed4a72aeed76b3e23bd83f44ccda20c",
+      "actual_raw_contents_payload_verified": true,
+      "git_lfs_pointer": false
+    },
+    {
+      "path": "custom_components/weather_router/frontend/assets/branding/weather-router-brandmark.png",
+      "bytes": 423994,
+      "sha256": "dca82fb2eb1aafe7c368b2d4a7a2adfa9ed4a72aeed76b3e23bd83f44ccda20c",
+      "actual_raw_contents_payload_verified": true,
+      "git_lfs_pointer": false
+    },
+    {
+      "path": "custom_components/weather_router/frontend/assets/branding/weather-router-emblem.png",
+      "bytes": 486211,
+      "sha256": "d8c59e5954944c87bf43fba87394a260c2db14249c5a821e65b1b6870c65e17e",
+      "actual_raw_contents_payload_verified": true,
+      "git_lfs_pointer": false
+    }
+  ],
+  "runtime_lfs_files": 0,
+  "source_documentation_lfs_files": 38,
+  "ha_contacted": false,
+  "dependency_targets": [
+    {
+      "python_abi": "cp312",
+      "platform": "Linux x86_64 manylinux_2_28/manylinux_2_17/manylinux2014",
+      "pip_resolution": "passed",
+      "wheel_archives_crc": "passed",
+      "files": [
+        {
+          "file": "astronomy_engine-2.1.19-py3-none-any.whl",
+          "bytes": 155449,
+          "sha256": "232ba7dd2bbf42225c48be6721b676e8c6c079dbd4588d2781dfa68adcb6f67f",
+          "requires_python": []
+        },
+        {
+          "file": "certifi-2026.11.20-py3-none-any.whl",
+          "bytes": 127913,
+          "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+          "requires_python": [
+            ">=3.7"
+          ]
+        },
+        {
+          "file": "cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "bytes": 221822,
+          "sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+          "requires_python": [
+            ">=3.10"
+          ]
+        },
+        {
+          "file": "flatbuffers-26.12.11-py3-none-any.whl",
+          "bytes": 30962,
+          "sha256": "d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3",
+          "requires_python": []
+        },
+        {
+          "file": "h3-4.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "bytes": 1087710,
+          "sha256": "e28c6a89de48c8048be789c92d860402f6636de6fd50af0da5710f4fe79ea53e",
+          "requires_python": [
+            ">=3.10"
+          ]
+        },
+        {
+          "file": "h5py-3.16.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+          "bytes": 5405250,
+          "sha256": "dfc21898ff025f1e8e67e194965a95a8d4754f452f83454538f98f8a3fcb207e",
+          "requires_python": [
+            ">=3.10"
+          ]
+        },
+        {
+          "file": "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+          "bytes": 15720599,
+          "sha256": "704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507",
+          "requires_python": [
+            ">=3.12"
+          ]
+        },
+        {
+          "file": "pycparser-3.12-py3-none-any.whl",
+          "bytes": 62600,
+          "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+          "requires_python": [
+            ">=3.11"
+          ]
+        },
+        {
+          "file": "pyproj-3.8.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+          "bytes": 10037552,
+          "sha256": "6b34cec6bdd66b721980c003cc2a0fce0cab7949444ad037fc2a7ecb6f3b996c",
+          "requires_python": [
+            ">=3.12"
+          ]
+        },
+        {
+          "file": "timezonefinder-8.2.0-cp39-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "bytes": 53093111,
+          "sha256": "282ef0571a29b70b92d38f8ca3e444cb0eff9fafd7322e08da0da298a9e35cc8",
+          "requires_python": [
+            "<4,>=3.9"
+          ]
+        }
+      ],
+      "vm109_platform_confirmed": false,
+      "linux_import_test_performed": false
+    },
+    {
+      "python_abi": "cp313",
+      "platform": "Linux x86_64 manylinux_2_28/manylinux_2_17/manylinux2014",
+      "pip_resolution": "passed",
+      "wheel_archives_crc": "passed",
+      "files": [
+        {
+          "file": "astronomy_engine-2.1.19-py3-none-any.whl",
+          "bytes": 155449,
+          "sha256": "232ba7dd2bbf42225c48be6721b676e8c6c079dbd4588d2781dfa68adcb6f67f",
+          "requires_python": []
+        },
+        {
+          "file": "certifi-2026.11.20-py3-none-any.whl",
+          "bytes": 127913,
+          "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+          "requires_python": [
+            ">=3.7"
+          ]
+        },
+        {
+          "file": "cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "bytes": 221824,
+          "sha256": "a931079504ecc49efed7744c476a5c343a92fabf66dec2db95edb1b2fdc770e2",
+          "requires_python": [
+            ">=3.10"
+          ]
+        },
+        {
+          "file": "flatbuffers-26.12.11-py3-none-any.whl",
+          "bytes": 30962,
+          "sha256": "d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3",
+          "requires_python": []
+        },
+        {
+          "file": "h3-4.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "bytes": 1080072,
+          "sha256": "b99d8ffc3e08d5653f6c35071b13fd778578bb2af570e751f700171835def63f",
+          "requires_python": [
+            ">=3.10"
+          ]
+        },
+        {
+          "file": "h5py-3.16.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+          "bytes": 5400417,
+          "sha256": "9300ad32dea9dfc5171f94d5f6948e159ed93e4701280b0f508773b3f582f402",
+          "requires_python": [
+            ">=3.10"
+          ]
+        },
+        {
+          "file": "numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+          "bytes": 15713899,
+          "sha256": "824025655df929268bfe6b47ed91a00d14209a6f760847cf150be446829e1ce4",
+          "requires_python": [
+            ">=3.12"
+          ]
+        },
+        {
+          "file": "pycparser-3.12-py3-none-any.whl",
+          "bytes": 62600,
+          "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+          "requires_python": [
+            ">=3.11"
+          ]
+        },
+        {
+          "file": "pyproj-3.8.0-cp313-cp313-manylinux_2_28_x86_64.whl",
+          "bytes": 9974666,
+          "sha256": "01a1601da9c6ad247a12d304f96f9e0b4ddd00b307636341c136442a70c5e218",
+          "requires_python": [
+            ">=3.12"
+          ]
+        },
+        {
+          "file": "timezonefinder-8.2.0-cp39-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "bytes": 53093111,
+          "sha256": "282ef0571a29b70b92d38f8ca3e444cb0eff9fafd7322e08da0da298a9e35cc8",
+          "requires_python": [
+            "<4,>=3.9"
+          ]
+        }
+      ],
+      "vm109_platform_confirmed": false,
+      "linux_import_test_performed": false
+    }
+  ],
+  "dra_manifest_schema": "passed"
+}

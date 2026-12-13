@@ -67,3 +67,11 @@ Stufe 2 und DWD 2a.2 bleiben gesperrt/zurückgestellt.
 - Code a93d1a821b1de86083355b8a6b41eed006b4685f: 1237/1237 Python, Struktur bis zum letzten Prüfpunkt, Verträge, Node/JS, Verteilungsschutz, Mond18, OPERA6 und GBIF-Schutz bestanden. Beide öffentlichen Workflows unter Python 3.12/3.13 erstmals vollständig grün.
 - Neuer Code aus Bundle/ZIP/LFS tatsächlich wiederhergestellt: 545 Quelldateien, 184 Runtimekomponenten, 38 LFS-Payloads. Alle vorigen 160 Artefakthashes erneut bestätigt, neuer vollständiger lokaler Betreibertransfer vorbereitet.
 - Konkreten VM109-Realabnahme-/Backup-/DRA-/Konfigurationsrestoreplan erstellt, nichts installiert. Reale HA-/DRA-Abnahme und physisch externe Kopie offen. STOPP; kein Merge/Release/DWD-Kern.
+
+## WR-DWD-REAL-01-PREP – Installationsvorbereitung ohne Versions-/HA-Änderung
+
+- R12-Code a93d1a8 und Übergabe227b753 als technisch abgenommene geschützte Referenzen dauerhaft dokumentiert und erneut gesichert.
+- Tatsächliches PREP-ZIP aus exakt184 Runtimeblobs plus Legaldateien/Deploymentmanifest, zweimal byteidentisch erstellt. Produkt1.0.3/Loader333 unverändert; spätere DEV-Identität1.0.4.dev1/Loader334 nur vorgeschlagen.
+- Root-DRA-V1-Manifest und dessen einzelne Hash-/Index-Gatefreigabe ergänzt. Beide vorhandenen lokalen DRA-Engines durch echten Inventar-/Staging-/Backup-/Installations-/Restorecode an synthetischen Zielen geprüft; keine DRA-Quelldateien oder HA-Systeme verändert.
+- Vier tatsächliche Raw-Contents-PNG-Abrufe gehasht; keine LFS-Zeiger in Runtime. Linuxx86_64-Abhängigkeiten für Python3.12/3.13 als je10 Wheels samt Metadaten/Hashes gesichert, tatsächliche VM109/Imports ungeprüft.
+- 33 nummerierte Realtestfälle, Installations-/Rückfallverfahren und vollständiges unabhängiges Operatorpaket vorbereitet. Python1237/1237, Preservation161/161 und öffentliche CI beider Pythonversionen grün. STOPP; kein Merge/Release/Versionswechsel/HA/DWD-Kern.

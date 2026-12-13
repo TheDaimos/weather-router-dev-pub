@@ -1,0 +1,16 @@
+{
+  "creator": "Christian Köhler",
+  "status": "unchanged",
+  "dev_pub_protected_branches": {
+    "feature/dwd-core": "ef729761203ce77b9914e6212462bf268de16673",
+    "feature/wr103-release-check": "4cd553e0140fe61e32a18b1802db6d46ce06f2ce",
+    "main": "d98a6c1dcf722e79a1480336582b6fadd13ac84b"
+  },
+  "public_final_refs": {
+    "refs/heads/main": "4b5b4c425187712db53751e391fd5aee76b6ff26",
+    "refs/tags/v1.0.0": "e406b8fa7e3f5b067e159d1282cc22b50a48433a",
+    "refs/tags/v1.0.1": "0d0c6fb3bf8b4356ac8731844b081efde312c216",
+    "refs/tags/v1.0.2": "11ef4633f02b77198f0c065cdba09cb76c72b943",
+    "refs/tags/v1.0.3": "0cc6974341ca27d3fc59da145a9508e4af505855"
+  }
+}

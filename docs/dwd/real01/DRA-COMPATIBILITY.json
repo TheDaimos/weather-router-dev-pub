@@ -1,0 +1,75 @@
+{
+  "creator": "Christian Köhler",
+  "metadata_commit": "5fdb7574cd6d3af09d19807da2e5add04f76372b",
+  "private_engine_sources_copied": false,
+  "ha_real_acceptance": false,
+  "engines": [
+    {
+      "creator": "Christian Köhler",
+      "engine_path": "C:/Git/deploy-relay-agent/custom_components/deploy_relay",
+      "runtime_code_commit": "a93d1a821b1de86083355b8a6b41eed006b4685f",
+      "deployment_source_commit": "5fdb7574cd6d3af09d19807da2e5add04f76372b",
+      "synthetic_filesystem_only": true,
+      "ha_connected": false,
+      "network_transport": "synthetic client; separate live Raw-Contents PNG probes recorded",
+      "inventory_files": 184,
+      "inventory_bytes": 4780068,
+      "install_state": "success",
+      "restart_required": true,
+      "restart_executed": false,
+      "all_184_payloads_verified": true,
+      "rollback_verified": true,
+      "rollback_path": "existing internal rollback engine; no manual restore API claimed",
+      "unrelated_target_untouched": true,
+      "negative_target_cases_rejected": [
+        "../outside",
+        ".storage",
+        "custom_components/../outside"
+      ],
+      "engine_files": {
+        "manifest": "435a0de04ed7f3e80e7000c877a74d251545a819756a6715b89f8d198583655d",
+        "planner": "96c63b85d818104cc379a1890b69a4cf2cc0df07017963bd0ccd17e429a153e9",
+        "source_inventory": "fac94706d9d1a178c20a80595bc8b3b85bd0af2efb54cf0e4404c3d21a33c89e",
+        "preview": "1f74527fec041be169e3fd23a580d6c06bbec9a93b7212da4aeec43b6959d612",
+        "deployment": "9dcf1e0a840fa9a431ac9376079fca5c919ccbed9a90c84d25d5661d00852ce9"
+      },
+      "reference_repository": "TheDaimos/deploy-relay-agent",
+      "reference_commit": "e15e6262d3bd266a78558d17e3a5d0c35fc4a0e1",
+      "working_tree_clean": true
+    },
+    {
+      "creator": "Christian Köhler",
+      "engine_path": "C:/Git/deploy-relay-agent-v2-dev/custom_components/deploy_relay_v2_dev/v1_engine",
+      "runtime_code_commit": "a93d1a821b1de86083355b8a6b41eed006b4685f",
+      "deployment_source_commit": "5fdb7574cd6d3af09d19807da2e5add04f76372b",
+      "synthetic_filesystem_only": true,
+      "ha_connected": false,
+      "network_transport": "synthetic client; separate live Raw-Contents PNG probes recorded",
+      "inventory_files": 184,
+      "inventory_bytes": 4780068,
+      "install_state": "success",
+      "restart_required": true,
+      "restart_executed": false,
+      "all_184_payloads_verified": true,
+      "rollback_verified": true,
+      "rollback_path": "existing manual backup restore engine",
+      "unrelated_target_untouched": true,
+      "negative_target_cases_rejected": [
+        "../outside",
+        ".storage",
+        "custom_components/../outside"
+      ],
+      "engine_files": {
+        "manifest": "435a0de04ed7f3e80e7000c877a74d251545a819756a6715b89f8d198583655d",
+        "planner": "96c63b85d818104cc379a1890b69a4cf2cc0df07017963bd0ccd17e429a153e9",
+        "source_inventory": "6bc1aa6984a76a71f65152d684d96db2fa9f1527f90b44d201739c1598fb7e8e",
+        "preview": "ca620c79ee46595171086f86a73287e216c030c33e83145bff46a0e52af7cfe6",
+        "deployment": "cb3526a0e9453b0d28da67d0fbd7ca23dfa4085d77bd5ed34a1c58b7ecff5289"
+      },
+      "reference_repository": "TheDaimos/deploy-relay-agent-v2-dev",
+      "reference_commit": "fe15b5f7c242a7ed08e47785a68ab9e85df347b4",
+      "working_tree_clean": true
+    }
+  ],
+  "reproducible_zip_second_build_identical": true
+}
