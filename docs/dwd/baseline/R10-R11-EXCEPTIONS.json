@@ -1,0 +1,204 @@
+{
+  "creator": "Christian Köhler",
+  "handoff_commit": "37ef07a5c99e742703a971ec06468731000eb81d",
+  "exceptions": [
+    {
+      "path": "custom_components/weather_router/__init__.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "0b28c16a70bf6f2cab3dbb1c7ca4e9481eb311ea",
+      "handoff_git_blob": "0b28c16a70bf6f2cab3dbb1c7ca4e9481eb311ea",
+      "handoff_sha256": "9cb58897a740a2822b7a8f9721b5b29d9160aca9a679410d6ce6d0dfbe388c93",
+      "approved_git_blob": "48681a46b054e6678bd1f0bf6b3bc87a0b3d0d7a",
+      "approved_sha256": "415fe0bb5b6de0a20e3574196d12efcf2c0e28167b3cd7ed0fb812eef8cea97e",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction"
+    },
+    {
+      "path": "custom_components/weather_router/const.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "483effa89c3b16070f92f70e679aa58e475fe279",
+      "handoff_git_blob": "483effa89c3b16070f92f70e679aa58e475fe279",
+      "handoff_sha256": "94f139e16f467da7c23563185b2c24d0205f660b9576d90a03e73442f293f274",
+      "approved_git_blob": "a44d1fd58e1897856507e22604058dafa7a92408",
+      "approved_sha256": "b751b379d91ec08c93bc5a38a52471b473191798f14cff5981b413a766d96a68",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction"
+    },
+    {
+      "path": "custom_components/weather_router/consumer_api.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "1d121ec6888f7bb3e4367839ed9e2977b0c54395",
+      "handoff_git_blob": "1d121ec6888f7bb3e4367839ed9e2977b0c54395",
+      "handoff_sha256": "ac8c642f05e3563f80450e76dd3f6896c7bcaf6ff51510ea91829a4d69370255",
+      "approved_git_blob": "3fd81ccab15a989d4c157ed8528a683a7f1ec3ab",
+      "approved_sha256": "f1bf3218aae62bd20f4fbc8c6296093f8497630c1fd6794be0b901901847d8a9",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction"
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-routing.js",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "61adff0ae03459579dc83d1ff25b7c28f0a9cee3",
+      "handoff_git_blob": "61adff0ae03459579dc83d1ff25b7c28f0a9cee3",
+      "handoff_sha256": "1217bad8fa561653c649171b64ffafcf2bc06c3f25ced75672cc515e8d911425",
+      "approved_git_blob": "4b1a0b482a2a78cdd25205f9b8d091b475952d31",
+      "approved_sha256": "18b0039ebaabfb58c682a4f0e4bd6228d9816d7b58547543d4cf2a4f58876dd4",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction"
+    },
+    {
+      "path": "custom_components/weather_router/providers/gbif_biodiversity.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "f0f90fca144862080f0e2964bc5114d09c69fec4",
+      "handoff_git_blob": "f0f90fca144862080f0e2964bc5114d09c69fec4",
+      "handoff_sha256": "3ad6ad46edc745cf161b59d7391198bce3b2f30e045116df0daee4ac5153408b",
+      "approved_git_blob": "f8fb77f35d52373b8873262cfb2b8ea5f7a520cf",
+      "approved_sha256": "d9c8bcb946ad481ff45dcb7cd1c0d732b466af37419b618bb39b09a3a3a6aab7",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction"
+    },
+    {
+      "path": "custom_components/weather_router/websocket_api.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "85201538e8d48465358f15854e7a850b064ee3ae",
+      "handoff_git_blob": "85201538e8d48465358f15854e7a850b064ee3ae",
+      "handoff_sha256": "cd17cc3b93f6336932870cf6238f40daea185fdd51a03487ce745b88087d5d27",
+      "approved_git_blob": "ad74a8a1c0ce1c075c61424de0ec328dd3152d32",
+      "approved_sha256": "6809bc8d740cd34772b5fbae0286b1acc629c322b60729e396d429bcb228fbe9",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction"
+    },
+    {
+      "path": "scripts/dwd_baseline/gbif_activation_probe.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "d261dbf13632541eef91ed3276f19724025ae6f8",
+      "handoff_git_blob": "d261dbf13632541eef91ed3276f19724025ae6f8",
+      "handoff_sha256": "df65d4b140c06399d64bb14a6ca6158b17370ae116c92a846b94209fc1740336",
+      "approved_git_blob": "17624b2ebe2a3099a6b569dc66c69e62a1ff6f0f",
+      "approved_sha256": "83b0b950806252e446560eea9d43bfdc72e6c6b3c73cb0c08ebf005649df8037",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction"
+    },
+    {
+      "path": "scripts/verify_m2_structure.py",
+      "scope": "R11 exact historical provider identities plus approved OPERA delta",
+      "original_git_blob": "d8162cbf7353ea20cd61dfc55123ce485965fbb1",
+      "handoff_git_blob": "1abcb24d0f2cebb9d30413414779fd88fdd9e65e",
+      "handoff_sha256": "8577eef2d2564776dc12c72b12a01e58cfbe223d95ec833e5764eff402151b67",
+      "approved_git_blob": "28bc652fce39171267125b69682a25d96c1d5d61",
+      "approved_sha256": "6aab7c8f055de85e99f31da921e84a6e86aed86ccac64afcb35f5e96908b812f",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R11 exact historical provider identities plus approved OPERA delta",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction"
+    },
+    {
+      "path": "tests/test_dwd_baseline_versions.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "cc330e77683d3f541c6b40f6f4cff368ef0e6e9c",
+      "handoff_git_blob": "924fbd018c21e32732390f85296987a5b3ad40c3",
+      "handoff_sha256": "825caeb57401938ce27d07465f6f90b0a1e484b2d19949c715b7e6e5dd8db3e5",
+      "approved_git_blob": "d244031a2f5f8dff325059e30ed98fb691ebd74c",
+      "approved_sha256": "2e53c72aa0b78148cb87f358a8047a352220991a6e2213a387845fe3c79b71d9",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction",
+      "authorized_methods": [
+        "setUp",
+        "test_approved_registry_original_snapshot_stays_frozen",
+        "test_exact_21_approved_files_and_anchor_rejects_tampering",
+        "test_old_nonversion_test_bodies_and_test_inventory_unchanged"
+      ],
+      "non_authorized_ast_sha256": "378abdeb4357f7f1da915c337db9cf13131d136f90fe04c1f4901991e952787a"
+    },
+    {
+      "path": "tests/test_dwd_final_remainder.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "e638b4fdc0990e6b8f2c3a7d537c8a85a1f4437c",
+      "handoff_git_blob": "e638b4fdc0990e6b8f2c3a7d537c8a85a1f4437c",
+      "handoff_sha256": "4a28b5bc80ce8b14632b15a1f1dbe3431ad5f04f9ec0e5d27f490a43f1970de5",
+      "approved_git_blob": "883b493bd89fc726b4167563439b2fd22b0ea19f",
+      "approved_sha256": "0ce5d2d09a995489e007c3efcc5f31c5dea6bdd8ebc7094af780e882168137a6",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction",
+      "authorized_methods": [
+        "test_gbif_runtime_defaults_and_historical_protection_unchanged",
+        "test_r9_all_nonversion_structure_checks_preserved",
+        "test_real_gate_resolver_provider_chain_demonstrates_case_b"
+      ],
+      "non_authorized_ast_sha256": "ba7254f81400b0e5ddf9db9bf4c27f84e2d5e52b395d0d0b27c57172018597e9"
+    },
+    {
+      "path": "tests/test_p5_bio_intent_design.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "1addf3a155fd019eec60fc61490a01b90b05d2a2",
+      "handoff_git_blob": "7b8326a7d7e31f78c1df914c5259c6305bf4ba68",
+      "handoff_sha256": "46860b04a6ddc191899628944ffcfe1c043306e76bd83ee2152e2cc0e3d4abff",
+      "approved_git_blob": "e4ad041f4b86efa48bd8e8ca501a8e9c6964d63a",
+      "approved_sha256": "bc5c2953c3defc458baa2c37bfe3d50435d76659f300e78b7de4c47e2f479ed2",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction",
+      "authorized_methods": [
+        "test_opt_in_and_dynamic_admin_query_are_kept_separate",
+        "test_scope_preserves_88_existing_single_rasters"
+      ],
+      "non_authorized_ast_sha256": "237f3bf95d7ff7b07d90548a1e7c5ab214fce64c84b76816a019376e00086489"
+    },
+    {
+      "path": "tests/test_p5_bio_inventory.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "73a39e57b27eb605bb8ddeec7f883de9cc971696",
+      "handoff_git_blob": "a32620ed243764652bd3603307d1606e33169254",
+      "handoff_sha256": "718e7e793a4f856b8cabcd0a42d3cce102a770206a8ebd67ef1945d29446e94d",
+      "approved_git_blob": "0803b077fbcec4d787772da89340f41b52062fcf",
+      "approved_sha256": "43a09f093d02677d72c47363d7c22db7b8b076b3f733803ebf1d587aa359a40a",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction",
+      "authorized_methods": [
+        "test_exact_provider_identity_and_opt_in_gate",
+        "test_schema_and_exact_baseline_counts"
+      ],
+      "non_authorized_ast_sha256": "f98927e65f7e52d9a763695d9ec4b2885fdd983afd292267c135b2898d8e82f8"
+    },
+    {
+      "path": "tests/test_p5_bio_static_acceptance.py",
+      "scope": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "original_git_blob": "b4ed26708c75f999e30137e538db703804254d4d",
+      "handoff_git_blob": "88bbc26a688802619ccd3f9b211170bf973ea76e",
+      "handoff_sha256": "21187969d16bd06ca65b5f3068bee0109e991c7527744eb978a87d1a52c7d1f5",
+      "approved_git_blob": "102e1c31838893a16da6f8aa546929a274065ecf",
+      "approved_sha256": "2ace4994780eccb77e841a52901db2231af3d47fb901251fd13244d72162b6a5",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, explicit R10-Fall-B/R11 authorization 13.12.2026",
+      "reason": "R10 explicit GBIF domain consent only; preserve unrelated defaults, settings and provider behavior",
+      "countertests": "test_dwd_gbif_repair.py, all 115 retained identities, full Python regression, Node admin/export probes; runtime source-scope reconstruction",
+      "authorized_methods": [
+        "test_01_public_count_stays_227_and_biological_88",
+        "test_02_provider_opt_in_and_correct_domain"
+      ],
+      "non_authorized_ast_sha256": "68009747e4929b7123997ee0c5b141aebc8dad271cdb832e5e5e238bbffe4074"
+    }
+  ],
+  "control_change": "preservation.py reviewed separately; immutable earlier policies retained"
+}

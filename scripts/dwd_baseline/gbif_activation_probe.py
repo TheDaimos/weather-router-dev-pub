@@ -1,4 +1,4 @@
-"""Christian Köhler – R10 actual unchanged eligibility/provider code, fake HTTP/HA.
+"""Christian Köhler – R10 actual consent eligibility/provider code, fake HTTP/HA.
 
 No live GBIF traffic, HA installation or runtime mutation. The actual websocket
 eligibility comprehensions are executed; transport/auth/trace-shell are not HA-tested.
@@ -21,7 +21,7 @@ audit = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(audit)
 
 
-async def observations():
+def environment():
     options = audit.option_namespace()
     profiles = audit.pure_module("_r10_profiles", C / "consumer_profiles.py")
     mapping = audit.read("custom_components/weather_router/consumer_capability_map.json")
@@ -48,7 +48,11 @@ async def observations():
     sys.modules[package.__name__] = package
     sys.modules[provider_package.__name__] = provider_package
     sys.modules[diagnostic.__name__] = diagnostic
-    # Execute the entire provider unchanged except external HA/type imports.
+    const_module = types.ModuleType(package.__name__ + ".const")
+    const_module.__dict__.update(options)
+    sys.modules[const_module.__name__] = const_module
+    consent = audit.pure_module(package.__name__ + ".gbif_consent", C / "gbif_consent.py")
+    # Execute the entire provider; only external HA/type imports are fixtures.
     path = C / "providers/gbif_biodiversity.py"
     tree = ast.parse(path.read_text(encoding="utf-8"))
     tree.body = [n for n in tree.body if not (isinstance(n,ast.ImportFrom)
@@ -92,6 +96,17 @@ async def observations():
     comprehensions = [n for n in resolve_node.body if isinstance(n,ast.Assign) and isinstance(n.targets[0],ast.Name) and n.targets[0].id in names]
     assert len(comprehensions) == 3
     eligibility = compile(ast.Module(body=comprehensions,type_ignores=[]),"<actual resolve eligibility>","exec")
+    return types.SimpleNamespace(options=options, profiles=profiles, mapping=mapping,
+        registry=registry, row=row, requests=requests, session=session, provider=provider,
+        module=module, consent=consent, public_id=public_id, candidate=candidate,
+        ns=ns, eligibility=eligibility)
+
+
+async def observations():
+    env = environment()
+    options, profiles, mapping = env.options, env.profiles, env.mapping
+    row, requests, provider = env.row, env.requests, env.provider
+    public_id, candidate, ns, eligibility = env.public_id, env.candidate, env.ns, env.eligibility
     cases = [
         ("fresh_without_explicit_decision",{},None),
         ("explicit_provider_excluded",{"enabled_providers":["dwd"]},None),
@@ -103,13 +118,18 @@ async def observations():
         ("profile_excludes_gbif",{}, {"enabled":True,"excluded_providers":["gbif_biodiversity"]}),
         ("profile_weather_only",{}, {"enabled":True,"allowed_domains":["weather"]}),
         ("profile_cannot_enable_globally_disabled_domain",{"enabled_domains":["weather"]},{"enabled":True,"allowed_domains":["biological_hazards"]})]
+    cases.extend([
+        ("explicit_consent", {"gbif_domain_consent": True}, None),
+        ("consented_profile_excludes_gbif", {"gbif_domain_consent": True}, {"enabled": True, "excluded_providers": ["gbif_biodiversity"]}),
+        ("profile_cannot_grant_consent", {}, {"enabled": True, "allowed_domains": ["biological_hazards"]}),
+    ])
     results = []
     for name,saved,profile in cases:
         original = deepcopy(saved)
         merged = options["_options_with_defaults"](saved)
         assert saved == original
         runtime = types.SimpleNamespace(routing_settings=lambda:merged)
-        entry = types.SimpleNamespace(options=saved,runtime_data=runtime)
+        entry = types.SimpleNamespace(options=merged,runtime_data=runtime)
         hass = types.SimpleNamespace(config_entries=types.SimpleNamespace(async_entries=lambda domain:[entry]))
         ready,state = ns["_runtime_state"](hass)
         global_ok,reason = ns["_candidate_enabled"](state,provider,public_id)
@@ -134,13 +154,13 @@ async def observations():
             "tile_descriptor_produced":bool(resource and resource.get("tile_url")),"tile_pixels_downloaded":False,
             "saved_options_unchanged":saved==original,
             "other_weather_provider_eligible":ns["_candidate_enabled"](state,types.SimpleNamespace(id="dwd",router_domains=("weather",)),"weather.radar.precipitation")[0]})
-    assert results[0]["synthetic_http_requests"] == 1 and not results[0]["explicit_activation_in_saved_options"]
-    assert results[6]["synthetic_http_requests"] == 1
-    assert all(row["synthetic_http_requests"] == 0 for i,row in enumerate(results) if i not in (0,6))
+    assert results[0]["synthetic_http_requests"] == 0 and not results[0]["explicit_activation_in_saved_options"]
+    assert results[10]["synthetic_http_requests"] == 1
+    assert all(row["synthetic_http_requests"] == 0 for i,row in enumerate(results) if i != 10)
     return {"creator":"Christian Köhler","synthetic":True,"real_network":False,"ha_real_test":False,
-        "scope":"Unchanged merge, runtime-state, eligibility functions and resolver/provider method with fake HA/HTTP; not full HA websocket transport/auth proof.",
-        "verdict":"FALL_B: special explicit opt-in absent on fresh defaults; ordinary disabled/profile gates remain effective",
-        "runtime_changes_performed":False,"cases":results,"captured_synthetic_requests":requests}
+        "scope":"Actual current merge, runtime-state, eligibility functions and resolver/provider method with fake HA/HTTP; not full HA websocket transport/auth proof.",
+        "verdict":"REPAIRED: explicit GBIF consent required in addition to existing gates; profiles cannot override",
+        "runtime_changes_performed":True,"cases":results,"captured_synthetic_requests":requests}
 
 
 if __name__ == "__main__":

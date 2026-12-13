@@ -25,6 +25,7 @@ DESIGN = json.loads((ROOT / "docs/p5_bio_intent_design.v1.json").read_text(encod
 SEMANTICS = json.loads((ROOT / "docs/p5_bio_semantics.v1.json").read_text(encoding="utf-8"))
 
 
+from wr_gbif_consent_fixture import assert_gbif_opt_in
 from wr_public_version_contract import assert_current_version_surfaces
 from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
@@ -42,7 +43,8 @@ class P5BioStaticAcceptance(unittest.TestCase):
         self.assertEqual(len(providers), 1)
         self.assertEqual(providers[0]["module"], "gbif_biodiversity")
         self.assertEqual(providers[0]["domains"], ["biological_hazards"])
-        self.assertFalse(providers[0]["default_enabled"])
+        self.assertTrue(providers[0]["default_enabled"])
+        assert_gbif_opt_in(self)
         self.assertIn('"biological_hazards": "Biologische Gefahren & Wildtiere"', CONST)
 
     def test_03_all_88_taxa_have_one_exact_internal_public_pair(self):

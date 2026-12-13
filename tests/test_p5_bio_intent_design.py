@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_gbif_consent_fixture import assert_gbif_opt_in
 from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
@@ -80,7 +81,8 @@ class P5BioIntentDesignTest(unittest.TestCase):
         self.assertEqual(contract["provider"], "gbif_biodiversity")
         rows = [x for x in REGISTRY if x["class"] == "GbifBiodiversityProvider"]
         self.assertEqual(len(rows), 1)
-        self.assertFalse(rows[0]["default_enabled"])
+        self.assertTrue(rows[0]["default_enabled"])
+        assert_gbif_opt_in(self)
         self.assertTrue(DESIGN["behavior"]["keep_existing_domain_opt_in"])
         self.assertTrue(DESIGN["behavior"]["keep_deny_only_profiles"])
         self.assertTrue(DESIGN["behavior"]["keep_admin_dynamic_taxon_nonpublic"])

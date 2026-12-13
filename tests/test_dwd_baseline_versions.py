@@ -124,9 +124,10 @@ class VersionIdentityTests(unittest.TestCase):
                     if node.name in methods:
                         node.body = [ast.Pass()]
                     return node
+                visit_AsyncFunctionDef = visit_FunctionDef
             # Only the single new helper import and approved method bodies differ.
             tree.body = [n for n in tree.body if not (isinstance(n, ast.ImportFrom)
-                         and n.module in {"wr_public_version_contract", "wr_public_catalog_delta"})]
+                         and n.module in {"wr_public_version_contract", "wr_public_catalog_delta", "wr_gbif_consent_fixture"})]
             tree = Scrub().visit(tree)
             self.assertEqual(ast_fingerprint(tree),
                              expected, item["path"])
@@ -148,7 +149,7 @@ class ExceptionScopeTests(unittest.TestCase):
         historical = json.loads(raw.decode("utf-8"))
         self.assertEqual(len(historical["exceptions"]), 21, "Prior approved list remains immutable")
         self.assertEqual(set(self.gate.approved_exceptions(snapshot)),
-                         {item["path"] for item in historical["exceptions"]} | set(self.gate.REPAIR_PATHS) | set(self.gate.FINAL_PATHS))
+                         {item["path"] for item in historical["exceptions"]} | set(self.gate.REPAIR_PATHS) | set(self.gate.FINAL_PATHS) | set(self.gate.CONSENT_PATHS))
         with self.assertRaisesRegex(ValueError, "inventory_changed"):
             self.gate.approved_exceptions(snapshot, raw + b" ")
         for field, value in (("path", "custom_components/weather_router/const.py"),
@@ -190,7 +191,7 @@ class ExceptionScopeTests(unittest.TestCase):
         approved = self.gate.approved_exceptions(snapshot)
         runtime = {name for name in approved if name.startswith("custom_components/")}
         self.assertEqual(runtime, {"custom_components/weather_router/providers/smithsonian_volcanoes.py",
-                                  "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js"})
+                                  "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js"} | {p for p in self.gate.CONSENT_PATHS if p.startswith("custom_components/")})
         contracts = {name for name in approved if name.startswith("contracts/")}
         self.assertEqual(contracts, {"contracts/consumer_v1/capability-map.draft.json"})
 

@@ -17,6 +17,7 @@ from homeassistant.exceptions import ConfigEntryError, ServiceValidationError
 from homeassistant.helpers.typing import ConfigType
 
 from .const import (
+    CONF_GBIF_DOMAIN_CONSENT,
     CONF_ENABLED_DOMAINS,
     CONF_ENABLED_PROVIDERS,
     CONF_CONSUMER_PROFILES,
@@ -57,6 +58,9 @@ def _validate_options(options: dict[str, Any]) -> None:
         or reference.split(".", 1)[0] not in LOCATION_DOMAINS
     ):
         raise ValueError(f"Invalid reference_location: {reference!r}")
+
+    if not isinstance(options.get(CONF_GBIF_DOMAIN_CONSENT, False), bool):
+        raise ValueError("gbif_domain_consent must be boolean")
 
     if not isinstance(options[CONF_ROUTER_ENABLED], bool):
         raise ValueError("router_enabled must be boolean")
@@ -150,6 +154,7 @@ class WeatherRouterRuntimeData:
     def routing_settings(self) -> dict[str, Any]:
         """Return the persistent router eligibility settings."""
         return {
+            "gbif_domain_consent": self.entry.options.get(CONF_GBIF_DOMAIN_CONSENT) is True,
             "router_enabled": bool(self.get(CONF_ROUTER_ENABLED)),
             "enabled_domains": tuple(self.get(CONF_ENABLED_DOMAINS)),
             "enabled_providers": tuple(self.get(CONF_ENABLED_PROVIDERS)),
@@ -160,11 +165,14 @@ class WeatherRouterRuntimeData:
         self,
         *,
         router_enabled: bool | None = None,
+        gbif_domain_consent: bool | None = None,
         enabled_domains: list[str] | tuple[str, ...] | None = None,
         enabled_providers: list[str] | tuple[str, ...] | None = None,
     ) -> None:
         """Persist one complete routing eligibility update atomically."""
         options = dict(self.entry.options)
+        if gbif_domain_consent is not None:
+            options[CONF_GBIF_DOMAIN_CONSENT] = gbif_domain_consent
         if router_enabled is not None:
             options[CONF_ROUTER_ENABLED] = router_enabled
         if enabled_domains is not None:

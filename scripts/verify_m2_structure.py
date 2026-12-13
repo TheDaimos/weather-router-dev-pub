@@ -135,6 +135,14 @@ REQUIRED_FILES = (
 )
 
 
+def _verify_provider_delta(entries, historical_providers):
+    """R11: exact historical identities plus the R1/R2-approved OPERA provider."""
+    expected = set(historical_providers) | {("opera", "OperaProvider")}
+    actual = {(item.get("module"), item.get("class")) for item in entries if isinstance(item, dict)}
+    if len(historical_providers) != 38 or len(expected) != 39 or len(entries) != len(expected) or actual != expected:
+        raise SystemExit("provider registry: historical identities plus OPERA delta mismatch")
+
+
 def main() -> None:
     """Validate the current source tree without importing Home Assistant."""
     missing = [str(path.relative_to(ROOT)) for path in REQUIRED_FILES if not path.is_file()]
@@ -595,7 +603,7 @@ def main() -> None:
         for item in registry.get("providers", [])
         if isinstance(item, dict)
     }
-    for expected_provider in (
+    historical_providers = (
         ("open_meteo", "OpenMeteoProvider"),
         ("open_meteo_pollen", "OpenMeteoPollenProvider"),
         ("rainviewer", "RainViewerProvider"),
@@ -634,13 +642,13 @@ def main() -> None:
         ("eumetsat_mtg_li", "EumetsatMtgLiProvider"),
         ("noaa_goes_glm", "NoaaGoesGlmProvider"),
         ("eccc_lightning", "EcccLightningProvider"),
-    ):
+    )
+    for expected_provider in historical_providers:
         if expected_provider not in registered:
             raise SystemExit(f"provider registry missing {expected_provider}")
 
     provider_entries = registry.get("providers", [])
-    if len(provider_entries) != 38:
-        raise SystemExit(f"provider registry: expected 38 providers, got {len(provider_entries)}")
+    _verify_provider_delta(provider_entries, historical_providers)
 
     registry_by_module_for_topics = {
         item.get("module"): item

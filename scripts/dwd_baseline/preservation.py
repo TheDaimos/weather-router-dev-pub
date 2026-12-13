@@ -39,6 +39,12 @@ FINAL_POLICY = ROOT / "docs/dwd/baseline/FINAL-EXCEPTIONS.json"
 FINAL_POLICY_SHA256 = "055b9ecab9e10779c43d50aa272d26592c6307ae03a3d7aefe13432fddacb345"
 FINAL_PATHS = ('custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js', 'scripts/dwd_baseline/r8b_counterprobe.cjs', 'scripts/verify_m2_structure.py', 'tests/test_dwd_baseline_investigation.py', 'tests/test_dwd_baseline_repairs.py', 'tests/test_dwd_baseline_versions.py')
 
+CONSENT_POLICY = ROOT / "docs/dwd/baseline/R10-R11-EXCEPTIONS.json"
+CONSENT_POLICY_SHA256 = "437085611f150be1e3b57fdb13870156a3a333f9e8b07191ecff919dc1c56dbd"
+CONSENT_EXTRA = ROOT / "docs/dwd/baseline/R10-R11-ADDITIONAL-PROTECTED.json"
+CONSENT_EXTRA_SHA256 = "b2623b6f564ee5ff06474a557a9992e8ec396d6f7d0de0a404127da0c04b2b7e"
+CONSENT_PATHS = ('custom_components/weather_router/__init__.py', 'custom_components/weather_router/const.py', 'custom_components/weather_router/consumer_api.py', 'custom_components/weather_router/frontend/weather-router-lab-routing.js', 'custom_components/weather_router/providers/gbif_biodiversity.py', 'custom_components/weather_router/websocket_api.py', 'scripts/dwd_baseline/gbif_activation_probe.py', 'scripts/verify_m2_structure.py', 'tests/test_dwd_baseline_versions.py', 'tests/test_dwd_final_remainder.py', 'tests/test_p5_bio_intent_design.py', 'tests/test_p5_bio_inventory.py', 'tests/test_p5_bio_static_acceptance.py')
+
 
 def inventory_digest(data):
     # Git's text normalization also applies to the newly frozen JSON file.
@@ -101,6 +107,22 @@ def approved_exceptions(snapshot, raw=None):
         result[name] = entry
     if seen != set(FINAL_PATHS):
         raise ValueError("incomplete_final_inventory")
+    raw_consent = CONSENT_POLICY.read_bytes()
+    if inventory_digest(raw_consent) != CONSENT_POLICY_SHA256:
+        raise ValueError("consent_exception_inventory_changed")
+    consent = json.loads(raw_consent.decode("utf-8"))
+    seen = set()
+    for entry in consent["exceptions"]:
+        name = entry["path"]
+        if (name in seen or name not in CONSENT_PATHS or name not in snapshot["files"]
+                or entry["original_git_blob"] != snapshot["files"][name]["git_blob"]
+                or entry["git_mode"] != snapshot["files"][name]["git_mode"]
+                or not entry["authorization"] or not entry["reason"] or not entry["countertests"]):
+            raise ValueError("unauthorized_consent_exception:" + name)
+        seen.add(name)
+        result[name] = entry
+    if seen != set(CONSENT_PATHS):
+        raise ValueError("incomplete_consent_inventory")
     return result
 
 
@@ -122,6 +144,13 @@ def protected_snapshot():
     extra = json.loads(raw.decode("utf-8"))
     if extra["source_commit"] != "ae18b4239c8957efa390a285e79b392bb2d34dde" or set(extra["files"]) & set(snapshot["files"]):
         raise ValueError("final_additional_scope")
+    snapshot["files"].update(extra["files"])
+    raw = CONSENT_EXTRA.read_bytes()
+    if inventory_digest(raw) != CONSENT_EXTRA_SHA256:
+        raise ValueError("consent_additional_inventory_changed")
+    extra = json.loads(raw.decode("utf-8"))
+    if extra["handoff_commit"] != "37ef07a5c99e742703a971ec06468731000eb81d" or set(extra["files"]) & set(snapshot["files"]):
+        raise ValueError("consent_additional_scope")
     snapshot["files"].update(extra["files"])
     return snapshot
 
@@ -200,10 +229,10 @@ def main():
     parser.add_argument("--functional", action="store_true")
     args = parser.parse_args()
     errors = verify()
-    print(json.dumps({"stage": "R9-R8b-R10", "baseline": BASE,
-        "protected_original_files": 451, "additionally_frozen_gate_files": 9,
+    print(json.dumps({"stage": "R10-consent-R11", "baseline": BASE,
+        "protected_original_files": 451, "additionally_frozen_gate_files": 11, "new_individually_frozen_files": 4,
         "approved_file_exceptions": len(approved_exceptions(protected_snapshot())),
-        "violations": errors, "runtime_repair_authorized": "R4 URL retained; R8b _rdGitExport only; GBIF forbidden"}, indent=2))
+        "violations": errors, "runtime_repair_authorized": "R4/R8b retained; isolated GBIF consent only"}, indent=2))
     if errors:
         return 1
     if args.functional:
@@ -216,7 +245,7 @@ def main():
                                      "-s", "tests", "-p", pattern, "-v"], cwd=ROOT)
             if result.returncode:
                 return result.returncode
-        for pattern in ("test_dwd_baseline_repairs.py", "test_dwd_final_remainder.py"):
+        for pattern in ("test_dwd_baseline_repairs.py", "test_dwd_final_remainder.py", "test_dwd_gbif_repair.py"):
             result = subprocess.run([sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests",
                                      "-p", pattern, "-v"], cwd=ROOT)
             if result.returncode:

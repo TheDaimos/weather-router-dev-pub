@@ -176,11 +176,13 @@ def _routing_settings(hass: HomeAssistant) -> dict[str, Any]:
     if callable(resolver):
         settings = resolver()
         return {
+            "gbif_domain_consent": settings.get("gbif_domain_consent") is True,
             "router_enabled": bool(settings["router_enabled"]),
             "enabled_domains": set(settings["enabled_domains"]),
             "enabled_providers": set(settings["enabled_providers"]),
         }
     return {
+        "gbif_domain_consent": entry.options.get("gbif_domain_consent") is True,
         "router_enabled": bool(entry.options.get(CONF_ROUTER_ENABLED, True)),
         "enabled_domains": set(entry.options.get(CONF_ENABLED_DOMAINS, ())),
         "enabled_providers": set(entry.options.get(CONF_ENABLED_PROVIDERS, ())),
@@ -218,6 +220,8 @@ def _provider_policy(
     if not settings["router_enabled"]:
         return False, "router_disabled"
     if provider.id not in settings["enabled_providers"]:
+        return False, "provider_disabled"
+    if provider.id == "gbif_biodiversity" and settings.get("gbif_domain_consent") is not True:
         return False, "provider_disabled"
     domains = set(getattr(provider, "router_domains", ("weather",)))
     if domains and not domains.intersection(settings["enabled_domains"]):
@@ -305,6 +309,7 @@ def _routing_settings_payload(
         )
     return {
         "schema": "weather_router.routing_settings.v1",
+        "gbif_domain_consent": settings.get("gbif_domain_consent") is True,
         "router_enabled": settings["router_enabled"],
         "domains": [
             {
@@ -353,6 +358,7 @@ async def websocket_routing_settings(
     {
         vol.Required("type"): "weather_router/routing_settings_update",
         vol.Optional("router_enabled"): bool,
+        vol.Optional("gbif_domain_consent"): bool,
         vol.Optional("enabled_domains"): [str],
         vol.Optional("enabled_providers"): [str],
     }
@@ -404,6 +410,7 @@ async def websocket_routing_settings_update(
 
     setter(
         router_enabled=msg.get("router_enabled"),
+        **({"gbif_domain_consent": msg["gbif_domain_consent"]} if "gbif_domain_consent" in msg else {}),
         enabled_domains=enabled_domains,
         enabled_providers=enabled_providers,
     )

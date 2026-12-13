@@ -19,6 +19,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 
 from . import CapabilityInfo, NetworkTargetInfo, ProviderInfo
+from ..gbif_consent import require_gbif_access
 
 _PROVIDER_REVISION = "wr-0.10.73-gbif-bio-3"
 _CATALOG_PATH = Path(__file__).with_name("biological_taxa.json")
@@ -217,6 +218,7 @@ class GbifBiodiversityProvider:
         hass: HomeAssistant,
         item: _TaxonLayer,
     ) -> dict[str, Any]:
+        require_gbif_access(hass)
         from ..diagnostic_center import observed_clientsession
         session = observed_clientsession(hass, "gbif_biodiversity", async_get_clientsession(hass))
         match_params = {
@@ -241,6 +243,7 @@ class GbifBiodiversityProvider:
         ) as response:
             response.raise_for_status()
             payload = await response.json(content_type=None)
+        require_gbif_access(hass)
 
         usage = payload.get("usage") if isinstance(payload.get("usage"), dict) else {}
         accepted_usage = (
@@ -289,11 +292,13 @@ class GbifBiodiversityProvider:
         hass: HomeAssistant,
         capability_id: str,
     ) -> dict[str, Any]:
+        require_gbif_access(hass)
         item = _LAYER_BY_CAPABILITY.get(capability_id)
         if item is None:
             raise ValueError(f"Unsupported GBIF biodiversity capability: {capability_id}")
 
         match = await self._async_taxon_match(hass, item)
+        require_gbif_access(hass)
         from_year, _ = _catalog()
         current_year = datetime.now(timezone.utc).year
         query = urlencode(
@@ -364,6 +369,7 @@ class GbifBiodiversityProvider:
         scientific_name: str,
     ) -> dict[str, Any]:
         """Resolve an arbitrary GBIF taxon into an admin-Lab occurrence-density layer."""
+        require_gbif_access(hass)
         name = str(scientific_name or "").strip()
         if len(name) < 2 or len(name) > 200:
             raise ValueError("Taxonname muss zwischen 2 und 200 Zeichen lang sein")
@@ -375,6 +381,7 @@ class GbifBiodiversityProvider:
             group="dynamic",
         )
         match = await self._async_taxon_match(hass, dynamic)
+        require_gbif_access(hass)
         from_year, _ = _catalog()
         current_year = datetime.now(timezone.utc).year
         query = urlencode(

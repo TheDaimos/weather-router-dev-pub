@@ -765,6 +765,21 @@ if (!proto.__weatherRouterRoutingEnhanced) {
         </label>
       </div>
 
+      <div class="router-master">
+        <div>
+          <strong>GBIF ausdrücklich erlauben</strong>
+          <small>GBIF benötigt zum Schutz Ihrer Entscheidung eine zusätzliche Bestätigung,
+            auch bei bestehenden Installationen. Erst danach dürfen GBIF-Vorkommensdaten
+            abgefragt werden. Router, biologischer Fachbereich und GBIF müssen ebenfalls
+            aktiv sein. Ausschalten widerruft die Zustimmung; andere Dienste bleiben unverändert.</small>
+        </div>
+        <label class="router-switch">
+          <input id="router-gbif-consent" type="checkbox"
+            ${settings.gbif_domain_consent === true ? "checked" : ""}>
+          <span>${settings.gbif_domain_consent === true ? "Bestätigt" : "Nicht bestätigt"}</span>
+        </label>
+      </div>
+
       <details class="router-fold" data-router-fold-key="router-domains"
         ${foldOpen("router-domains", false) ? "open" : ""}>
         <summary>
@@ -858,6 +873,11 @@ if (!proto.__weatherRouterRoutingEnhanced) {
         this._routingRender();
       });
     }
+
+    const gbifConsent = host.querySelector("#router-gbif-consent");
+    gbifConsent?.addEventListener("change", () => {
+      void this._routingUpdate({ gbif_domain_consent: Boolean(gbifConsent.checked) });
+    });
 
     const master = host.querySelector("#router-master-enabled");
     master?.addEventListener("change", () => {

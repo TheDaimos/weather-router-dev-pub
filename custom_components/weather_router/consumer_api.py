@@ -339,6 +339,7 @@ def _runtime_state(hass: HomeAssistant) -> tuple[bool, dict[str, Any]]:
     if runtime is not None and callable(getattr(runtime, "routing_settings", None)):
         raw = runtime.routing_settings()
         return ready, {
+            "gbif_domain_consent": raw.get("gbif_domain_consent") is True,
             "router_enabled": bool(raw["router_enabled"]),
             "enabled_domains": set(raw["enabled_domains"]),
             "enabled_providers": set(raw["enabled_providers"]),
@@ -347,6 +348,7 @@ def _runtime_state(hass: HomeAssistant) -> tuple[bool, dict[str, Any]]:
 
     options = entry.options
     return ready, {
+        "gbif_domain_consent": options.get("gbif_domain_consent") is True,
         "router_enabled": bool(options.get(CONF_ROUTER_ENABLED, True)),
         "enabled_domains": set(options.get(CONF_ENABLED_DOMAINS, ())),
         "enabled_providers": set(options.get(CONF_ENABLED_PROVIDERS, ())),
@@ -966,6 +968,9 @@ def _candidate_enabled(
         return False, "domain_disabled"
 
     if provider.id not in state["enabled_providers"]:
+        return False, "provider_disabled"
+
+    if provider.id == "gbif_biodiversity" and state.get("gbif_domain_consent") is not True:
         return False, "provider_disabled"
 
     provider_domains = set(getattr(provider, "router_domains", ("weather",)))

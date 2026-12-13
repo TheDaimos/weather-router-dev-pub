@@ -1,0 +1,48 @@
+{
+  "creator": "Christian Köhler",
+  "handoff_commit": "37ef07a5c99e742703a971ec06468731000eb81d",
+  "files": {
+    "scripts/dwd_baseline/gbif_activation_probe.py": {
+      "sha256": "df65d4b140c06399d64bb14a6ca6158b17370ae116c92a846b94209fc1740336",
+      "git_blob": "d261dbf13632541eef91ed3276f19724025ae6f8",
+      "git_mode": "100644",
+      "lf_text": true,
+      "origin_commit": "37ef07a5c99e742703a971ec06468731000eb81d"
+    },
+    "tests/test_dwd_final_remainder.py": {
+      "sha256": "4a28b5bc80ce8b14632b15a1f1dbe3431ad5f04f9ec0e5d27f490a43f1970de5",
+      "git_blob": "e638b4fdc0990e6b8f2c3a7d537c8a85a1f4437c",
+      "git_mode": "100644",
+      "lf_text": true,
+      "origin_commit": "37ef07a5c99e742703a971ec06468731000eb81d"
+    },
+    "custom_components/weather_router/gbif_consent.py": {
+      "sha256": "6088e37ae0139290484916c86fe07f0d862fbfb45500602ccf664aa4dd5754de",
+      "git_blob": "db70591899d5a4f9498e880b5d41607135fb8248",
+      "git_mode": "100644",
+      "lf_text": true,
+      "origin": "new individually authorized R10/R11 source, exact target frozen"
+    },
+    "tests/wr_gbif_consent_fixture.py": {
+      "sha256": "5967b9fe1a862f149c775db74cc2a6cbc510fa7145dd2406f928b604d3cee87b",
+      "git_blob": "8bca8bbd0b7b16e59c97fb8abffdc04b7e00b423",
+      "git_mode": "100644",
+      "lf_text": true,
+      "origin": "new individually authorized R10/R11 source, exact target frozen"
+    },
+    "tests/test_dwd_gbif_repair.py": {
+      "sha256": "dc9d7a99e5ee6ed4292a36a014bb12205f4c2409d08399de9a1fd53762335f25",
+      "git_blob": "22ac81bd152ae14d90a2ed6ad50b194837d7ce16",
+      "git_mode": "100644",
+      "lf_text": true,
+      "origin": "new individually authorized R10/R11 source, exact target frozen"
+    },
+    "scripts/dwd_baseline/gbif_admin_probe.cjs": {
+      "sha256": "eed35b829f616e20530982369869c0fc0fb15ec669d3999433cd01c5b6a69dba",
+      "git_blob": "13c5e80487a695c3107f80fc00782252ba7354c8",
+      "git_mode": "100644",
+      "lf_text": true,
+      "origin": "new individually authorized R10/R11 source, exact target frozen"
+    }
+  }
+}

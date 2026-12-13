@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import unittest
+from wr_gbif_consent_fixture import assert_gbif_opt_in
 from wr_public_catalog_delta import assert_catalog_delta, expected_count
 
 
@@ -59,7 +60,7 @@ class P5BioInventoryContractTest(unittest.TestCase):
                 "module": "gbif_biodiversity",
                 "class": "GbifBiodiversityProvider",
                 "domains": ["biological_hazards"],
-                "default_enabled": False,
+                "default_enabled": True,
             }],
         )
         self.assertEqual(INVENTORY["provider"]["id"], GBIF_PROVIDER_ID)
@@ -68,6 +69,7 @@ class P5BioInventoryContractTest(unittest.TestCase):
             "GBIF · Biologische Vorkommen",
         )
         self.assertFalse(INVENTORY["provider"]["default_enabled"])
+        assert_gbif_opt_in(self)
 
     def test_taxon_catalog_is_a_lossless_inventory(self) -> None:
         original = CATALOG["taxa"]

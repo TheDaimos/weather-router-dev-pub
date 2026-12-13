@@ -54,10 +54,22 @@ class FinalRemainderTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(raw).hexdigest(), expected)
         old = ast.parse(raw)
         new = ast.parse((ROOT / "scripts/verify_m2_structure.py").read_text(encoding="utf-8"))
-        new.body = [node for node in new.body if not (isinstance(node,ast.FunctionDef) and node.name=="_verify_product_versions")
+        new.body = [node for node in new.body if not (isinstance(node,ast.FunctionDef) and node.name in {"_verify_product_versions", "_verify_provider_delta"})
                     and not (isinstance(node,ast.Import) and all(alias.name in {"sys","unittest"} for alias in node.names))]
         old_main = next(n for n in old.body if isinstance(n,ast.FunctionDef) and n.name=="main")
         new_main = next(n for n in new.body if isinstance(n,ast.FunctionDef) and n.name=="main")
+        # R11 is the only additional permitted structural change. Normalize its
+        # exact historical tuple/loop and delta call back, then compare every AST node.
+        position=next(i for i,n in enumerate(new_main.body) if isinstance(n,ast.Assign) and isinstance(n.targets[0],ast.Name) and n.targets[0].id=="historical_providers")
+        old_loop=next(n for n in old_main.body if isinstance(n,ast.For) and isinstance(n.target,ast.Name) and n.target.id=="expected_provider")
+        self.assertEqual(ast.literal_eval(new_main.body[position].value),ast.literal_eval(old_loop.iter))
+        expected_loop=deepcopy(old_loop);expected_loop.iter=ast.Name(id="historical_providers",ctx=ast.Load())
+        self.assertEqual(ast_fingerprint(new_main.body[position+1]),ast_fingerprint(expected_loop))
+        new_main.body[position:position+2]=[deepcopy(old_loop)]
+        delta=next(i for i,n in enumerate(new_main.body) if isinstance(n,ast.Expr) and isinstance(n.value,ast.Call) and isinstance(n.value.func,ast.Name) and n.value.func.id=="_verify_provider_delta")
+        self.assertEqual(ast.unparse(new_main.body[delta]),"_verify_provider_delta(provider_entries, historical_providers)")
+        old_count=next(n for n in old_main.body if isinstance(n,ast.If) and ast.unparse(n.test)=="len(provider_entries) != 38")
+        new_main.body[delta]=deepcopy(old_count)
         start = next(i for i,n in enumerate(old_main.body) if isinstance(n,ast.If)
                      and ast.unparse(n.test)=='manifest.get(\'version\') != \'0.10.0\'')
         end = next(i for i,n in enumerate(old_main.body) if isinstance(n,ast.Assign)
@@ -133,25 +145,29 @@ class FinalRemainderTests(unittest.TestCase):
 
     def test_gbif_runtime_defaults_and_historical_protection_unchanged(self):
         pre = audit.read("docs/dwd/baseline/PRE-CHANGE.json")["files"]
+        allowed = audit.read("docs/dwd/baseline/R10-R11-EXCEPTIONS.json")["exceptions"]
+        allowed = {r["path"]:r for r in allowed}
         for path in ("custom_components/weather_router/providers/gbif_biodiversity.py","custom_components/weather_router/providers/registry.json",
                      "custom_components/weather_router/const.py","custom_components/weather_router/__init__.py",
                      "custom_components/weather_router/consumer_api.py","custom_components/weather_router/consumer_profiles.py",
                      "custom_components/weather_router/websocket_api.py","docs/p5_bio_semantics.v1.json","docs/p5_bio_intent_design.v1.json"):
-            self.assertEqual(hashlib.sha256((ROOT / path).read_bytes().replace(b"\r\n",b"\n")).hexdigest(),pre[path]["sha256"])
+            self.assertEqual(hashlib.sha256((ROOT / path).read_bytes().replace(b"\r\n",b"\n")).hexdigest(),allowed[path]["approved_sha256"] if path in allowed else pre[path]["sha256"])
 
 
 class GbifActivationEvidenceTests(unittest.IsolatedAsyncioTestCase):
     async def test_real_gate_resolver_provider_chain_demonstrates_case_b(self):
         module = load("_r10_complete_probe",ROOT / "scripts/dwd_baseline/gbif_activation_probe.py")
         result = await module.observations()
-        self.assertIn("FALL_B",result["verdict"])
+        self.assertIn("FALL_B",audit.read("docs/dwd/baseline/FINAL-R10-EVIDENCE.json")["verdict"])
+        self.assertIn("REPAIRED",result["verdict"])
         fresh = result["cases"][0]
         self.assertFalse(fresh["explicit_activation_in_saved_options"])
-        self.assertTrue(fresh["global_eligible"])
-        self.assertTrue(fresh["tile_descriptor_produced"])
-        self.assertEqual(fresh["synthetic_http_requests"],1)
+        self.assertFalse(fresh["global_eligible"])
+        self.assertFalse(fresh["tile_descriptor_produced"])
+        self.assertEqual(fresh["synthetic_http_requests"],0)
+        self.assertEqual(result["cases"][10]["synthetic_http_requests"],1)
         self.assertFalse(fresh["tile_pixels_downloaded"])
         self.assertTrue(all(c["saved_options_unchanged"] for c in result["cases"]))
         self.assertTrue(result["cases"][2]["other_weather_provider_eligible"])
         self.assertFalse(result["real_network"])
-        self.assertFalse(result["runtime_changes_performed"])
+        self.assertTrue(result["runtime_changes_performed"])
