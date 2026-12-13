@@ -25,11 +25,19 @@ ADDITIONS = ("docs/dwd/", "scripts/dwd_baseline/",
              "tests/test_dwd_baseline_investigation.py",
              "tests/wr_public_catalog_delta.py",
              "tests/test_dwd_baseline_repairs.py",
+             "tests/test_dwd_final_remainder.py",
              ".github/workflows/dwd-baseline-stage1.yml")
 
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
+
+
+FINAL_EXTRA = ROOT / "docs/dwd/baseline/FINAL-ADDITIONAL-PROTECTED.json"
+FINAL_EXTRA_SHA256 = "6d51c9a1720b7a870ddbe2b2ef21f1c22f396e89db9737a8fc2ac996b1ee5b7c"
+FINAL_POLICY = ROOT / "docs/dwd/baseline/FINAL-EXCEPTIONS.json"
+FINAL_POLICY_SHA256 = "055b9ecab9e10779c43d50aa272d26592c6307ae03a3d7aefe13432fddacb345"
+FINAL_PATHS = ('custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js', 'scripts/dwd_baseline/r8b_counterprobe.cjs', 'scripts/verify_m2_structure.py', 'tests/test_dwd_baseline_investigation.py', 'tests/test_dwd_baseline_repairs.py', 'tests/test_dwd_baseline_versions.py')
 
 
 def inventory_digest(data):
@@ -77,6 +85,22 @@ def approved_exceptions(snapshot, raw=None):
         result[name] = entry
     if seen != set(REPAIR_PATHS):
         raise ValueError("incomplete_repair_inventory")
+    raw_final = FINAL_POLICY.read_bytes()
+    if inventory_digest(raw_final) != FINAL_POLICY_SHA256:
+        raise ValueError("final_exception_inventory_changed")
+    final = json.loads(raw_final.decode("utf-8"))
+    seen = set()
+    for entry in final["exceptions"]:
+        name = entry["path"]
+        if (name in seen or name not in FINAL_PATHS or name not in snapshot["files"]
+                or entry["original_git_blob"] != snapshot["files"][name]["git_blob"]
+                or entry["git_mode"] != snapshot["files"][name]["git_mode"]
+                or not entry["authorization"] or not entry["reason"] or not entry["countertests"]):
+            raise ValueError("unauthorized_final_exception:" + name)
+        seen.add(name)
+        result[name] = entry
+    if seen != set(FINAL_PATHS):
+        raise ValueError("incomplete_final_inventory")
     return result
 
 
@@ -91,6 +115,13 @@ def protected_snapshot():
     extra = json.loads(raw.decode("utf-8"))
     if extra["source_commit"] != "1fc00b07519b9a50975f55141d0e159dbd380d7b" or set(extra["files"]) & set(snapshot["files"]):
         raise ValueError("additional_inventory_scope")
+    snapshot["files"].update(extra["files"])
+    raw = FINAL_EXTRA.read_bytes()
+    if inventory_digest(raw) != FINAL_EXTRA_SHA256:
+        raise ValueError("final_additional_inventory_changed")
+    extra = json.loads(raw.decode("utf-8"))
+    if extra["source_commit"] != "ae18b4239c8957efa390a285e79b392bb2d34dde" or set(extra["files"]) & set(snapshot["files"]):
+        raise ValueError("final_additional_scope")
     snapshot["files"].update(extra["files"])
     return snapshot
 
@@ -169,10 +200,10 @@ def main():
     parser.add_argument("--functional", action="store_true")
     args = parser.parse_args()
     errors = verify()
-    print(json.dumps({"stage": "R1-R8", "baseline": BASE,
-        "protected_original_files": 451, "additionally_frozen_gate_files": 6,
+    print(json.dumps({"stage": "R9-R8b-R10", "baseline": BASE,
+        "protected_original_files": 451, "additionally_frozen_gate_files": 9,
         "approved_file_exceptions": len(approved_exceptions(protected_snapshot())),
-        "violations": errors, "runtime_repair_authorized": "R4: one GVP User-Agent URL only"}, indent=2))
+        "violations": errors, "runtime_repair_authorized": "R4 URL retained; R8b _rdGitExport only; GBIF forbidden"}, indent=2))
     if errors:
         return 1
     if args.functional:
@@ -185,8 +216,11 @@ def main():
                                      "-s", "tests", "-p", pattern, "-v"], cwd=ROOT)
             if result.returncode:
                 return result.returncode
-        return subprocess.run([sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests",
-                               "-p", "test_dwd_baseline_repairs.py", "-v"], cwd=ROOT).returncode
+        for pattern in ("test_dwd_baseline_repairs.py", "test_dwd_final_remainder.py"):
+            result = subprocess.run([sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests",
+                                     "-p", pattern, "-v"], cwd=ROOT)
+            if result.returncode:
+                return result.returncode
     return 0
 
 

@@ -123,15 +123,21 @@ class RepairPreservationTests(unittest.TestCase):
         original = audit.read("docs/dwd/baseline/PRE-CHANGE.json")["files"]
         for name in ("weather-router-lab-routing-diagnostics.js", "weather-router-lab-log-export.js"):
             path = "custom_components/weather_router/frontend/" + name
-            self.assertEqual(hashlib.sha256((ROOT / path).read_bytes().replace(b"\r\n",b"\n")).hexdigest(), original[path]["sha256"])
+            data = (ROOT / path).read_text(encoding="utf-8")
+            if name == "weather-router-lab-routing-diagnostics.js":
+                # Only the now authorized function differs; every other byte is frozen.
+                start = data.index('  proto._rdGitExport = async function() {')
+                end = data.index('\n  proto.', start + 5)
+                data = data[:start] + audit.read("docs/dwd/baseline/FINAL-SCOPE-BASELINE.json")["rdGitExport_original"] + data[end:]
+            self.assertEqual(hashlib.sha256(data.encode("utf-8")).hexdigest(), original[path]["sha256"])
         observations = audit.observations()["export_counterprobe"]["cases"]
-        self.assertEqual(observations[3]["exported"], "NEU")
+        self.assertIsNone(observations[3]["exported"])
         self.assertIsNone(observations[4]["exported"])
         self.assertEqual(observations[5]["calls"], 0)
         extra = json.loads(subprocess.check_output(["node", str(ROOT / "scripts/dwd_baseline/r8b_counterprobe.cjs")], text=True, encoding="utf-8"))
         self.assertEqual(len(extra["cases"]), 8)
-        self.assertFalse(extra["runtime_repair_performed"])
-        self.assertEqual(extra["cases"][3]["archived"], extra["cases"][0]["archived"])
+        self.assertTrue(extra["runtime_repair_performed"])
+        self.assertFalse(extra["cases"][3]["field_present"])
         self.assertTrue(all(row["raw_trace_unchanged"] for row in extra["cases"]))
 
     def test_repair_manifest_tamper_and_unapproved_runtime_path_rejected(self):

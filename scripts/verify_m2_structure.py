@@ -7,6 +7,8 @@ import ast
 import importlib.util
 import json
 import re
+import sys
+import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,6 +17,15 @@ FRONTEND = INTEGRATION / "frontend"
 PROVIDERS = INTEGRATION / "providers"
 CONSUMER_V1 = ROOT / "contracts" / "consumer_v1"
 DIAGNOSTICS_CONTRACT = ROOT / "contracts" / "diagnostics"
+
+
+def _verify_product_versions(backend, manifest, lab, loader):
+    """Use the shared manifest identity contract; API versions remain independent."""
+    sys.path.insert(0, str(ROOT / "tests"))
+    from wr_public_version_contract import assert_current_version_surfaces
+    build, generation = assert_current_version_surfaces(
+        unittest.TestCase(), backend, lab, loader, manifest=manifest)
+    return manifest["version"], f"{build[0]}.{build[1]}-loader-{generation}"
 
 REQUIRED_FILES = (
     INTEGRATION / "__init__.py",
@@ -360,23 +371,10 @@ def main() -> None:
 
     const_source = (INTEGRATION / "const.py").read_text(encoding="utf-8")
     manifest = json.loads((INTEGRATION / "manifest.json").read_text(encoding="utf-8"))
-    if manifest.get("version") != "0.10.0":
-        raise SystemExit("manifest version must remain the accepted 0.10.0 integration baseline")
-    if 'INTEGRATION_VERSION: Final = "0.10.0"' not in const_source:
-        raise SystemExit("const.py integration version differs from manifest baseline")
-
-    dev_build_match = re.search(
-        r'DEV_BUILD_VERSION: Final = "([^"]+)"',
-        const_source,
-    )
-    dev_loader_match = re.search(
-        r'DEV_LOADER_REV: Final = "([^"]+)"',
-        const_source,
-    )
-    if dev_build_match is None or dev_loader_match is None:
-        raise SystemExit("const.py missing DEV build/loader revision")
-    expected_dev_build = dev_build_match.group(1)
-    expected_dev_loader = dev_loader_match.group(1)
+    expected_dev_build, expected_dev_loader = _verify_product_versions(
+        const_source, manifest,
+        (FRONTEND / "weather-router-lab.js").read_text(encoding="utf-8"),
+        (FRONTEND / "weather-router-lab-dev-loader.js").read_text(encoding="utf-8"))
 
     expected = {
         "domain": "weather_router",
@@ -384,7 +382,6 @@ def main() -> None:
         "config_flow": True,
         "integration_type": "service",
         "single_config_entry": True,
-        "version": "0.10.0",
     }
     for key, value in expected.items():
         if manifest.get(key) != value:

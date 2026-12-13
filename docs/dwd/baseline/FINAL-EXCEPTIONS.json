@@ -1,0 +1,104 @@
+{
+  "creator": "Christian Köhler",
+  "handoff_commit": "ae18b4239c8957efa390a285e79b392bb2d34dde",
+  "runtime_scope": "_rdGitExport only; GVP URL retained; GBIF runtime prohibited",
+  "r10_case": "B; investigation only",
+  "exceptions": [
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js",
+      "scope": "R8b",
+      "original_git_blob": "e21d47a09ce025090b62cecda746e3131972422e",
+      "handoff_git_blob": "e21d47a09ce025090b62cecda746e3131972422e",
+      "handoff_sha256": "2977f832a6d7b475e0e0a3f07a9cfc120f43e8fde6714ad3d3bee91ccc91cfe3",
+      "approved_git_blob": "ce3a73eae17f998673bfbacba1a98acb09898917",
+      "approved_sha256": "20fff8767bf9a0817bede573560f207260fa9f76abaccc04e6c3a838bfb02fb5",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, final R9 / R8b / R10 authorization 13.12.2026",
+      "reason": "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js: R8b. Existing nonauthorized runtime, backend export and contract fields remain frozen.",
+      "countertests": "tests/test_dwd_final_remainder.py; all 105 retained tests; Node eight+11+trace-sequence; whole regression",
+      "authorized_function": "_rdGitExport only; all outside bytes reconstructed and compared to original SHA256"
+    },
+    {
+      "path": "scripts/dwd_baseline/r8b_counterprobe.cjs",
+      "scope": "R8b",
+      "original_git_blob": "f4907d25423efabeb727a02f52b630ab232b3306",
+      "handoff_git_blob": "f4907d25423efabeb727a02f52b630ab232b3306",
+      "handoff_sha256": "ca14b3bdd7128f96c77e6bb19c1636fd04619217c18c3140bdd4ecccb9a49807",
+      "approved_git_blob": "a304843e4620a01e491042e7c3296491961e3c60",
+      "approved_sha256": "f2253e85cdc4839dce8dec38852fd9c79d9fc39b32c9583e8d0b50c023e662a8",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, final R9 / R8b / R10 authorization 13.12.2026",
+      "reason": "scripts/dwd_baseline/r8b_counterprobe.cjs: R8b. Existing nonauthorized runtime, backend export and contract fields remain frozen.",
+      "countertests": "tests/test_dwd_final_remainder.py; all 105 retained tests; Node eight+11+trace-sequence; whole regression"
+    },
+    {
+      "path": "scripts/verify_m2_structure.py",
+      "scope": "R9",
+      "original_git_blob": "d8162cbf7353ea20cd61dfc55123ce485965fbb1",
+      "handoff_git_blob": "d8162cbf7353ea20cd61dfc55123ce485965fbb1",
+      "handoff_sha256": "586af4211006e02354a64230eced38945ef4a0334d98e7e0d3dfce3e6637f85e",
+      "approved_git_blob": "1abcb24d0f2cebb9d30413414779fd88fdd9e65e",
+      "approved_sha256": "8577eef2d2564776dc12c72b12a01e58cfbe223d95ec833e5764eff402151b67",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, final R9 / R8b / R10 authorization 13.12.2026",
+      "reason": "scripts/verify_m2_structure.py: R9. Existing nonauthorized runtime, backend export and contract fields remain frozen.",
+      "countertests": "tests/test_dwd_final_remainder.py; all 105 retained tests; Node eight+11+trace-sequence; whole regression"
+    },
+    {
+      "path": "tests/test_dwd_baseline_investigation.py",
+      "scope": "Preservation: maintain all 105 identities under authorized R8b behavior",
+      "original_git_blob": "ca756a6d016c7b81756941a650a6188da61889e5",
+      "handoff_git_blob": "74f38d056dc314b043660666359e3aca356e4506",
+      "handoff_sha256": "ef968c7b3d7e5276b48096e10b4c624c9517ce47119f3245d2d9ef6695683a0f",
+      "approved_git_blob": "642f72ec2d49e89197bc30e2f511148e2083ba57",
+      "approved_sha256": "eb273552f2a170579e47df18ff41b87a348ba8c66fe02c600ce103001ee3beef",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, final R9 / R8b / R10 authorization 13.12.2026",
+      "reason": "tests/test_dwd_baseline_investigation.py: Preservation: maintain all 105 identities under authorized R8b behavior. Existing nonauthorized runtime, backend export and contract fields remain frozen.",
+      "countertests": "tests/test_dwd_final_remainder.py; all 105 retained tests; Node eight+11+trace-sequence; whole regression",
+      "authorized_methods": [
+        "test_export_observations_keep_unresolved_unknown_number_explicit",
+        "test_map_drift_is_exactly_metadata_opera_not_general_contract_rewrite"
+      ],
+      "non_authorized_ast_sha256": "e8dbc0bcd24d5e29ae77c651b54dd08418cf21407bc351330f91064905167a44"
+    },
+    {
+      "path": "tests/test_dwd_baseline_repairs.py",
+      "scope": "Preservation: maintain all 105 identities under authorized R8b behavior",
+      "original_git_blob": "393066884ddc27830090313d97ae0d244649b3ee",
+      "handoff_git_blob": "393066884ddc27830090313d97ae0d244649b3ee",
+      "handoff_sha256": "299983d350b7b7d7a10371f3807280ef349dc507e695c55cb9c884b9ee72d3a2",
+      "approved_git_blob": "9862f529a8b602e966a284f5aca0294aa6c15a51",
+      "approved_sha256": "1aebbfb6a4b4cf468732bf3f2819d6938d17bd0af9d9571e2ab453cfcb1d4426",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, final R9 / R8b / R10 authorization 13.12.2026",
+      "reason": "tests/test_dwd_baseline_repairs.py: Preservation: maintain all 105 identities under authorized R8b behavior. Existing nonauthorized runtime, backend export and contract fields remain frozen.",
+      "countertests": "tests/test_dwd_final_remainder.py; all 105 retained tests; Node eight+11+trace-sequence; whole regression",
+      "authorized_methods": [
+        "test_no_r8b_runtime_or_export_schema_change"
+      ],
+      "non_authorized_ast_sha256": "8fc82e16af59cd3079e9e443ebbc2bab8fd34ad02b9da27dbbd229348c165ce3"
+    },
+    {
+      "path": "tests/test_dwd_baseline_versions.py",
+      "scope": "Preservation: maintain all 105 identities under authorized R8b behavior",
+      "original_git_blob": "cc330e77683d3f541c6b40f6f4cff368ef0e6e9c",
+      "handoff_git_blob": "431ba8801ff64890e1127197b7bf380af408d365",
+      "handoff_sha256": "a91eeb969190dc31f752f167c609e6fc161e6c48dc2d634284df388797f64e6a",
+      "approved_git_blob": "924fbd018c21e32732390f85296987a5b3ad40c3",
+      "approved_sha256": "825caeb57401938ce27d07465f6f90b0a1e484b2d19949c715b7e6e5dd8db3e5",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, final R9 / R8b / R10 authorization 13.12.2026",
+      "reason": "tests/test_dwd_baseline_versions.py: Preservation: maintain all 105 identities under authorized R8b behavior. Existing nonauthorized runtime, backend export and contract fields remain frozen.",
+      "countertests": "tests/test_dwd_final_remainder.py; all 105 retained tests; Node eight+11+trace-sequence; whole regression",
+      "authorized_methods": [
+        "setUp",
+        "test_approved_registry_original_snapshot_stays_frozen",
+        "test_exact_21_approved_files_and_anchor_rejects_tampering",
+        "test_old_nonversion_test_bodies_and_test_inventory_unchanged"
+      ],
+      "non_authorized_ast_sha256": "378abdeb4357f7f1da915c337db9cf13131d136f90fe04c1f4901991e952787a"
+    }
+  ],
+  "control_change": "preservation.py reviewed as gate control code, not circularly self-signed"
+}

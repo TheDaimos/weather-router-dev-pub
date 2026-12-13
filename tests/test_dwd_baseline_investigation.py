@@ -118,7 +118,7 @@ class SemanticCounterprobes(unittest.TestCase):
         self.assertEqual(a["exported"], a["displayed"])
         # Additional unknown-discovery edge, beyond the original two-item fixture.
         self.assertTrue(unknown_present["unregistered"])
-        self.assertEqual(unknown_present["exported"], "NEU")
+        self.assertIsNone(unknown_present["exported"], "Authorized R8b fix omits unregistered UI placeholders")
         self.assertIsNone(unknown_absent["exported"])
         self.assertEqual(mismatch["calls"], 0)
         self.assertTrue(all(row["trace_unchanged"] for row in observations["cases"]))

@@ -1,0 +1,24 @@
+{
+  "creator": "Christian Köhler",
+  "source_commit": "ae18b4239c8957efa390a285e79b392bb2d34dde",
+  "files": {
+    "scripts/dwd_baseline/r8b_counterprobe.cjs": {
+      "sha256": "ca14b3bdd7128f96c77e6bb19c1636fd04619217c18c3140bdd4ecccb9a49807",
+      "git_blob": "f4907d25423efabeb727a02f52b630ab232b3306",
+      "git_mode": "100644",
+      "lf_text": true
+    },
+    "tests/test_dwd_baseline_repairs.py": {
+      "sha256": "299983d350b7b7d7a10371f3807280ef349dc507e695c55cb9c884b9ee72d3a2",
+      "git_blob": "393066884ddc27830090313d97ae0d244649b3ee",
+      "git_mode": "100644",
+      "lf_text": true
+    },
+    "tests/wr_public_catalog_delta.py": {
+      "sha256": "fdcce9d2776fb8ff24d8dbdc3c1a11159dd32fe2600689eb0f4c8fb073d6803a",
+      "git_blob": "e9b3cb1de3cebd042b88b1e4a04e632446aacd1a",
+      "git_mode": "100644",
+      "lf_text": true
+    }
+  }
+}

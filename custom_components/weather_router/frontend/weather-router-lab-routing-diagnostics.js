@@ -1408,12 +1408,16 @@ if (!proto.__weatherRouterRoutingDiagnosticsEnhanced) {
     const displayed=traceCapability
       ?this._rdCapabilityEntries().find(item=>item.id===traceCapability)
       :null;
+    const exportTest={
+      ...(state.trace.test && typeof state.trace.test==="object" ? state.trace.test : {}),
+    };
+    delete exportTest.capabilityUiNumber;
+    if(displayed && !displayed.unregistered && typeof displayed.uiNumber==="string" && /^(?!000)\d{3}$/.test(displayed.uiNumber)){
+      exportTest.capabilityUiNumber=displayed.uiNumber;
+    }
     const snapshotForArchive={
       ...state.trace,
-      test:{
-        ...(state.trace.test && typeof state.trace.test==="object" ? state.trace.test : {}),
-        ...(displayed?.uiNumber ? {capabilityUiNumber:displayed.uiNumber} : {}),
-      },
+      test:exportTest,
     };
     this._rdSetExportStatus("Git-Status wird geprüft …","muted",true);
     try{

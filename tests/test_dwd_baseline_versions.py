@@ -148,7 +148,7 @@ class ExceptionScopeTests(unittest.TestCase):
         historical = json.loads(raw.decode("utf-8"))
         self.assertEqual(len(historical["exceptions"]), 21, "Prior approved list remains immutable")
         self.assertEqual(set(self.gate.approved_exceptions(snapshot)),
-                         {item["path"] for item in historical["exceptions"]} | set(self.gate.REPAIR_PATHS))
+                         {item["path"] for item in historical["exceptions"]} | set(self.gate.REPAIR_PATHS) | set(self.gate.FINAL_PATHS))
         with self.assertRaisesRegex(ValueError, "inventory_changed"):
             self.gate.approved_exceptions(snapshot, raw + b" ")
         for field, value in (("path", "custom_components/weather_router/const.py"),
@@ -189,7 +189,8 @@ class ExceptionScopeTests(unittest.TestCase):
         self.assertEqual(snapshot["exceptions"], [])
         approved = self.gate.approved_exceptions(snapshot)
         runtime = {name for name in approved if name.startswith("custom_components/")}
-        self.assertEqual(runtime, {"custom_components/weather_router/providers/smithsonian_volcanoes.py"})
+        self.assertEqual(runtime, {"custom_components/weather_router/providers/smithsonian_volcanoes.py",
+                                  "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js"})
         contracts = {name for name in approved if name.startswith("contracts/")}
         self.assertEqual(contracts, {"contracts/consumer_v1/capability-map.draft.json"})
 

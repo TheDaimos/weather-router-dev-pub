@@ -1,4 +1,12 @@
-# WR-DWD-BASELINE-01 – R1–R8: Übergabestatus / STOPP
+# WR-DWD-BASELINE-01 – aktueller Arbeitsstand
+
+**Aktuelle Freigabe: R9 / R8b / R10; Umsetzung und Abschlussprüfung laufen.**
+[Auftrag](FINAL-AUFTRAG.md), [aktueller Bericht](FINAL-PRUEFBERICHT.md),
+[R10 Fall B / STOPP für GBIF](FINAL-R10-FALL-B.md). Die nachfolgende R1–R8-Tabelle
+ist die abgenommene historische Übergabe ae18b42; neue Arbeiten sind gesondert
+autorisiert. DWD-Kern und GBIF-Runtimeänderungen bleiben gesperrt.
+
+## Historischer Vorgänger R1–R8
 
 **Christian Köhler – Auftraggeber, ursprünglicher Schöpfer und Projektgründer.**
 
