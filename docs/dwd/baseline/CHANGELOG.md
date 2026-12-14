@@ -84,3 +84,14 @@ Stufe 2 und DWD 2a.2 bleiben gesperrt/zurückgestellt.
 - Build d93a4c1e77453d1340f0330cba9dbe18577abeef:1243/1243 Python,167/167 Preservation, Struktur/Verträge/Node/JS/Datenschutz/Mond/OPERA/GBIF lokal und CI3.12/3.13 grün.
 - Tatsächliches DEV-ZIP zweimal byteidentisch gebaut. Beide lokalen DRA-Engines samt tatsächlicher Markerextraktion, Installation und Rückfall an neuen synthetischen Zielen bestanden. AwesomeVersion25.8.0 validiert DEV-Format; bestehende numerische DRA-Vergleichsgrenze für spätere FINAL-Promotion ausdrücklich dokumentiert.
 - Vorher und neuer Build tatsächlich aus Bundle/ZIP/LFS wiederhergestellt; alle267 früheren Artefakthashes erneut geprüft, vollständiger neuer Operatortransfer vorbereitet. Keine HA-Installation/Realabnahme, keine externe Kopie, kein Release/Merge/DWD-Kern. STOPP.
+
+## WR-DWD-REAL-01-DEPLOY-PREP – 14.12.2026
+
+BUILD abgenommen. Privaten deploy/dev850c3542 erneut gelesen, vollständige private
+Bundle-/ZIP-/lokaleExtras-Sicherung und tatsächlicher Quellrestore. Vollständiges
+pfadweises Delta privat inventarisiert.184 exakte BUILD-Runtimefiles/1272 unberührte
+private Restdateien projiziert, keine Branchänderung. DRA-V1/V2-Privatbindung und
+Rückfall synthetisch bestanden, V2-Preflight und Preservation167/167 bestanden.
+Übertragungs-/Rückfallplan,33 privateKanal-Realtestschritte, kompakte externe
+Recovery-Anleitung und separater DRA-Versionsfolgeauftrag dokumentiert.
+Keine Runtime-/Vertrags-/DRA-/HA-Änderung. Verbindlicher STOPP.

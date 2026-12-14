@@ -1,31 +1,35 @@
-# WeatherRouter – WR-DWD-REAL-01-BUILD abgeschlossen
+# WeatherRouter – WR-DWD-REAL-01-DEPLOY-PREP vorbereitet
 
 Christian Köhler – ursprünglicher Schöpfer, Projektgründer und Auftraggeber.
 
-**VERBINDLICHER STOPP zur gemeinsamen Prüfung. Keine HA-Installation.**
+**VERBINDLICHER STOPP. Private Übertragung und HA-Installation nicht ausgeführt.**
 
-| Feld | Tatsächlich verifizierter Stand |
-|---|---|
-| Branch | ausschließlich `feature/dwd-baseline-repair` |
-| Eingang/PREP | `9ef2890534e6a7c6f0b4c4941c438c24fdd2c8d5`, technisch abgenommen |
-| Geschützte R12-Referenzen | a93d1a821b1de86083355b8a6b41eed006b4685f / 227b75346fecf446374574b91877926888674f54 unverändert erhalten |
-| Geprüfter Buildcommit | `d93a4c1e77453d1340f0330cba9dbe18577abeef` |
-| DEV-Identität | **1.0.4.dev1 / 1.0-loader-334**, Cache `real01-dev1-loader334` |
-| Privater Kanalcheck | Empfohlenes deploy/dev am Remote850c3542, Version0.10.330/Loader333, keine geprüfte1.0.4-Namenskollision; privater Kanal nicht geändert |
-| Runtime/Verträge | 179/184 Blobs bytegleich, genau5 reversible Versions-/Loader-/Cache-/DEV-Textmetadaten; nach Umkehr184/184 gleich, alle Verträge unverändert |
-| Regression/CI | **1243/1243 Python,167/167 Preservation** lokal und öffentliche3.12/3.13, vollständig grün, alle vorherigen161 Identitäten erhalten |
-| Paket | Echtes versioniertes DEV-ZIP,188 Einträge, zweimal byteidentisch, alle184 Payloads geprüft |
-| DRA | Beide lokalen Referenzengines: Inventar/Marker/Plan/Staging/Backup/Austausch/Nachprüfung/Rückfall an synthetischen Zielen bestanden |
-| Versionsformat | AwesomeVersion25.8.0 erkennt gültigesDEV; DRA-Zahlenvergleich erfordert bewusste Prüfung bei späterer FINAL-Promotion |
-| Bestandsschutz | GBIF/GVP/Export, Provider, Default-/Options-/API-/Wissenschaftssemantik unverändert; keine fachliche Runtimeänderung |
-| Recovery | Vorher-/Nachher-Bundle/ZIP/LFS tatsächlich geprüft; bisher267 Artefakthashes verifiziert, neues vollständiges Operatorpaket lokal bereitgestellt |
-| Reale Grenzen | Keine HA-/DRA-Realabnahme, kein Linux-Importtest aufVM109, keine physisch externe Kopie; keine VM kontaktiert, PROD VM101 unangetastet |
+BUILD technisch abgenommen: Code `d93a4c1e77453d1340f0330cba9dbe18577abeef`,
+Übergabe `aa7a5156ea572ca21bf14eff72d8c73c0a927f21`, 1.0.4.dev1 / Loader334.
+Alle 184 Runtimeblobs und öffentlichen Verträge unverändert. Akzeptierte Regression
+1243/1243 und öffentliche Python3.12/3.13-CI bleiben gültig; Preservation167/167
+erneut ausgeführt und bestanden. Kein neuer fachlicher Quellstand.
 
-[Buildbericht](../real01-build/BUILD-REPORT.md), [Kanalcheck](../real01-build/CHANNEL-CHECK.json),
-[Kandidat](../real01-build/CANDIDATE.json), [einzelne Ausnahmen](../real01-build/BUILD-PRESERVATION.json),
-[DRA-Nachweise](../real01-build/DRA-RESULTS.json), [CI](../real01-build/CI-RESULTS.json),
-[Recovery](../real01-build/RECOVERY.json). Vorige Berichte und Sicherungen bleiben erhalten.
+Privater Remote deploy/dev850c3542 erneut verifiziert, Defaultmain b3150ac3,
+Kanalempfehlung deploy/dev unverändert. Vollständiges privates Bundle und ZIP
+tatsächlich separat restauriert, alle1455 Dateiblobs geprüft;429 lokale Extras
+privat gesichert. Inventar: Runtime163 gleich/20 unterschiedlich/1 Ergänzung,
+keine private Runtime-Datei fehlt. Übertragungsentwurf erhält exakt184 BUILD-Dateien
+und alle1272 privaten Dateien außerhalb der Runtime. Kein Transfercommit erzeugt.
 
-Nach reinem Dokumentationsabschluss Remote-HEAD erneut verifizieren und unabhängigen
-versionierten Übergabenachweis erstellen. Keine Änderung geschützter Branches/main/
-Tags/Releases, keine private Action, kein Merge/Release/HA/DWD-Kern.
+Beide unveränderten DRA-Referenzengines mit privater Repositorybindung synthetisch
+geprüft,184 Kandidatenpayloads installiert und183 private Altdateien restauriert;
+V2-Nur-Lese-Preflight ebenfalls bestanden. Kein VM109-/Auth-/UI-/Config-Restorebeweis.
+Vollständiger privater Vergleich/Sicherung nur lokal, keine private Quelle öffentlich.
+
+[Prüfbericht](../real01-deploy-prep/DEPLOY-PREP.md),
+[Übertragung/Rückfall](../real01-deploy-prep/TRANSFER-ROLLBACK.md),
+[33 Realtestschritte](../real01-deploy-prep/REALTESTMATRIX.md),
+[externe Sicherung](../real01-deploy-prep/EXTERNAL-RECOVERY.md),
+[DRA-Folgeauftrag](../real01-deploy-prep/DRA-VERSION-FOLLOWUP.md),
+[Ergebnisse](../real01-deploy-prep/PREP-RESULTS.json).
+
+Private deploy/dev/main, geschützte öffentliche Branches/Tags/Releases unverändert.
+Keine HA-Verbindung, Installation, physisch externe Kopie, reale HA-/DRA-
+Wiederherstellung, private Action, Veröffentlichung, Merge oder DWD-Kern.
+PROD VM101 unangetastet. Nächster Schritt nur nach gesonderter Betreiberfreigabe.

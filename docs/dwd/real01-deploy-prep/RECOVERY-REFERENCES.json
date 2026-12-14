@@ -1,0 +1,23 @@
+{
+  "creator": "Christian Köhler",
+  "status": "local_prepared_not_physically_external",
+  "prior_build_artifacts_reverified": 311,
+  "private_source_commit": "850c3542a8b3b181edc5837205bbeb374ed72eab",
+  "private_tree": "3435c909cbd7f4bbdd28786bcd2ce5c736535d0b",
+  "bundle_and_zip_restore_files": 1455,
+  "private_lfs_pointers": 0,
+  "private_archive": "C:/Git/Recovery/WR-DWD-BASELINE-01/PRIVATE-DEPLOY-PREP-850c3542/PRIVATE-WeatherRouter-DEPLOY-PREP-850c3542.zip",
+  "private_archive_bytes": 184883070,
+  "private_archive_sha256": "d9081184d40797b4bd2ea1c05a96e5ea925143c1f1a66a3b86c220cf5d280962",
+  "private_archive_content_crc_and_hashes_verified": true,
+  "private_archive_must_remain_private": true,
+  "full_build_recovery": {
+    "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-BUILD-d93a4c1/WR-DWD-REAL01-BUILD-Recovery-d93a4c1.zip",
+    "bytes": 1356040873,
+    "sha256": "0709c749d07013f95053dc4ff4ff2bda4f1662fe9f9503d4b44cc4677115ee51",
+    "internal_crc_and_sha256_verified": true,
+    "physical_external_copy": "NOT_PERFORMED"
+  },
+  "real_ha_dra_restore": "NOT_PERFORMED",
+  "physical_external_copy": "NOT_PERFORMED"
+}
