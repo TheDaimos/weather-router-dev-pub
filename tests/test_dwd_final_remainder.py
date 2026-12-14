@@ -31,7 +31,7 @@ class FinalRemainderTests(unittest.TestCase):
         backend = (C / "const.py").read_text(encoding="utf-8")
         lab = (C / "frontend/weather-router-lab.js").read_text(encoding="utf-8")
         loader = (C / "frontend/weather-router-lab-dev-loader.js").read_text(encoding="utf-8")
-        self.assertEqual(script._verify_product_versions(backend,manifest,lab,loader), (manifest["version"],"1.0-loader-333"))
+        self.assertEqual(script._verify_product_versions(backend,manifest,lab,loader), (manifest["version"],"1.0-loader-334"))
 
     def test_r9_inconsistent_and_wrong_contract_versions_rejected(self):
         script = load("_r9_negative", ROOT / "scripts/verify_m2_structure.py")
@@ -40,8 +40,8 @@ class FinalRemainderTests(unittest.TestCase):
         lab = (C / "frontend/weather-router-lab.js").read_text(encoding="utf-8")
         loader = (C / "frontend/weather-router-lab-dev-loader.js").read_text(encoding="utf-8")
         cases = [(backend,dict(manifest,version="0.10.0"),lab,loader),
-                 (backend,manifest,lab.replace('"1.0.3"','"1.0.4"'),loader),
-                 (backend,manifest,lab,loader.replace("loader-333","loader-334")),
+                 (backend,manifest,lab.replace('"1.0.4.dev1"','"1.0.4.dev2"'),loader),
+                 (backend,manifest,lab,loader.replace("loader-334","loader-335")),
                  (backend.replace("CONSUMER_CONTRACT_VERSION: Final = 1","CONSUMER_CONTRACT_VERSION: Final = 2"),manifest,lab,loader),
                  (backend,manifest,lab+'\nconst WR_LAB_BUILD_VERSION = "1.0.3";\n',loader)]
         for args in cases:
@@ -164,6 +164,7 @@ class FinalRemainderTests(unittest.TestCase):
         pre = audit.read("docs/dwd/baseline/PRE-CHANGE.json")["files"]
         allowed = audit.read("docs/dwd/baseline/R10-R11-EXCEPTIONS.json")["exceptions"]
         allowed = {r["path"]:r for r in allowed}
+        allowed.update({r["path"]:r for r in audit.read("docs/dwd/real01-build/BUILD-PRESERVATION.json")["exceptions"]})
         for path in ("custom_components/weather_router/providers/gbif_biodiversity.py","custom_components/weather_router/providers/registry.json",
                      "custom_components/weather_router/const.py","custom_components/weather_router/__init__.py",
                      "custom_components/weather_router/consumer_api.py","custom_components/weather_router/consumer_profiles.py",

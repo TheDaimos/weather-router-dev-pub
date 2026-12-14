@@ -140,7 +140,7 @@ class SourceGuardTests(unittest.TestCase):
 
     def test_manifest_and_loader_current_versions(self):
         manifest = json.loads((COMPONENT / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["version"], "1.0.3")
+        self.assertEqual(manifest["version"], "1.0.4.dev1")
         self.assertIn("astronomy-engine==2.1.19", manifest["requirements"])
         self.assertIn("timezonefinder==8.2.0", manifest["requirements"])
         tree = ast.parse((COMPONENT / "const.py").read_text(encoding="utf-8"))

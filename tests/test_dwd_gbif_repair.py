@@ -11,6 +11,7 @@ import voluptuous as vol
 
 from wr_gbif_consent_fixture import C, ROOT, load_probe, runtime_fixture, drain, real_functions, RemoveConsentNodes
 from test_dwd_baseline_versions import ast_fingerprint
+from wr_real01_build_contract import normalize_build_metadata
 from unittest.mock import patch
 import tempfile
 
@@ -178,7 +179,7 @@ class R11StructureTests(unittest.TestCase):
     def test_only_consent_nodes_changed_in_all_six_runtime_files(self):
         scope=json.loads((ROOT/"docs/dwd/baseline/R10-R11-SCOPE.json").read_text(encoding="utf-8"))
         for path,expected in scope["runtime_original_ast"].items():
-            tree=ast.parse((ROOT/path).read_text(encoding="utf-8"))
+            tree=ast.parse(normalize_build_metadata(path,(ROOT/path).read_text(encoding="utf-8")))
             self.assertEqual(ast_fingerprint(RemoveConsentNodes().visit(tree)),expected,path)
         frontend=(C/"frontend/weather-router-lab-routing.js").read_text(encoding="utf-8")
         for block in scope["frontend_consent_blocks"]:

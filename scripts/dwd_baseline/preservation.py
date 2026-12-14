@@ -27,6 +27,7 @@ ADDITIONS = ("deploy-relay.json", "docs/dwd/", "scripts/dwd_baseline/",
              "tests/test_dwd_baseline_repairs.py",
              "tests/test_dwd_final_remainder.py",
              "tests/test_dwd_r12_structure.py",
+             "tests/test_dwd_real01_build.py", "tests/wr_real01_build_contract.py",
              ".github/workflows/dwd-baseline-stage1.yml")
 
 
@@ -50,6 +51,21 @@ R12_POLICY = ROOT / "docs/dwd/baseline/R12-PRESERVATION.json"
 R12_POLICY_SHA256 = "594aa812dacf24efee240c72d01f5c650a2de88196ff6b82058b3196063f764d"
 R12_PATHS = ("scripts/verify_m2_structure.py", "tests/test_dwd_final_remainder.py")
 
+BUILD_POLICY = ROOT / "docs/dwd/real01-build/BUILD-PRESERVATION.json"
+BUILD_POLICY_SHA256 = "f59bbf0dfff5df976a1d91467a60658c74522ffa44a34887a57eb46db8ef5247"
+BUILD_PATHS = ('custom_components/weather_router/__init__.py', 'custom_components/weather_router/const.py', 'custom_components/weather_router/frontend/weather-router-lab-dev-loader.js', 'custom_components/weather_router/frontend/weather-router-lab.js', 'custom_components/weather_router/manifest.json', 'tests/test_dwd_baseline_preservation.py', 'tests/test_dwd_baseline_versions.py', 'tests/test_dwd_final_remainder.py', 'tests/test_dwd_gbif_repair.py', 'tests/wr_public_version_contract.py')
+BUILD_RUNTIME_PATHS = ('custom_components/weather_router/__init__.py', 'custom_components/weather_router/const.py', 'custom_components/weather_router/frontend/weather-router-lab-dev-loader.js', 'custom_components/weather_router/frontend/weather-router-lab.js', 'custom_components/weather_router/manifest.json')
+
+
+def _build_snapshot():
+    raw = BUILD_POLICY.read_bytes()
+    if inventory_digest(raw) != BUILD_POLICY_SHA256:
+        raise ValueError("build_inventory_changed")
+    data = json.loads(raw.decode("utf-8"))
+    if data["handoff_commit"] != "9ef2890534e6a7c6f0b4c4941c438c24fdd2c8d5" or set(data["runtime_metadata"]) != set(BUILD_RUNTIME_PATHS):
+        raise ValueError("unauthorized_build_metadata_scope")
+    return data
+
 
 def _r12_snapshot():
     raw = R12_POLICY.read_bytes()
@@ -64,7 +80,8 @@ def _r12_snapshot():
 def _r12_verify(root, data=None):
     """Strict current runtime/contract identities; older approved blobs are forbidden."""
     root = Path(root)
-    data = _r12_snapshot() if data is None else data
+    live = data is None
+    data = _r12_snapshot() if live else data
     entries = {**data["runtime"], **data["contracts"], **data["new_tests"], **data.get("historical_documents", {})}
     index = {}
     for row in subprocess.check_output(["git", "ls-files", "--stage", "-z"], cwd=root).split(b"\0"):
@@ -78,9 +95,14 @@ def _r12_verify(root, data=None):
             errors.append("r12_missing:" + name)
             continue
         raw = path.read_bytes()
-        if digest(canonical(raw, item)) != item["sha256"] and digest(raw) != item.get("lfs_oid"):
+        approved = _build_snapshot()["runtime_metadata"].get(name) if live else None
+        if live and name not in data["runtime"]:
+            approved = next((row for row in _build_snapshot()["exceptions"] if row["path"] == name), None)
+        expected_sha = approved["approved_sha256"] if approved else item["sha256"]
+        expected_blob = approved["approved_git_blob"] if approved else item["git_blob"]
+        if digest(canonical(raw, item)) != expected_sha and digest(raw) != item.get("lfs_oid"):
             errors.append("r12_changed:" + name)
-        if index.get(name) != [item["git_mode"], item["git_blob"], "0"]:
+        if index.get(name) != [item["git_mode"], expected_blob, "0"]:
             errors.append("r12_index_changed:" + name)
     return errors
 
@@ -174,6 +196,18 @@ def approved_exceptions(snapshot, raw=None):
         result[name] = entry
     if seen != set(R12_PATHS):
         raise ValueError("incomplete_r12_inventory")
+    seen = set()
+    for entry in _build_snapshot()["exceptions"]:
+        name = entry["path"]
+        if (name in seen or name not in BUILD_PATHS or name not in snapshot["files"]
+                or entry["original_git_blob"] != snapshot["files"][name]["git_blob"]
+                or entry["git_mode"] != snapshot["files"][name]["git_mode"]
+                or not entry["authorization"] or not entry["reason"] or not entry["countertests"]):
+            raise ValueError("unauthorized_build_exception:" + name)
+        seen.add(name)
+        result[name] = entry
+    if seen != set(BUILD_PATHS):
+        raise ValueError("incomplete_build_inventory")
     return result
 
 
@@ -203,6 +237,10 @@ def protected_snapshot():
     if extra["handoff_commit"] != "37ef07a5c99e742703a971ec06468731000eb81d" or set(extra["files"]) & set(snapshot["files"]):
         raise ValueError("consent_additional_scope")
     snapshot["files"].update(extra["files"])
+    extra = _build_snapshot()["additional_old_files"]
+    if set(extra) & set(snapshot["files"]):
+        raise ValueError("build_additional_scope")
+    snapshot["files"].update(extra)
     return snapshot
 
 
@@ -274,6 +312,10 @@ def verify(root=ROOT, snapshot=None, exceptions=None):
             errors.append("index_missing:" + name)
     if real_snapshot:
         errors.extend(_r12_verify(root))
+        for name, item in _build_snapshot()["new_files"].items():
+            path = root / name
+            if not path.is_file() or inventory_digest(path.read_bytes()) != item["sha256"]:
+                errors.append("build_new_file_changed:" + name)
         # REAL-01-PREP: individually authorized deployment metadata, no runtime exception.
         deployment_manifest = root / "deploy-relay.json"
         if not deployment_manifest.is_file() or inventory_digest(deployment_manifest.read_bytes()) != "4c15e016a7141ba6fca92e4f452731b0a3ad8c9c9ff0e750f20b0f3d1b261e39":
@@ -291,7 +333,9 @@ def main():
     print(json.dumps({"stage": "R12-structure", "baseline": BASE,
         "protected_original_files": 451, "additionally_frozen_gate_files": 11, "new_individually_frozen_files": 4,
         "approved_file_exceptions": len(approved_exceptions(protected_snapshot())),
-        "violations": errors, "current_runtime_strictly_frozen": 184, "runtime_repair_authorized": False}, indent=2))
+        "violations": errors, "current_runtime_checked": 184,
+        "authorized_version_metadata_paths": BUILD_RUNTIME_PATHS,
+        "functional_runtime_repair_authorized": False}, indent=2))
     if errors:
         return 1
     if args.functional:
@@ -304,7 +348,7 @@ def main():
                                      "-s", "tests", "-p", pattern, "-v"], cwd=ROOT)
             if result.returncode:
                 return result.returncode
-        for pattern in ("test_dwd_baseline_repairs.py", "test_dwd_final_remainder.py", "test_dwd_gbif_repair.py", "test_dwd_r12_structure.py"):
+        for pattern in ("test_dwd_baseline_repairs.py", "test_dwd_final_remainder.py", "test_dwd_gbif_repair.py", "test_dwd_r12_structure.py", "test_dwd_real01_build.py"):
             result = subprocess.run([sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests",
                                      "-p", pattern, "-v"], cwd=ROOT)
             if result.returncode:

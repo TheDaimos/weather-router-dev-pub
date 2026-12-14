@@ -1,0 +1,32 @@
+{
+  "creator": "Christian Köhler",
+  "inspection_date": "2026-12-14",
+  "private_reference_only_no_source_copied": true,
+  "private_repository": "TheDaimos/weather-router-dev",
+  "recommended_branch": "deploy/dev",
+  "verified_remote_commit": "850c3542a8b3b181edc5837205bbeb374ed72eab",
+  "manifest_version": "0.10.330",
+  "loader_revision": "0.10-loader-333",
+  "product_tag_conflict_detected": false,
+  "selected_dev_version": "1.0.4.dev1",
+  "selected_loader_revision": "1.0-loader-334",
+  "current_channel_compatibility": "passed",
+  "dra_numeric_comparison": [
+    {
+      "source": "1.0.4.dev1",
+      "installed_or_reference": "0.10.330",
+      "dra_result": "upgrade"
+    },
+    {
+      "source": "1.0.4.dev1",
+      "installed_or_reference": "1.0.3",
+      "dra_result": "upgrade"
+    },
+    {
+      "source": "1.0.4.dev1",
+      "installed_or_reference": "1.0.4",
+      "dra_result": "upgrade"
+    }
+  ],
+  "limitation": "Existing DRA comparator is conservative numeric, not PEP440-aware: dev1 can compare above future final1.0.4. No automatic future promotion/downgrade decision; operator must inspect SHA/version then. No DRA code changed."
+}

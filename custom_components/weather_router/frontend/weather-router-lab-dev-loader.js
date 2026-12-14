@@ -1,6 +1,6 @@
 const TARGET_ELEMENT = "weather-router-lab";
-const WR_LAB_BUILD_VERSION = "1.0.3";
-const LOADER_REV = "1.0-loader-333"
+const WR_LAB_BUILD_VERSION = "1.0.4.dev1";
+const LOADER_REV = "1.0-loader-334"
 
 class WeatherRouterLabDevLoader extends HTMLElement {
   constructor() {
@@ -50,7 +50,7 @@ class WeatherRouterLabDevLoader extends HTMLElement {
 
     const loading = document.createElement("div");
     loading.style.cssText = "padding:20px;font:14px system-ui,sans-serif;color:var(--primary-text-color,#eee)";
-    loading.textContent = `WeatherRouter Lab WR ${WR_LAB_BUILD_VERSION} · FINAL wird geladen … (${LOADER_REV})`;
+    loading.textContent = `WeatherRouter Lab WR ${WR_LAB_BUILD_VERSION} · DEV wird geladen … (${LOADER_REV})`;
     this.replaceChildren(loading);
 
     const token = `${Date.now()}-${Math.random().toString(36).slice(2)}`;

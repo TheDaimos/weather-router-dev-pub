@@ -1,0 +1,465 @@
+{
+  "creator": "Christian Köhler",
+  "handoff_commit": "9ef2890534e6a7c6f0b4c4941c438c24fdd2c8d5",
+  "runtime_metadata": {
+    "custom_components/weather_router/__init__.py": {
+      "path": "custom_components/weather_router/__init__.py",
+      "original_git_blob": "0b28c16a70bf6f2cab3dbb1c7ca4e9481eb311ea",
+      "handoff_git_blob": "48681a46b054e6678bd1f0bf6b3bc87a0b3d0d7a",
+      "handoff_sha256": "415fe0bb5b6de0a20e3574196d12efcf2c0e28167b3cd7ed0fb812eef8cea97e",
+      "approved_git_blob": "bb4e926656482472bae55506378ff4b23c88c01b",
+      "approved_sha256": "33d2732d1ca51eb51c99ea8f95d0821d4f7fc59dbb26caeb80479ddc932f6afb",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "replacements": [
+        [
+          "LAB_FRONTEND_REV = \"2026-11-24-weather-router-final-v103\"\n",
+          "LAB_FRONTEND_REV = \"real01-dev1-loader334\"\n"
+        ]
+      ]
+    },
+    "custom_components/weather_router/const.py": {
+      "path": "custom_components/weather_router/const.py",
+      "original_git_blob": "483effa89c3b16070f92f70e679aa58e475fe279",
+      "handoff_git_blob": "a44d1fd58e1897856507e22604058dafa7a92408",
+      "handoff_sha256": "b751b379d91ec08c93bc5a38a52471b473191798f14cff5981b413a766d96a68",
+      "approved_git_blob": "752d74397da32780bccc17c1309091fdb4611a1a",
+      "approved_sha256": "9c410326ad0a65593a78c833e8fc5c0cf69d1ce4d0682c58e0869cf3e152d09a",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "replacements": [
+        [
+          "DEV_LOADER_REV: Final = \"1.0-loader-333\"  # Preserve the 333 loader generation from DEV 0.10.330 in FINAL\n",
+          "DEV_LOADER_REV: Final = \"1.0-loader-334\"  # REAL-01-BUILD DEV identity; API versions stay independent\n"
+        ]
+      ]
+    },
+    "custom_components/weather_router/frontend/weather-router-lab-dev-loader.js": {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-dev-loader.js",
+      "original_git_blob": "c0e9b4f8a44e189ebacaaec725b3dcaae039663f",
+      "handoff_git_blob": "c0e9b4f8a44e189ebacaaec725b3dcaae039663f",
+      "handoff_sha256": "27b46aa51339ab81f8b7c8a7e44f58b13f45196bd4be3ffc8f97e1c1675de853",
+      "approved_git_blob": "46c59ec88f213bef0db5a3f2f908d01b85c7e6f4",
+      "approved_sha256": "82cc79f5536b92226259a6f7205062bdba5dfac092b71a710e264f96c26c84ce",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "replacements": [
+        [
+          "const WR_LAB_BUILD_VERSION = \"1.0.3\";\nconst LOADER_REV = \"1.0-loader-333\"\n",
+          "const WR_LAB_BUILD_VERSION = \"1.0.4.dev1\";\nconst LOADER_REV = \"1.0-loader-334\"\n"
+        ],
+        [
+          "    loading.textContent = `WeatherRouter Lab WR ${WR_LAB_BUILD_VERSION} · FINAL wird geladen … (${LOADER_REV})`;\n",
+          "    loading.textContent = `WeatherRouter Lab WR ${WR_LAB_BUILD_VERSION} · DEV wird geladen … (${LOADER_REV})`;\n"
+        ]
+      ]
+    },
+    "custom_components/weather_router/frontend/weather-router-lab.js": {
+      "path": "custom_components/weather_router/frontend/weather-router-lab.js",
+      "original_git_blob": "a221c6b82a448b638cb4cf1055978c3a2158bf22",
+      "handoff_git_blob": "a221c6b82a448b638cb4cf1055978c3a2158bf22",
+      "handoff_sha256": "030d3b17c33d92ae55ea60df499920b2264c1adb22dd021c1265fc87ba7a6ae4",
+      "approved_git_blob": "1c35e56416679f17bc8314e039c40c637548de06",
+      "approved_sha256": "847a8a0dab6fdda39af8dfddfea5d1f88ab3780a187c0aac6e689c070f1bca54",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "replacements": [
+        [
+          "const WR_LAB_BUILD_VERSION = \"1.0.3\";\n",
+          "const WR_LAB_BUILD_VERSION = \"1.0.4.dev1\";\n"
+        ]
+      ]
+    },
+    "custom_components/weather_router/manifest.json": {
+      "path": "custom_components/weather_router/manifest.json",
+      "original_git_blob": "9b00da8a813295ca5681cadc724b1ce42278d6ff",
+      "handoff_git_blob": "9b00da8a813295ca5681cadc724b1ce42278d6ff",
+      "handoff_sha256": "75b7820ee27d33930ab67b75bdd841677489b792601060aca7fbf0dd61f46619",
+      "approved_git_blob": "c1255f22fae2933da04b88f8c7f46da51e2bfaf7",
+      "approved_sha256": "8c77bdb9f4e34967c98d4a2ff2a7f3f664124e5beb061d7a0a21027c9a15b84b",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "replacements": [
+        [
+          "  \"version\": \"1.0.3\"\n",
+          "  \"version\": \"1.0.4.dev1\"\n"
+        ]
+      ]
+    }
+  },
+  "exceptions": [
+    {
+      "path": "custom_components/weather_router/__init__.py",
+      "original_git_blob": "0b28c16a70bf6f2cab3dbb1c7ca4e9481eb311ea",
+      "handoff_git_blob": "48681a46b054e6678bd1f0bf6b3bc87a0b3d0d7a",
+      "handoff_sha256": "415fe0bb5b6de0a20e3574196d12efcf2c0e28167b3cd7ed0fb812eef8cea97e",
+      "approved_git_blob": "bb4e926656482472bae55506378ff4b23c88c01b",
+      "approved_sha256": "33d2732d1ca51eb51c99ea8f95d0821d4f7fc59dbb26caeb80479ddc932f6afb",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "replacements": [
+        [
+          "LAB_FRONTEND_REV = \"2026-11-24-weather-router-final-v103\"\n",
+          "LAB_FRONTEND_REV = \"real01-dev1-loader334\"\n"
+        ]
+      ]
+    },
+    {
+      "path": "custom_components/weather_router/const.py",
+      "original_git_blob": "483effa89c3b16070f92f70e679aa58e475fe279",
+      "handoff_git_blob": "a44d1fd58e1897856507e22604058dafa7a92408",
+      "handoff_sha256": "b751b379d91ec08c93bc5a38a52471b473191798f14cff5981b413a766d96a68",
+      "approved_git_blob": "752d74397da32780bccc17c1309091fdb4611a1a",
+      "approved_sha256": "9c410326ad0a65593a78c833e8fc5c0cf69d1ce4d0682c58e0869cf3e152d09a",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "replacements": [
+        [
+          "DEV_LOADER_REV: Final = \"1.0-loader-333\"  # Preserve the 333 loader generation from DEV 0.10.330 in FINAL\n",
+          "DEV_LOADER_REV: Final = \"1.0-loader-334\"  # REAL-01-BUILD DEV identity; API versions stay independent\n"
+        ]
+      ]
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab-dev-loader.js",
+      "original_git_blob": "c0e9b4f8a44e189ebacaaec725b3dcaae039663f",
+      "handoff_git_blob": "c0e9b4f8a44e189ebacaaec725b3dcaae039663f",
+      "handoff_sha256": "27b46aa51339ab81f8b7c8a7e44f58b13f45196bd4be3ffc8f97e1c1675de853",
+      "approved_git_blob": "46c59ec88f213bef0db5a3f2f908d01b85c7e6f4",
+      "approved_sha256": "82cc79f5536b92226259a6f7205062bdba5dfac092b71a710e264f96c26c84ce",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "replacements": [
+        [
+          "const WR_LAB_BUILD_VERSION = \"1.0.3\";\nconst LOADER_REV = \"1.0-loader-333\"\n",
+          "const WR_LAB_BUILD_VERSION = \"1.0.4.dev1\";\nconst LOADER_REV = \"1.0-loader-334\"\n"
+        ],
+        [
+          "    loading.textContent = `WeatherRouter Lab WR ${WR_LAB_BUILD_VERSION} · FINAL wird geladen … (${LOADER_REV})`;\n",
+          "    loading.textContent = `WeatherRouter Lab WR ${WR_LAB_BUILD_VERSION} · DEV wird geladen … (${LOADER_REV})`;\n"
+        ]
+      ]
+    },
+    {
+      "path": "custom_components/weather_router/frontend/weather-router-lab.js",
+      "original_git_blob": "a221c6b82a448b638cb4cf1055978c3a2158bf22",
+      "handoff_git_blob": "a221c6b82a448b638cb4cf1055978c3a2158bf22",
+      "handoff_sha256": "030d3b17c33d92ae55ea60df499920b2264c1adb22dd021c1265fc87ba7a6ae4",
+      "approved_git_blob": "1c35e56416679f17bc8314e039c40c637548de06",
+      "approved_sha256": "847a8a0dab6fdda39af8dfddfea5d1f88ab3780a187c0aac6e689c070f1bca54",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "replacements": [
+        [
+          "const WR_LAB_BUILD_VERSION = \"1.0.3\";\n",
+          "const WR_LAB_BUILD_VERSION = \"1.0.4.dev1\";\n"
+        ]
+      ]
+    },
+    {
+      "path": "custom_components/weather_router/manifest.json",
+      "original_git_blob": "9b00da8a813295ca5681cadc724b1ce42278d6ff",
+      "handoff_git_blob": "9b00da8a813295ca5681cadc724b1ce42278d6ff",
+      "handoff_sha256": "75b7820ee27d33930ab67b75bdd841677489b792601060aca7fbf0dd61f46619",
+      "approved_git_blob": "c1255f22fae2933da04b88f8c7f46da51e2bfaf7",
+      "approved_sha256": "8c77bdb9f4e34967c98d4a2ff2a7f3f664124e5beb061d7a0a21027c9a15b84b",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "replacements": [
+        [
+          "  \"version\": \"1.0.3\"\n",
+          "  \"version\": \"1.0.4.dev1\"\n"
+        ]
+      ]
+    },
+    {
+      "path": "tests/test_dwd_baseline_preservation.py",
+      "original_git_blob": "e105922e14035516f7aefa6be2b244e13299b73f",
+      "handoff_git_blob": "e105922e14035516f7aefa6be2b244e13299b73f",
+      "handoff_sha256": "d9d6a876f68165be3121436a33b995c4bfb06a9b5cbbc34fb98fc272e64c423d",
+      "approved_git_blob": "bd307e2738574c0639c20d0847415120267162b2",
+      "approved_sha256": "e9aad15b5ffebb1565306ebe8555126d899c424ee3e91f2afa973e8b517d3fb7",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "scope_reference_commit": "9ef2890534e6a7c6f0b4c4941c438c24fdd2c8d5",
+      "authorized_methods": [
+        "test_manifest_and_loader_current_versions"
+      ],
+      "non_authorized_ast_sha256": "d9039d9d3ea82fc6fff468f735ebf542a65bb4bbf4dd88bb8f7c42e53a195d20"
+    },
+    {
+      "path": "tests/test_dwd_baseline_versions.py",
+      "original_git_blob": "cc330e77683d3f541c6b40f6f4cff368ef0e6e9c",
+      "handoff_git_blob": "d244031a2f5f8dff325059e30ed98fb691ebd74c",
+      "handoff_sha256": "2e53c72aa0b78148cb87f358a8047a352220991a6e2213a387845fe3c79b71d9",
+      "approved_git_blob": "19765ae1fab7f576a06863f2616f0d9025ced8d2",
+      "approved_sha256": "861d9a3654177db283cea7fa218c4f748a6c7af673fef22138c653eba3776957",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "scope_reference_commit": "9ef2890534e6a7c6f0b4c4941c438c24fdd2c8d5",
+      "authorized_methods": [
+        "setUp",
+        "test_approved_registry_original_snapshot_stays_frozen",
+        "test_exact_21_approved_files_and_anchor_rejects_tampering",
+        "test_manifest_and_each_frontend_mismatch_rejected",
+        "test_next_patch_does_not_invent_loader_patch_formula",
+        "test_old_nonversion_test_bodies_and_test_inventory_unchanged",
+        "test_older_or_malformed_version_and_loader_rejected",
+        "test_real_manifest_and_all_surfaces"
+      ],
+      "non_authorized_ast_sha256": "7d3774f95aa4f2888dbd2170c75deb8fe341dd2c0dc1047a449328831394d949"
+    },
+    {
+      "path": "tests/test_dwd_final_remainder.py",
+      "original_git_blob": "e638b4fdc0990e6b8f2c3a7d537c8a85a1f4437c",
+      "handoff_git_blob": "95f6cfc66029340cf4bf999bc544125e6313a39b",
+      "handoff_sha256": "e6f9c241bb638188c99bfa43429d4f69c4ca890577bf21f3e12f43766f274b8e",
+      "approved_git_blob": "a17d4c157b39eba1885df60849dad642b8091484",
+      "approved_sha256": "9558b7a6fe875d69af2c3d8ea3b2b60807b7090dec32cfdcb4b7ecbeb5d648cc",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "scope_reference_commit": "9ef2890534e6a7c6f0b4c4941c438c24fdd2c8d5",
+      "authorized_methods": [
+        "test_gbif_runtime_defaults_and_historical_protection_unchanged",
+        "test_r9_actual_manifest_backend_loader_frontend_identity",
+        "test_r9_inconsistent_and_wrong_contract_versions_rejected"
+      ],
+      "non_authorized_ast_sha256": "0b840dd81e4a397033c0689d9102bc7dbfd34ba0af3206bda7f9ddc65c38e612"
+    },
+    {
+      "path": "tests/test_dwd_gbif_repair.py",
+      "original_git_blob": "22ac81bd152ae14d90a2ed6ad50b194837d7ce16",
+      "handoff_git_blob": "22ac81bd152ae14d90a2ed6ad50b194837d7ce16",
+      "handoff_sha256": "dc9d7a99e5ee6ed4292a36a014bb12205f4c2409d08399de9a1fd53762335f25",
+      "approved_git_blob": "13c658c451a90b10d7a7cbc9998b7bfc71cf7d39",
+      "approved_sha256": "f9a36416e20876bc144cbccf150fb025a8ab2e75596bc9ef5860550d183070b6",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "scope_reference_commit": "9ef2890534e6a7c6f0b4c4941c438c24fdd2c8d5",
+      "authorized_methods": [
+        "catalog",
+        "test_only_consent_nodes_changed_in_all_six_runtime_files"
+      ],
+      "non_authorized_ast_sha256": "91f15fcf66a54e76bd36567957198e8a1ad41ac0d2eacec93263a3d5ae7f9372"
+    },
+    {
+      "path": "tests/wr_public_version_contract.py",
+      "original_git_blob": "5cfc275531e9c66faec6708c45e88aa83e3f8168",
+      "handoff_git_blob": "eb8fecdf19b8666476848fe70d5255bb24e97217",
+      "handoff_sha256": "91e78b3e5a1a05f0cf4e43cd2a97428eee57d837e3ae750efc1cffa2082000b3",
+      "approved_git_blob": "faf1c6bfa6daf6d696112fc2d56f58893702c5ff",
+      "approved_sha256": "de5d5ba35690e118bf6ba6e6b8d8c6ca025c0869b3f707ab78b7128fc3567af2",
+      "git_mode": "100644",
+      "authorization": "Christian Köhler, WR-DWD-REAL-01-BUILD 14.12.2026: version1.0.4.dev1/Loader334 after private-channel verification",
+      "reason": "Only version/loader/cache/DEV-status metadata; strict version probes retained and updated to actual surfaces; no scientific/runtime/contract semantics",
+      "countertests": "test_dwd_real01_build.py; all161 previous identities; full suite and exact metadata reversal",
+      "scope_reference_commit": "9ef2890534e6a7c6f0b4c4941c438c24fdd2c8d5",
+      "authorized_methods": [
+        "assert_current_version_surfaces"
+      ],
+      "non_authorized_ast_sha256": "5c6c66ab1efa430f1e1e062936c973842ba61e11904a2c540943d72b152141ac"
+    }
+  ],
+  "additional_old_files": {},
+  "new_files": {
+    "tests/test_dwd_real01_build.py": {
+      "sha256": "6b2b5993057bb8710cc61033ca6d8809ebee2a734aca90ef2e0babf36263e1ed",
+      "git_blob": "118eb622325fac914cb430ac677c941df61ad58a"
+    },
+    "tests/wr_real01_build_contract.py": {
+      "sha256": "11d5daa12fe07bb39f6cecf04fd9943b25b3aa4782f9925cf45721f5fc544e13",
+      "git_blob": "162ab2e0814a7e9e09ab00f4e143e030a0559902"
+    }
+  },
+  "prior_161_ids": [
+    "test_dwd_baseline_preservation.CacheAndExtensionIsolationTests.test_cap_http_failure_does_not_mutate_radar_cache",
+    "test_dwd_baseline_preservation.CacheAndExtensionIsolationTests.test_cold_dwd_coverage_schedules_without_waiting",
+    "test_dwd_baseline_preservation.CacheAndExtensionIsolationTests.test_failed_extension_hook_does_not_block_independent_extension",
+    "test_dwd_baseline_preservation.CacheAndExtensionIsolationTests.test_warm_dwd_cache_and_hard_expiry",
+    "test_dwd_baseline_preservation.ProviderIsolationTests.test_concurrent_requests_leave_no_contact_task",
+    "test_dwd_baseline_preservation.ProviderIsolationTests.test_disabled_source_not_contacted",
+    "test_dwd_baseline_preservation.ProviderIsolationTests.test_http_failure_isolated_each_direction",
+    "test_dwd_baseline_preservation.ProviderIsolationTests.test_missing_payload_isolated_each_direction",
+    "test_dwd_baseline_preservation.ProviderIsolationTests.test_stale_not_relabelled_fresh",
+    "test_dwd_baseline_preservation.ProviderIsolationTests.test_three_independent_sources",
+    "test_dwd_baseline_preservation.ProviderIsolationTests.test_timeout_isolated_each_direction",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_all_original_files_are_preserved",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_extension_manifest_valid_and_wrong_contract_rejected",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_gate_detects_changes_deletions_and_new_runtime",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_gate_detects_staged_change_behind_original_working_file",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_inventory_anchor_is_portable_but_content_sensitive",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_manifest_and_loader_current_versions",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_missing_dwd_mask_never_fabricates_coverage",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_no_stage1_exceptions",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_opera_boundary_and_scientific_gate",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_opera_saved_options_roundtrip_and_input_immutable",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_profile_is_deny_only",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_provider_and_capability_inventory_exact",
+    "test_dwd_baseline_preservation.SourceGuardTests.test_recovery_rejects_archive_traversal",
+    "test_dwd_baseline_versions.ExceptionScopeTests.test_approved_registry_original_snapshot_stays_frozen",
+    "test_dwd_baseline_versions.ExceptionScopeTests.test_exact_21_approved_files_and_anchor_rejects_tampering",
+    "test_dwd_baseline_versions.ExceptionScopeTests.test_file_exception_does_not_allow_arbitrary_content_or_index",
+    "test_dwd_baseline_versions.VersionIdentityTests.test_manifest_and_each_frontend_mismatch_rejected",
+    "test_dwd_baseline_versions.VersionIdentityTests.test_missing_duplicate_and_literal_backend_rejected",
+    "test_dwd_baseline_versions.VersionIdentityTests.test_missing_or_duplicate_frontend_declaration_rejected",
+    "test_dwd_baseline_versions.VersionIdentityTests.test_next_patch_does_not_invent_loader_patch_formula",
+    "test_dwd_baseline_versions.VersionIdentityTests.test_old_nonversion_test_bodies_and_test_inventory_unchanged",
+    "test_dwd_baseline_versions.VersionIdentityTests.test_older_or_malformed_version_and_loader_rejected",
+    "test_dwd_baseline_versions.VersionIdentityTests.test_real_manifest_and_all_surfaces",
+    "test_dwd_baseline_versions.VersionIdentityTests.test_same_wrong_product_or_contract_is_rejected",
+    "test_dwd_baseline_investigation.AuroraAdapterCounterprobes.test_complete_real_adapter_with_synthetic_http_keeps_both_times",
+    "test_dwd_baseline_investigation.SemanticCounterprobes.test_actual_consumer_time_boundary_uses_registry_and_preserves_missing",
+    "test_dwd_baseline_investigation.SemanticCounterprobes.test_actual_header_export_mark_follows_current_trace",
+    "test_dwd_baseline_investigation.SemanticCounterprobes.test_actual_option_merge_preserves_explicit_saved_choices",
+    "test_dwd_baseline_investigation.SemanticCounterprobes.test_aurora_declared_roles_offsets_missing_and_invalid_time",
+    "test_dwd_baseline_investigation.SemanticCounterprobes.test_domain_catalogs_beyond_first_historical_count_assertion",
+    "test_dwd_baseline_investigation.SemanticCounterprobes.test_export_observations_keep_unresolved_unknown_number_explicit",
+    "test_dwd_baseline_investigation.SemanticCounterprobes.test_historical_counts_have_exact_delta_not_a_license_to_add_capabilities",
+    "test_dwd_baseline_investigation.SemanticCounterprobes.test_map_drift_is_exactly_metadata_opera_not_general_contract_rewrite",
+    "test_dwd_baseline_investigation.SemanticCounterprobes.test_metadata_discovery_is_not_numeric_rainfall_or_a_tile",
+    "test_moon_distance.DistanceTest.test_topocentric_range_and_location",
+    "test_moon_engine.MoonTest.test_all_phase_classes_and_cycle_consistency",
+    "test_moon_engine.MoonTest.test_dst_civil_day_boundaries",
+    "test_moon_engine.MoonTest.test_eclipse_new_moon_and_locations",
+    "test_moon_engine.MoonTest.test_full_moon_reference",
+    "test_moon_engine.MoonTest.test_geographic_timezones",
+    "test_moon_engine.MoonTest.test_invalid_inputs",
+    "test_moon_engine.MoonTest.test_invalid_year_and_zone",
+    "test_moon_engine.MoonTest.test_local_date_crosses_utc_date_line",
+    "test_moon_engine.MoonTest.test_near_conjunction_and_geographic_isolation",
+    "test_moon_engine.MoonTest.test_poles_and_dst",
+    "test_moon_engine.MoonTest.test_timezone_utc_fallback_and_override",
+    "test_moon_websocket.MoonWebSocketTest.test_contract_validation",
+    "test_moon_websocket.MoonWebSocketTest.test_current_time_default_and_parallel_locations",
+    "test_moon_websocket.MoonWebSocketTest.test_real_ephemeris_response",
+    "test_moon_websocket.MoonWebSocketTest.test_registration_and_no_provider_imports",
+    "test_moon_websocket.MoonWebSocketTest.test_timestamp_zone_and_nan_errors",
+    "test_moon_websocket.MoonWebSocketTest.test_unavailable_dependency",
+    "test_opera_defaults.OperaDefaultsTests.test_existing_explicitly_disabled_choices_are_preserved",
+    "test_opera_defaults.OperaDefaultsTests.test_new_defaults_do_not_grant_scientific_approval",
+    "test_opera_defaults.OperaDefaultsTests.test_new_install_enables_all_three_service_preferences",
+    "test_opera_defaults.OperaDefaultsTests.test_new_install_uses_last_tested_freshness_policy",
+    "test_opera_defaults.OperaDefaultsTests.test_partial_legacy_service_selection_keeps_explicit_choice",
+    "test_opera_defaults.OperaDefaultsTests.test_saved_freshness_choices_are_preserved",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_machine_readable_audit_covers_full_baseline",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_p0_060_forecast_exclusion_is_deny_only",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_p0_060_model_exclusion_is_deny_only",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_p0_060_provider_exclusion_is_deny_only",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_p0_060_reflectivity_exclusion_is_deny_only",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_p0_060_satellite_exclusion_is_deny_only",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_physical_quantities_remain_distinct",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_precipitation_intent_contract_is_visual_not_numeric",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_precipitation_intent_is_additive_and_has_five_raster_candidates",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_precipitation_intent_keeps_candidate_units_and_quantities_distinct",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_profile_candidate_filters_are_deny_only",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_profile_normalization_accepts_candidate_exclusions_without_priority",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_scoring_uses_semantics_not_provider_id",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_shared_precipitation_intent_requires_machine_coverage",
+    "test_consumer_routing_policy.ConsumerRoutingPolicyTests.test_specialized_family_inference_is_provider_neutral",
+    "test_log_git_default_targets.ArchiveContractTests.test_duplicate_archive_names_remain_unique",
+    "test_log_git_default_targets.ArchiveContractTests.test_explicit_test_metadata_preserves_identity_without_inventing_results",
+    "test_log_git_default_targets.ArchiveContractTests.test_private_archive_contract_path_metadata_and_redaction",
+    "test_log_git_default_targets.ArchiveContractTests.test_public_or_alternate_private_destination_is_rejected",
+    "test_log_git_default_targets.ArchiveContractTests.test_repeated_exports_keep_run_id_but_create_distinct_export_ids",
+    "test_log_git_default_targets.ArchiveContractTests.test_source_repository_cannot_be_configured_as_export_target",
+    "test_log_git_default_targets.ArchiveContractTests.test_suspicious_untrusted_metadata_is_not_indexed",
+    "test_log_git_default_targets.DefaultTargetTests.test_backend_and_frontend_are_archive_only",
+    "test_log_git_default_targets.DefaultTargetTests.test_existing_install_defaults_to_archive",
+    "test_log_git_default_targets.DefaultTargetTests.test_old_wr_selection_is_migrated_by_read_without_leaking_credentials",
+    "test_log_git_default_targets.DefaultTargetTests.test_wr_destination_is_rejected_by_server_target_selector",
+    "test_dwd_baseline_repairs.GvpHttpIdentityTests.test_real_request_method_preserves_headers_roles_timeout_and_revision",
+    "test_dwd_baseline_repairs.RepairPreservationTests.test_all_previous_95_preservation_identities_retained",
+    "test_dwd_baseline_repairs.RepairPreservationTests.test_bad_metadata_measurement_authority_and_old_field_change_rejected",
+    "test_dwd_baseline_repairs.RepairPreservationTests.test_contract_exact_14_paths_and_existing_semantics",
+    "test_dwd_baseline_repairs.RepairPreservationTests.test_gbif_specific_opt_in_conflict_stays_explicit",
+    "test_dwd_baseline_repairs.RepairPreservationTests.test_historical_p6_files_unchanged_and_views_append_only",
+    "test_dwd_baseline_repairs.RepairPreservationTests.test_metadata_has_no_absolute_time_coverage_or_raster_intent",
+    "test_dwd_baseline_repairs.RepairPreservationTests.test_no_r8b_runtime_or_export_schema_change",
+    "test_dwd_baseline_repairs.RepairPreservationTests.test_only_one_url_changed_in_entire_gvp_source",
+    "test_dwd_baseline_repairs.RepairPreservationTests.test_repair_manifest_tamper_and_unapproved_runtime_path_rejected",
+    "test_dwd_final_remainder.FinalRemainderTests.test_all_105_previous_preservation_identities_retained",
+    "test_dwd_final_remainder.FinalRemainderTests.test_archive_target_privacy_and_existing_export_schemas_preserved",
+    "test_dwd_final_remainder.FinalRemainderTests.test_final_exception_list_rejects_tamper_and_gbif_runtime_path",
+    "test_dwd_final_remainder.FinalRemainderTests.test_gbif_runtime_defaults_and_historical_protection_unchanged",
+    "test_dwd_final_remainder.FinalRemainderTests.test_r8b_eight_cases_and_extra_negative_sequence_checks",
+    "test_dwd_final_remainder.FinalRemainderTests.test_r8b_only_authorized_function_changes",
+    "test_dwd_final_remainder.FinalRemainderTests.test_r9_actual_manifest_backend_loader_frontend_identity",
+    "test_dwd_final_remainder.FinalRemainderTests.test_r9_all_nonversion_structure_checks_preserved",
+    "test_dwd_final_remainder.FinalRemainderTests.test_r9_inconsistent_and_wrong_contract_versions_rejected",
+    "test_dwd_final_remainder.GbifActivationEvidenceTests.test_real_gate_resolver_provider_chain_demonstrates_case_b",
+    "test_dwd_gbif_repair.GbifConsentTests.test_01_fresh_install_without_consent",
+    "test_dwd_gbif_repair.GbifConsentTests.test_02_existing_general_activation_is_not_consent",
+    "test_dwd_gbif_repair.GbifConsentTests.test_03_explicit_consent_allows_real_consumer_adapter",
+    "test_dwd_gbif_repair.GbifConsentTests.test_04_revocation_blocks_subsequent_requests",
+    "test_dwd_gbif_repair.GbifConsentTests.test_05_disabled_provider",
+    "test_dwd_gbif_repair.GbifConsentTests.test_06_disabled_domain",
+    "test_dwd_gbif_repair.GbifConsentTests.test_07_disabled_router",
+    "test_dwd_gbif_repair.GbifConsentTests.test_08_empty_provider_list",
+    "test_dwd_gbif_repair.GbifConsentTests.test_09_empty_domain_list",
+    "test_dwd_gbif_repair.GbifConsentTests.test_10_restrictive_profiles_and_11_cannot_grant_consent",
+    "test_dwd_gbif_repair.GbifConsentTests.test_12_invalid_consent_never_grants_access",
+    "test_dwd_gbif_repair.GbifConsentTests.test_13_restart_and_14_atomic_options_preservation",
+    "test_dwd_gbif_repair.GbifConsentTests.test_15_admin_taxon_layer_requires_same_consent",
+    "test_dwd_gbif_repair.GbifConsentTests.test_16_admin_persist_revoke_schema_and_admin_auth",
+    "test_dwd_gbif_repair.GbifConsentTests.test_17_other_biological_provider_http_is_independent",
+    "test_dwd_gbif_repair.GbifConsentTests.test_18_other_provider_eligibility_independent_of_gbif_toggle",
+    "test_dwd_gbif_repair.GbifConsentTests.test_19_http_error_and_timeout_isolation",
+    "test_dwd_gbif_repair.GbifConsentTests.test_20_no_session_even_created_without_consent",
+    "test_dwd_gbif_repair.GbifConsentTests.test_21_revocation_during_http_suppresses_descriptor",
+    "test_dwd_gbif_repair.R11StructureTests.test_admin_ui_actual_event_and_save_probe",
+    "test_dwd_gbif_repair.R11StructureTests.test_all_115_prior_test_identities_preserved",
+    "test_dwd_gbif_repair.R11StructureTests.test_exact_delta_and_missing_extra_replaced_duplicate_rejected",
+    "test_dwd_gbif_repair.R11StructureTests.test_new_consent_policy_rejects_tamper_and_unapproved_provider",
+    "test_dwd_gbif_repair.R11StructureTests.test_only_consent_nodes_changed_in_all_six_runtime_files",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_additional_internal_capability_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_altered_resource_semantics_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_approved_initial_provider_default_retains_saved_off_and_empty",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_coverage_freshness_and_time_authority_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_delta_and_historical_anchors_reject_tampering",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_duplicate_consumer_mapping_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_duplicate_json_keys_rejected_at_every_depth",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_exact_historical_and_approved_delta_passes",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_exchanged_internal_identity_same_count_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_exchanged_public_identity_same_count_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_historical_consumer_mapping_change_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_historical_non_opera_semantics_preserved",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_metadata_in_precipitation_raster_intent_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_missing_historical_internal_capability_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_missing_historical_public_capability_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_physical_quantity_unit_and_false_zero_equivalence_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_unapproved_public_capability_rejected",
+    "test_dwd_r12_structure.R12CapabilityStructureTests.test_whole_structure_reaches_actual_final_checkpoint",
+    "test_dwd_r12_structure.R12PreservationTests.test_all_139_prior_preservation_identities_retained",
+    "test_dwd_r12_structure.R12PreservationTests.test_all_184_current_runtime_blobs_and_contracts_exact",
+    "test_dwd_r12_structure.R12PreservationTests.test_current_runtime_guard_rejects_worktree_and_index_revert",
+    "test_dwd_r12_structure.R12PreservationTests.test_r12_exception_manifest_rejects_tamper_and_runtime_exception"
+  ]
+}

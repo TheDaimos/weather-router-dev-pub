@@ -49,18 +49,18 @@ class VersionIdentityTests(unittest.TestCase):
         return assert_current_version_surfaces(self, **values)
 
     def test_real_manifest_and_all_surfaces(self):
-        self.assertEqual(self.check(), ((1, 0, 3), 333))
+        self.assertEqual(self.check(), ((1, 0, 4), 334))
 
     def test_next_patch_does_not_invent_loader_patch_formula(self):
-        manifest = dict(self.manifest, version="1.0.4")
-        self.assertEqual(self.check(manifest=manifest, lab=self.lab.replace('"1.0.3"', '"1.0.4"'),
-            loader=self.loader.replace('"1.0.3"', '"1.0.4"')), ((1, 0, 4), 333))
+        manifest = dict(self.manifest, version="1.0.5")
+        self.assertEqual(self.check(manifest=manifest, lab=self.lab.replace('"1.0.4.dev1"', '"1.0.5"'),
+            loader=self.loader.replace('"1.0.4.dev1"', '"1.0.5"')), ((1, 0, 5), 334))
 
     def test_manifest_and_each_frontend_mismatch_rejected(self):
-        for changes in (dict(manifest=dict(self.manifest, version="1.0.4")),
-                        dict(lab=self.lab.replace('"1.0.3"', '"1.0.4"')),
-                        dict(loader=self.loader.replace('"1.0.3"', '"1.0.4"')),
-                        dict(loader=self.loader.replace("loader-333", "loader-334"))):
+        for changes in (dict(manifest=dict(self.manifest, version="1.0.5")),
+                        dict(lab=self.lab.replace('"1.0.4.dev1"', '"1.0.5"')),
+                        dict(loader=self.loader.replace('"1.0.4.dev1"', '"1.0.5"')),
+                        dict(loader=self.loader.replace("loader-334", "loader-335"))):
             with self.subTest(changes=list(changes)), self.assertRaises(AssertionError):
                 self.check(**changes)
 
@@ -95,15 +95,15 @@ class VersionIdentityTests(unittest.TestCase):
                 self.check(**changes)
 
     def test_older_or_malformed_version_and_loader_rejected(self):
-        for version in ("0.10.330", "1.0.2", "1.0.03", "1.0", "V1.0.3", "1.0.3-dev"):
+        for version in ("0.10.330", "1.0.2", "1.0.03", "1.0", "V1.0.3", "1.0.3-dev", "1.0.3.dev1", "1.0.4.dev0", "1.0.4.dev01", "1.0.4.rc1"):
             with self.subTest(version=version), self.assertRaises(AssertionError):
                 self.check(manifest=dict(self.manifest, version=version),
-                    lab=self.lab.replace('"1.0.3"', json.dumps(version)),
-                    loader=self.loader.replace('"1.0.3"', json.dumps(version)))
+                    lab=self.lab.replace('"1.0.4.dev1"', json.dumps(version)),
+                    loader=self.loader.replace('"1.0.4.dev1"', json.dumps(version)))
         for revision in ("0.10-loader-333", "1.0-loader-332", "1.0-loader-0333", "1.1-loader-333", "333"):
             with self.subTest(revision=revision), self.assertRaises(AssertionError):
-                self.check(backend=self.backend.replace('"1.0-loader-333"', json.dumps(revision)),
-                           loader=self.loader.replace('"1.0-loader-333"', json.dumps(revision)))
+                self.check(backend=self.backend.replace('"1.0-loader-334"', json.dumps(revision)),
+                           loader=self.loader.replace('"1.0-loader-334"', json.dumps(revision)))
 
     def test_old_nonversion_test_bodies_and_test_inventory_unchanged(self):
         spec = importlib.util.spec_from_file_location("_r1_version_gate", ROOT / "scripts/dwd_baseline/preservation.py")
@@ -127,7 +127,7 @@ class VersionIdentityTests(unittest.TestCase):
                 visit_AsyncFunctionDef = visit_FunctionDef
             # Only the single new helper import and approved method bodies differ.
             tree.body = [n for n in tree.body if not (isinstance(n, ast.ImportFrom)
-                         and n.module in {"wr_public_version_contract", "wr_public_catalog_delta", "wr_gbif_consent_fixture"})]
+                         and n.module in {"wr_public_version_contract", "wr_public_catalog_delta", "wr_gbif_consent_fixture", "wr_real01_build_contract"})]
             tree = Scrub().visit(tree)
             self.assertEqual(ast_fingerprint(tree),
                              expected, item["path"])
@@ -149,7 +149,7 @@ class ExceptionScopeTests(unittest.TestCase):
         historical = json.loads(raw.decode("utf-8"))
         self.assertEqual(len(historical["exceptions"]), 21, "Prior approved list remains immutable")
         self.assertEqual(set(self.gate.approved_exceptions(snapshot)),
-                         {item["path"] for item in historical["exceptions"]} | set(self.gate.REPAIR_PATHS) | set(self.gate.FINAL_PATHS) | set(self.gate.CONSENT_PATHS))
+                         {item["path"] for item in historical["exceptions"]} | set(self.gate.REPAIR_PATHS) | set(self.gate.FINAL_PATHS) | set(self.gate.CONSENT_PATHS) | set(self.gate.BUILD_PATHS))
         with self.assertRaisesRegex(ValueError, "inventory_changed"):
             self.gate.approved_exceptions(snapshot, raw + b" ")
         for field, value in (("path", "custom_components/weather_router/const.py"),
@@ -191,7 +191,7 @@ class ExceptionScopeTests(unittest.TestCase):
         approved = self.gate.approved_exceptions(snapshot)
         runtime = {name for name in approved if name.startswith("custom_components/")}
         self.assertEqual(runtime, {"custom_components/weather_router/providers/smithsonian_volcanoes.py",
-                                  "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js"} | {p for p in self.gate.CONSENT_PATHS if p.startswith("custom_components/")})
+                                  "custom_components/weather_router/frontend/weather-router-lab-routing-diagnostics.js"} | {p for p in self.gate.CONSENT_PATHS if p.startswith("custom_components/")} | set(self.gate.BUILD_RUNTIME_PATHS))
         contracts = {name for name in approved if name.startswith("contracts/")}
         self.assertEqual(contracts, {"contracts/consumer_v1/capability-map.draft.json"})
 

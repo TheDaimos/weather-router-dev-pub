@@ -41,9 +41,11 @@ def assert_current_version_surfaces(case, backend, lab, loader, manifest=None):
     case.assertEqual(manifest["name"], "WeatherRouter")
     version = manifest["version"]
     case.assertIsInstance(version, str)
-    case.assertRegex(version, "^" + VERSION + "$")
-    build = tuple(map(int, version.split(".")))
+    case.assertRegex(version, "^" + VERSION + r"(?:\.dev[1-9]\d*)?$" )
+    build = tuple(map(int, version.split(".dev", 1)[0].split(".")))
     case.assertGreaterEqual(build, (1, 0, 3), "Kein Rückfall hinter die geschützte 1.0.3-Basis")
+    if ".dev" in version:
+        case.assertGreater(build, (1, 0, 3), "DEV muss oberhalb der geschützten FINAL-Basis liegen")
     tree = ast.parse(backend)
     case.assertEqual(ast.dump(_assignment(tree, "DEV_BUILD_VERSION")),
                      ast.dump(ast.parse(MANIFEST_EXPRESSION, mode="eval").body),
