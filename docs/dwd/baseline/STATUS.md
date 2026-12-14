@@ -1,35 +1,26 @@
-# WeatherRouter – WR-DWD-REAL-01-DEPLOY-PREP vorbereitet
+# WeatherRouter – WR-DWD-REAL-01-HOTFIX bereitgestellt
 
 Christian Köhler – ursprünglicher Schöpfer, Projektgründer und Auftraggeber.
 
-**VERBINDLICHER STOPP. Private Übertragung und HA-Installation nicht ausgeführt.**
+**VERBINDLICHER STOPP. Christian wiederholt die DRA-Updateprüfung auf VM109.**
 
-BUILD technisch abgenommen: Code `d93a4c1e77453d1340f0330cba9dbe18577abeef`,
-Übergabe `aa7a5156ea572ca21bf14eff72d8c73c0a927f21`, 1.0.4.dev1 / Loader334.
-Alle 184 Runtimeblobs und öffentlichen Verträge unverändert. Akzeptierte Regression
-1243/1243 und öffentliche Python3.12/3.13-CI bleiben gültig; Preservation167/167
-erneut ausgeführt und bestanden. Kein neuer fachlicher Quellstand.
+Privater deploy/dev-HEAD3cc648be276f481454ec2fcea63711bb475b1eb0, öffentlich geprüfter
+Code1959775a03f320b59225202a9083f505642165b5. Produkt1.0.4.dev1/Loader334 unverändert;
+einzige Runtimeabweichung zu BUILDd93a4c1 ist das genehmigte LAB_FRONTEND_REV-Literal
+2026-12-14-wr-v1.0.4-dev1-loader334.183 andere Runtimefiles und1272 private Dateien
+unverändert. Manifest/Kanal unverändert, Remote1456 Blobs und Contents verifiziert.
 
-Privater Remote deploy/dev850c3542 erneut verifiziert, Defaultmain b3150ac3,
-Kanalempfehlung deploy/dev unverändert. Vollständiges privates Bundle und ZIP
-tatsächlich separat restauriert, alle1455 Dateiblobs geprüft;429 lokale Extras
-privat gesichert. Inventar: Runtime163 gleich/20 unterschiedlich/1 Ergänzung,
-keine private Runtime-Datei fehlt. Übertragungsentwurf erhält exakt184 BUILD-Dateien
-und alle1272 privaten Dateien außerhalb der Runtime. Kein Transfercommit erzeugt.
+1253/1253 Python und177/177 Preservation lokal sowie öffentliche3.12/3.13-CI grün.
+Alle1243/167 früheren Testidentitäten erhalten,10 additive Prüfungen einschließlich
+aller6 Gegenproben und des tatsächlichen DRA126-Versionsguards. Kein neuer DRA-
+Vergleich, keine Abschwächung. DEV→FINAL-DRA-Folgeauftrag bleibt offen.
 
-Beide unveränderten DRA-Referenzengines mit privater Repositorybindung synthetisch
-geprüft,184 Kandidatenpayloads installiert und183 private Altdateien restauriert;
-V2-Nur-Lese-Preflight ebenfalls bestanden. Kein VM109-/Auth-/UI-/Config-Restorebeweis.
-Vollständiger privater Vergleich/Sicherung nur lokal, keine private Quelle öffentlich.
+Öffentliche/private Recovery-Checkpoints vor und nach Mutation tatsächlich
+restauriert; Bundle/ZIP/LFS/Commit/Tree/alleBlobs geprüft. Keine physisch externe
+Kopie, keine reale HA-/DRA-Wiederherstellung. Keine HA-Installation, Neustart,
+private Action, FINAL-Veröffentlichung, Merge, DWD-Kern oder PROD-VM101-Berührung.
 
-[Prüfbericht](../real01-deploy-prep/DEPLOY-PREP.md),
-[Übertragung/Rückfall](../real01-deploy-prep/TRANSFER-ROLLBACK.md),
-[33 Realtestschritte](../real01-deploy-prep/REALTESTMATRIX.md),
-[externe Sicherung](../real01-deploy-prep/EXTERNAL-RECOVERY.md),
-[DRA-Folgeauftrag](../real01-deploy-prep/DRA-VERSION-FOLLOWUP.md),
-[Ergebnisse](../real01-deploy-prep/PREP-RESULTS.json).
-
-Private deploy/dev/main, geschützte öffentliche Branches/Tags/Releases unverändert.
-Keine HA-Verbindung, Installation, physisch externe Kopie, reale HA-/DRA-
-Wiederherstellung, private Action, Veröffentlichung, Merge oder DWD-Kern.
-PROD VM101 unangetastet. Nächster Schritt nur nach gesonderter Betreiberfreigabe.
+[Abschlussbericht](../real01-hotfix/HOTFIX-REPORT.md),
+[CI](../real01-hotfix/CI-RESULTS.json), [Regression](../real01-hotfix/REGRESSION.json),
+[Remote](../real01-hotfix/REMOTE-PROOF.json), [DRA126](../real01-hotfix/DRA126-RESULT.json),
+[Recovery](../real01-hotfix/RECOVERY.json), [Kandidat](../real01-hotfix/CANDIDATE.json).

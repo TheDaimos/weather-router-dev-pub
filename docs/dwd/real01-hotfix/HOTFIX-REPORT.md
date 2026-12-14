@@ -107,3 +107,67 @@ Fast-Forward-Push, Remote-HEAD und GitHub-Contents/alle Runtimeblobs nachprüfen
 Keine private Action, HA-Installation, Neustart, FINAL-Veröffentlichung, Merge,
 DWD-Kern oder PROD-VM101-Berührung. Nach Bereitstellung verbindlicher STOPP;
 Christian wiederholt die DRA-Updateprüfung auf VM109.
+
+## Tatsächlicher Abschluss – 14.12.2026
+
+Geprüfter öffentlicher Codecommit **1959775a03f320b59225202a9083f505642165b5**.
+Lokale Regression1253/1253, Preservation177/177. Beide öffentlichen Workflows
+unter Python3.12/3.13 vollständig erfolgreich; vier Artefakte heruntergeladen,
+GitHub-Artefaktdigest und enthaltene Testzahlen/Fehleridentitäten geprüft:
+[Public-CI](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49257938842),
+[Preservation-CI](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49257938658).
+Alle früheren1243/167 Testidentitäten erhalten, null Fehler/Fehlschläge/Skips.
+
+Nach grüner CI privaten Remote erneut2994e099 bestätigt. Tatsächlich gepushter
+privater deploy/dev-Commit **3cc648be276f481454ec2fcea63711bb475b1eb0**,
+Git-Tree92af75ecefb61773e929b29a10a9f4d587e3e282. Genau ein Literal in einer
+Datei geändert;183 andere Runtimeblobs und alle1272 privaten Nicht-Runtimefiles
+unverändert, keine Hinzufügung/Löschung, privates Manifest/Kanal erhalten.
+
+Nach Push erneuter Fetch und tatsächlicher GitHub-HEAD. Alle1456 Remote-Dateiblobs
+entsprechen lokalem Commit, alle184 Runtimeblobs dem neuen geprüften Kandidaten.
+Produkt1.0.4.dev1, Loader1.0-loader-334 und neuer Cachemarker über GitHub Contents
+verifiziert. Private Actions deaktiviert, zum neuen SHA null private Workflowläufe.
+Private main/Tags gegenüber unmittelbar vor Push unverändert.
+
+Unveränderter tatsächlicher DRA126-Guard mit allen184 verifizierten Remote-Payloads
+und allen183 gesicherten alten privaten0.10.330-Dateien erneut ausgeführt:
+korrektes Delta1/20/0/163; LAB_FRONTEND_REV, upgrade, regression=false, warning=false.
+Das ist eine tatsächliche Quell-/Guardprobe mit synthetischem Transport, kein
+ausgeführter HA-/DRA-UI-Realtest. Christian wiederholt die Updateprüfung aufVM109.
+Beide unveränderten Referenzengines, darunter die tatsächlich gepinnte0.1.126-
+V1-Engine, installierten184 neue Payloads und führten den synthetischen Rückfall aus.
+
+Neues188-Dateien-Installations-ZIP ausschließlich Runtime/Legal/Deploymentmetadata:
+`HOTFIX-candidate-1959775/WeatherRouter-1.0.4.dev1-DEV.zip`,2215891 Bytes,
+SHA256 **3c74dcb2bd476385e70ccf38fccad03417fdab29fdee12f762d4bcf5b8add219**.
+Altes ZIP und BUILD unverändert aufbewahrt. Öffentliche Paketmanifestbindung nicht
+ins private Repo übernommen; DRA verwendet weiterhin das vorhandene private Manifest.
+
+Recovery vor und nach Mutation tatsächlich ausgeführt. Öffentliche Nachsicherung:
+594 Git-/ZIP-Dateien,184 Runtime und38 echte LFS-Payloads. Privater neuer Bundle-
+und ZIP-Restore:1456 Dateiblobs,Commit undTree geprüft. Alle vorherigen Sicherungen
+erhalten. Keine physisch externe Kopie und keine reale HA-/DRA-/Config-Wiederherstellung.
+
+### Konkreter Rückfall
+
+Vor HA-Installation tatsächlich installierten Stand einschließlich Config Entries,
+Optionen, DRA-/Extension-/Cachekonfiguration vollständig nativ sichern. Der bisherige
+private Commit2994e099 ist technische Rückfallposition für diesen Hotfix, enthält
+jedoch gerade die falsche Cachekennung; er ist kein empfohlener Installationsfix.
+Ein späterer Paket-/HA-Rückfall richtet sich nach dem tatsächlich gesicherten
+installierten Iststand, z.B.0.10.330, nicht nach einem bloßen Git-Branchlabel.
+V2 vorhandene passende Projektsicherung unter gleicher privater Repositorybindung
+verwenden; V1 interner Rollback ist geprüft, kein manueller Restoreknopf behauptet.
+Bei Rückkehr zu Code ohne GBIF-Schranke GBIF gezielt sperren und Betreiberentscheidung
+sichern. Vollständigen Konfigurationsrestore im isolierten DEV-Klon nachweisen.
+Keine Live-.storage-Handänderung, Versionsschutzumgehung oder PROD-Berührung.
+
+Ein späterer Git-Kanalrückfall braucht Betreiberauftrag: aktuelle Spitze erneut
+lesen und einen isolierten Revert ausschließlich des Hotfixcommits3cc648be prüfen;
+alle1456 Blobs müssen dann exakt2994e099 entsprechen. Normaler neuer Fast-Forward-
+Commit, kein Reset/Force-Push/Tagwechsel. Jetzt wurde kein Rückfall ausgelöst.
+
+**HOTFIX bereitgestellt – verbindlicher STOPP. Keine HA-Installation/Neustart,
+private Action, DRA-Änderung, FINAL-Veröffentlichung, Merge oder DWD-Kern.
+PROD VM101 unangetastet.**

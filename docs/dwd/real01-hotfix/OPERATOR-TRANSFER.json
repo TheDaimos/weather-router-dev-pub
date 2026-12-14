@@ -1,0 +1,16 @@
+{
+  "creator": "Christian Köhler",
+  "private_archive": {
+    "path": "C:/Git/Recovery/WR-DWD-BASELINE-01/HOTFIX-operator-transfer-1959775/PRIVATE-WeatherRouter-HOTFIX-1959775-Recovery.zip",
+    "bytes": 560948439,
+    "sha256": "45ce54822233e33651e7e55bef36b818e81c992316718f1043c90b1d0c909758"
+  },
+  "crc_and_internal_sha256_verified": true,
+  "physical_external_copy": "NOT_PERFORMED",
+  "real_ha_dra_restore": "NOT_PERFORMED",
+  "other_required_parts": [
+    "existing complete BUILD recovery",
+    "existing private PREP recovery"
+  ],
+  "members": 50
+}

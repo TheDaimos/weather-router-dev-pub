@@ -1,0 +1,51 @@
+{
+  "creator": "Christian Köhler",
+  "public_pre": {
+    "source_commit": "75052a9374baf3c23107f2b4a136f35da1e512d2",
+    "tree": "1487bab33506cecbad2ce3cbea6a809d82ed8bf4",
+    "verified_git_and_zip_files": 584,
+    "runtime_components": 184,
+    "lfs_objects_restored": 38,
+    "status": "source_restore_passed",
+    "ha_restore_tested": false
+  },
+  "private_pre": {
+    "creator": "Christian Köhler",
+    "commit": "2994e0993a785915e18906f3b87c2de77e6f6114",
+    "parent": "850c3542a8b3b181edc5837205bbeb374ed72eab",
+    "tree": "ab2534b44fb7b07f95ccdcbb7ad6da78a7f4faed",
+    "complete_bundle_restored": true,
+    "source_zip_content_and_crc_verified": true,
+    "all_restored_file_blobs_verified": 1456,
+    "runtime_exact": 184,
+    "private_files_outside_runtime_identical": 1272,
+    "lfs_pointer_files": 0,
+    "physical_external_copy": "NOT_PERFORMED",
+    "ha_dra_restore": "NOT_PERFORMED"
+  },
+  "public_post": {
+    "source_commit": "1959775a03f320b59225202a9083f505642165b5",
+    "tree": "1575cbbb8b7e74d7c994bfb41a6ef8d286f0adc5",
+    "verified_git_and_zip_files": 594,
+    "runtime_components": 184,
+    "lfs_objects_restored": 38,
+    "status": "source_restore_passed",
+    "ha_restore_tested": false
+  },
+  "private_post": {
+    "creator": "Christian Köhler",
+    "commit": "3cc648be276f481454ec2fcea63711bb475b1eb0",
+    "parent": "2994e0993a785915e18906f3b87c2de77e6f6114",
+    "tree": "92af75ecefb61773e929b29a10a9f4d587e3e282",
+    "complete_bundle_restored": true,
+    "source_zip_content_and_crc_verified": true,
+    "all_restored_file_blobs_verified": 1456,
+    "runtime_exact": 184,
+    "private_files_outside_runtime_identical": 1272,
+    "lfs_pointer_files": 0,
+    "physical_external_copy": "NOT_PERFORMED",
+    "ha_dra_restore": "NOT_PERFORMED"
+  },
+  "physical_external_copy": "NOT_PERFORMED",
+  "real_ha_dra_restore": "NOT_PERFORMED"
+}

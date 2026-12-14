@@ -95,3 +95,12 @@ Rückfall synthetisch bestanden, V2-Preflight und Preservation167/167 bestanden.
 Übertragungs-/Rückfallplan,33 privateKanal-Realtestschritte, kompakte externe
 Recovery-Anleitung und separater DRA-Versionsfolgeauftrag dokumentiert.
 Keine Runtime-/Vertrags-/DRA-/HA-Änderung. Verbindlicher STOPP.
+
+## WR-DWD-REAL-01-HOTFIX – 14.12.2026
+
+Genehmigtes LAB_FRONTEND_REV-Literal korrigiert, Produkt/Loader unverändert.
+Dauerhafter unveränderter DRA126-Guard/V1-Extraktor mit6 Gegenproben und4 weiteren
+Schutzprüfungen.1253/1253 Regression,177/177 Preservation, öffentliche3.12/3.13-CI
+grün. Öffentlicher Code1959775; privater Hotfix3cc648be synchronisiert und remote
+verifiziert. Exakt eine Runtimezeile,183/1272 sonstige Blobs unverändert.
+Recovery vor/nach tatsächlich geprüft. Keine HA-Installation, verbindlicher STOPP.
