@@ -21,7 +21,7 @@ class Real01BuildTests(unittest.TestCase):
             source=(ROOT/path).read_text(encoding='utf-8')
             restored=normalize_build_metadata(path,source)
             self.assertEqual(hashlib.sha256(restored.encode()).hexdigest(),row['handoff_sha256'])
-        self.assertIn('LAB_FRONTEND_REV = "real01-dev1-loader334"',(C/'__init__.py').read_text(encoding='utf-8'))
+        self.assertIn('LAB_FRONTEND_REV = "2026-12-14-wr-v1.0.4-dev1-loader334"',(C/'__init__.py').read_text(encoding='utf-8'))
     def test_metadata_normalization_cannot_hide_semantic_edit(self):
         with self.assertRaises(AssertionError):normalize_build_metadata('custom_components/weather_router/const.py',(C/'const.py').read_text(encoding='utf-8')+'\nUNAUTHORIZED = True\n')
     def test_invalid_or_baseline_dev_versions_rejected(self):

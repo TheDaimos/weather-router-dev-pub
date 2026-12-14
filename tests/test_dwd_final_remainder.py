@@ -165,6 +165,7 @@ class FinalRemainderTests(unittest.TestCase):
         allowed = audit.read("docs/dwd/baseline/R10-R11-EXCEPTIONS.json")["exceptions"]
         allowed = {r["path"]:r for r in allowed}
         allowed.update({r["path"]:r for r in audit.read("docs/dwd/real01-build/BUILD-PRESERVATION.json")["exceptions"]})
+        allowed.update({r['path']:r for r in audit.read('docs/dwd/real01-hotfix/HOTFIX-PRESERVATION.json')['exception_overrides']})
         for path in ("custom_components/weather_router/providers/gbif_biodiversity.py","custom_components/weather_router/providers/registry.json",
                      "custom_components/weather_router/const.py","custom_components/weather_router/__init__.py",
                      "custom_components/weather_router/consumer_api.py","custom_components/weather_router/consumer_profiles.py",

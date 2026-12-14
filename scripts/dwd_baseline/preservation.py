@@ -27,6 +27,7 @@ ADDITIONS = ("deploy-relay.json", "docs/dwd/", "scripts/dwd_baseline/",
              "tests/test_dwd_baseline_repairs.py",
              "tests/test_dwd_final_remainder.py",
              "tests/test_dwd_r12_structure.py",
+             "tests/test_dwd_dra126_hotfix.py",
              "tests/test_dwd_real01_build.py", "tests/wr_real01_build_contract.py",
              ".github/workflows/dwd-baseline-stage1.yml")
 
@@ -54,6 +55,8 @@ R12_PATHS = ("scripts/verify_m2_structure.py", "tests/test_dwd_final_remainder.p
 BUILD_POLICY = ROOT / "docs/dwd/real01-build/BUILD-PRESERVATION.json"
 BUILD_POLICY_SHA256 = "f59bbf0dfff5df976a1d91467a60658c74522ffa44a34887a57eb46db8ef5247"
 BUILD_PATHS = ('custom_components/weather_router/__init__.py', 'custom_components/weather_router/const.py', 'custom_components/weather_router/frontend/weather-router-lab-dev-loader.js', 'custom_components/weather_router/frontend/weather-router-lab.js', 'custom_components/weather_router/manifest.json', 'tests/test_dwd_baseline_preservation.py', 'tests/test_dwd_baseline_versions.py', 'tests/test_dwd_final_remainder.py', 'tests/test_dwd_gbif_repair.py', 'tests/wr_public_version_contract.py')
+HOTFIX_POLICY = ROOT / "docs/dwd/real01-hotfix/HOTFIX-PRESERVATION.json"
+HOTFIX_SHA256 = "d6bb5ca78afe50f4557dade23d9985b4aa9c8ecaa2dc689d70b325e9b9581f3e"
 BUILD_RUNTIME_PATHS = ('custom_components/weather_router/__init__.py', 'custom_components/weather_router/const.py', 'custom_components/weather_router/frontend/weather-router-lab-dev-loader.js', 'custom_components/weather_router/frontend/weather-router-lab.js', 'custom_components/weather_router/manifest.json')
 
 
@@ -64,6 +67,25 @@ def _build_snapshot():
     data = json.loads(raw.decode("utf-8"))
     if data["handoff_commit"] != "9ef2890534e6a7c6f0b4c4941c438c24fdd2c8d5" or set(data["runtime_metadata"]) != set(BUILD_RUNTIME_PATHS):
         raise ValueError("unauthorized_build_metadata_scope")
+    raw = HOTFIX_POLICY.read_bytes()
+    if inventory_digest(raw) != HOTFIX_SHA256:
+        raise ValueError("hotfix_inventory_changed")
+    hotfix = json.loads(raw.decode("utf-8"))
+    change = hotfix["runtime_override"]
+    name = "custom_components/weather_router/__init__.py"
+    if (change["path"] != name or change["before_sha256"] != data["runtime_metadata"][name]["approved_sha256"]
+            or change["old_literal"] != 'LAB_FRONTEND_REV = "real01-dev1-loader334"'
+            or change["new_literal"] != 'LAB_FRONTEND_REV = "2026-12-14-wr-v1.0.4-dev1-loader334"'):
+        raise ValueError("unauthorized_hotfix_scope")
+    row = data["runtime_metadata"][name].copy()
+    row.update(approved_sha256=change["approved_sha256"], approved_git_blob=change["approved_git_blob"])
+    row["replacements"] = row["replacements"] + [[change["old_literal"], change["new_literal"]]]
+    data["runtime_metadata"][name] = row
+    overrides = {r["path"]:r for r in hotfix["exception_overrides"]}
+    if set(overrides) != {name, "tests/test_dwd_final_remainder.py"}:
+        raise ValueError("unauthorized_hotfix_exceptions")
+    data["exceptions"] = [overrides.get(r["path"],r) for r in data["exceptions"]]
+    data["new_files"].update(hotfix["frozen_files"])
     return data
 
 
@@ -348,7 +370,7 @@ def main():
                                      "-s", "tests", "-p", pattern, "-v"], cwd=ROOT)
             if result.returncode:
                 return result.returncode
-        for pattern in ("test_dwd_baseline_repairs.py", "test_dwd_final_remainder.py", "test_dwd_gbif_repair.py", "test_dwd_r12_structure.py", "test_dwd_real01_build.py"):
+        for pattern in ("test_dwd_baseline_repairs.py", "test_dwd_final_remainder.py", "test_dwd_gbif_repair.py", "test_dwd_r12_structure.py", "test_dwd_real01_build.py", "test_dwd_dra126_hotfix.py"):
             result = subprocess.run([sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests",
                                      "-p", pattern, "-v"], cwd=ROOT)
             if result.returncode:

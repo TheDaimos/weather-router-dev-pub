@@ -10,6 +10,11 @@ VERSION='1.0.4.dev1';LOADER='1.0-loader-334';BASE='9ef2890534e6a7c6f0b4c4941c438
 
 def scope(source):
     data=json.loads(prep.git('show',source+':docs/dwd/real01-build/BUILD-PRESERVATION.json'))
+    if prep.git('ls-tree',source,'docs/dwd/real01-hotfix/HOTFIX-PRESERVATION.json').strip():
+        change=json.loads(prep.git('show',source+':docs/dwd/real01-hotfix/HOTFIX-PRESERVATION.json'))['runtime_override']
+        row=data['runtime_metadata'][change['path']]
+        row.update(approved_sha256=change['approved_sha256'],approved_git_blob=change['approved_git_blob'])
+        row['replacements']=row['replacements']+[[change['old_literal'],change['new_literal']]]
     before={n:i.split()[2] for i,n in (row.split('\t',1) for row in prep.git('ls-tree','-r',BASE,'custom_components/weather_router').decode().splitlines())}
     after={n:i.split()[2] for i,n in (row.split('\t',1) for row in prep.git('ls-tree','-r',source,'custom_components/weather_router').decode().splitlines())}
     assert set(before)==set(after) and len(after)==184

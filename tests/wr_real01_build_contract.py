@@ -6,7 +6,13 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def normalize_build_metadata(path,source):
     policy=json.loads((ROOT/'docs/dwd/real01-build/BUILD-PRESERVATION.json').read_text(encoding='utf-8'))
-    row=policy['runtime_metadata'].get(path)
+    hotfix=json.loads((ROOT/'docs/dwd/real01-hotfix/HOTFIX-PRESERVATION.json').read_text(encoding='utf-8'))
+    change=hotfix['runtime_override']
+    if path==change['path']:
+        row=policy['runtime_metadata'][path].copy()
+        row.update(approved_sha256=change['approved_sha256'])
+        row['replacements']=row['replacements']+[[change['old_literal'],change['new_literal']]]
+    else:row=policy['runtime_metadata'].get(path)
     if row is None:return source
     raw=source.replace('\r\n','\n')
     assert hashlib.sha256(raw.encode()).hexdigest()==row['approved_sha256'],path
