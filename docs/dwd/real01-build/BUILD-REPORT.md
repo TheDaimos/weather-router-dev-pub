@@ -106,3 +106,81 @@ im Abschluss ergänzen.
 **Keine HA-Installation, kein Neustart, keine Veröffentlichung, kein Merge und
 keine DWD-Kernimplementierung. PROD VM101 unangetastet.** Nach geprüftem
 DEV-Kandidaten verbindlicher STOPP zur gemeinsamen Prüfung.
+
+## Endgültige ausgeführte Abnahme
+
+Geprüfter Buildcommit **`d93a4c1e77453d1340f0330cba9dbe18577abeef`**.
+Lokal und öffentlich unter Python3.12/3.13: **1243/1243 Python-Tests,
+167/167 Preservation-/Gegenproben**, null Fehler/Fehlschläge/übersprungen.
+Sämtliche bisherigen161 Identitäten erhalten. Struktur bis zum letzten Prüfpunkt,
+Verträge, Mond18, OPERA6, GBIF-Admin/Abrufschutz, Node-Export, JavaScript und
+Verteilungsschutz bestanden. Keine neue finale Fehleridentität.
+
+[public-ci 49234971783](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49234971783)
+und [Preservation 49234971777](https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49234971777)
+**vollständig grün**. Vier Artefaktarchive heruntergeladen, SHA256 gegen GitHub-
+Digests sowie tatsächliche Log-/JSON-Inhalte geprüft. [CI-Nachweise](CI-RESULTS.json),
+[lokale Regression](REGRESSION.json), [DRA-/Marker-/Rückfallnachweise](DRA-RESULTS.json).
+
+Zwei Builds sind byteidentisch. Beide vorhandenen lokalen DRA-Engines verwenden
+denselben unveränderlichen Buildcommit samt Manifest und erkennen die tatsächlichen
+Produkt-/Loaderstrings. Alle184 installierten Payloads nachgeprüft, fremde Ziele
+unverändert und Rückfall auf die synthetischen Ausgangsdateien verifiziert.
+
+Nach [Home-Assistant-Manifestspezifikation](https://github.com/home-assistant/developers.home-assistant/blob/master/docs/creating_integration_manifest.md)
+muss eine Custom-Integration eine von AwesomeVersion erkannte Version führen.
+AwesomeVersion25.8.0 erkennt `1.0.4.dev1` als gültige DEV-Version und ordnet sie
+über1.0.3 und unter1.0.4 ein. [Isolierter Bibliotheksnachweis](VERSION-CHECK.json).
+Das ersetzt keinen Test der tatsächlich auf VM109 installierten HA-/DRA-Version.
+DRA selbst verwendet weiterhin seinen abweichenden numerischen Vergleich;
+spätere FINAL-Promotion deshalb nicht automatisch als kompatibel behaupten.
+
+Der frühere PREP-Hinweis „noch keine Produktversionsänderung“ ist für diesen
+gesondert genehmigten BUILD-Auftrag erledigt. **HA-Installation bleibt gesperrt.**
+In der Realtestmatrix ersetzen für Zeile07 die tatsächlichen Builddaten dieses
+Berichts die alte unverändertePREP-Identität:179 byteidentische Dateien plus genau
+fünf reversible Metadatenänderungen. In Zeile08 den Buildcommit dieses Berichts
+aus `weather-router-dev-pub` wählen, niemals den privaten Kanal still umstellen.
+Die übrigen33 Realprüfzeilen bleiben NICHT GEPRÜFT und erfordern separate Freigabe.
+
+Ausgeführte lokale Befehle (aus dem Repo):
+
+```powershell
+python -B scripts/dwd_baseline/preservation.py --functional
+python -B scripts/dwd_baseline/regression.py --output C:/Git/Work/WR-DWD-BASELINE-01/build-regression-d93a4c1.json
+python -B scripts/verify_m2_structure.py
+python -B tests/wr_public_distribution_guard.py
+node tests/test_git_export_frontend.cjs
+node scripts/dwd_baseline/gbif_admin_probe.cjs
+python -B scripts/dwd_baseline/real01_build.py --source d93a4c1e77453d1340f0330cba9dbe18577abeef --output NEUES_KURZES_ZIEL
+```
+
+Zusätzlich alle Frontenddateien mit `node --check`. DRA-Probe mit demselben Builder
+und `--dra-engine` aus lokaler lesender Referenz, kein HA-/Netzwerkziel. Rohlogs
+unter `C:/Git/Recovery/WR-DWD-BASELINE-01/BUILD-local-d93a4c1`.
+
+Neuen Buildstand tatsächlich separat aus Git-Bundle, Quell-ZIP und LFS
+wiederhergestellt: **570 Quelldateien,184 Runtimekomponenten,38 LFS-Dateien**,
+Tree `f6b7a2f353a0bf0e3b583208c6d6e126b4483227`.
+Git-fsck, Commit/Tree/alleBlobs/SHA256 bestanden. Alle bisherigen267 Artefakthashes
+erneut bestätigt; [Recovery-Nachweise](RECOVERY.json). Keine reale HA-/DRA-
+Wiederherstellung oder physisch externe Kopie behauptet.
+
+Nach reinem Dokumentationsabschluss tatsächlichen Remote-HEAD erneut lesen und
+finales Bundle/Übergabeprotokoll sichern. Grüner Build autorisiert keine
+Installation, Veröffentlichung, keinen Merge oder DWD-Kern. **Verbindlicher STOPP.**
+
+## Tatsächliche Artefakte
+
+DEV-Kandidat: `C:/Git/Recovery/WR-DWD-BASELINE-01/BUILD-candidate-d93a4c1/WeatherRouter-1.0.4.dev1-DEV.zip`
+
+SHA256 `a239564b9cd2c048d28e984dea6d25de62fbb7ba01d97324e8b65e81e553e664` (2215876 Bytes).
+
+Vollständiger Operatortransfer: `C:/Git/Recovery/WR-DWD-BASELINE-01/external-transfer-BUILD-d93a4c1/WR-DWD-REAL01-BUILD-Recovery-d93a4c1.zip`
+
+SHA256 `0709c749d07013f95053dc4ff4ff2bda4f1662fe9f9503d4b44cc4677115ee51` (1356040873 Bytes).
+
+ZIP-CRC und sämtliche internen SHA256 tatsächlich gelesen und verifiziert;
+äußere Prüfsumme neben dem Archiv. Vollständiger vorheriger Transfer unverändert
+eingebettet. Keine physisch externe Kopie oder reale HA-Wiederherstellung behauptet.
+**Geprüfter DEV-Build fertig – verbindlicher STOPP.**

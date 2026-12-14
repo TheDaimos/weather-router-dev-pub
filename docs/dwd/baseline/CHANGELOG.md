@@ -75,3 +75,12 @@ Stufe 2 und DWD 2a.2 bleiben gesperrt/zurückgestellt.
 - Root-DRA-V1-Manifest und dessen einzelne Hash-/Index-Gatefreigabe ergänzt. Beide vorhandenen lokalen DRA-Engines durch echten Inventar-/Staging-/Backup-/Installations-/Restorecode an synthetischen Zielen geprüft; keine DRA-Quelldateien oder HA-Systeme verändert.
 - Vier tatsächliche Raw-Contents-PNG-Abrufe gehasht; keine LFS-Zeiger in Runtime. Linuxx86_64-Abhängigkeiten für Python3.12/3.13 als je10 Wheels samt Metadaten/Hashes gesichert, tatsächliche VM109/Imports ungeprüft.
 - 33 nummerierte Realtestfälle, Installations-/Rückfallverfahren und vollständiges unabhängiges Operatorpaket vorbereitet. Python1237/1237, Preservation161/161 und öffentliche CI beider Pythonversionen grün. STOPP; kein Merge/Release/Versionswechsel/HA/DWD-Kern.
+
+## WR-DWD-REAL-01-BUILD – 1.0.4.dev1 / Loader334
+
+- Tatsächlichen privaten empfohlenen DRA-Kanal remote geprüft:850c3542,0.10.330/Loader333; lokale ältere Arbeitskopie nicht als Kanalstand verwendet. Keine Versionsnamenskollision, keine privaten Quellen übernommen, privater Kanal unverändert.
+- Exakt fünf Versions-/Loader-/Cache-/DEV-Anzeigemetadaten aktualisiert.179/184 Komponenten bytegleich, alle184 nach exakter Metadatenumkehr gleich; Verträge und fachliche Runtime unangetastet.
+- Zehn einzelne Dateiausnahmen mit Hash/Blob/Scope, sechs additive DEV-Version-/Scopegegenproben. Alle bisherigen161 Identitäten erhalten. Produktversionen und API-Vertragsversionen getrennt.
+- Build d93a4c1e77453d1340f0330cba9dbe18577abeef:1243/1243 Python,167/167 Preservation, Struktur/Verträge/Node/JS/Datenschutz/Mond/OPERA/GBIF lokal und CI3.12/3.13 grün.
+- Tatsächliches DEV-ZIP zweimal byteidentisch gebaut. Beide lokalen DRA-Engines samt tatsächlicher Markerextraktion, Installation und Rückfall an neuen synthetischen Zielen bestanden. AwesomeVersion25.8.0 validiert DEV-Format; bestehende numerische DRA-Vergleichsgrenze für spätere FINAL-Promotion ausdrücklich dokumentiert.
+- Vorher und neuer Build tatsächlich aus Bundle/ZIP/LFS wiederhergestellt; alle267 früheren Artefakthashes erneut geprüft, vollständiger neuer Operatortransfer vorbereitet. Keine HA-Installation/Realabnahme, keine externe Kopie, kein Release/Merge/DWD-Kern. STOPP.

@@ -1,0 +1,13 @@
+{
+  "creator": "Christian Köhler",
+  "candidate_version": "1.0.4.dev1",
+  "awesomeversion_version": "25.8.0",
+  "awesomeversion_valid": true,
+  "awesomeversion_dev": true,
+  "ordered_above_1_0_3_below_1_0_4": true,
+  "wheel": "C:/Git/Recovery/WR-DWD-BASELINE-01/BUILD-version-tool/awesomeversion-25.8.0-py3-none-any.whl",
+  "wheel_sha256": "1c314683abfcc3e26c62af9e609b585bbcbf2ec19568df2f60ff1034fb1dae28",
+  "ha_real_test": false,
+  "manifest_specification": "https://github.com/home-assistant/developers.home-assistant/blob/master/docs/creating_integration_manifest.md",
+  "library_source": "https://github.com/ludeeus/awesomeversion"
+}

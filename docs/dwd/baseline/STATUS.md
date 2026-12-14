@@ -1,30 +1,31 @@
-# WeatherRouter – WR-DWD-REAL-01-PREP abgeschlossen
+# WeatherRouter – WR-DWD-REAL-01-BUILD abgeschlossen
 
 Christian Köhler – ursprünglicher Schöpfer, Projektgründer und Auftraggeber.
 
-**VERBINDLICHER STOPP nach Vorbereitung.** Keine HA-Installation, keine Produkt-
-versionsänderung, kein Merge/Release und keine DWD-Kernimplementierung freigegeben.
+**VERBINDLICHER STOPP zur gemeinsamen Prüfung. Keine HA-Installation.**
 
-| Feld | Verifizierter Stand |
+| Feld | Tatsächlich verifizierter Stand |
 |---|---|
 | Branch | ausschließlich `feature/dwd-baseline-repair` |
-| Geschützter R12-Code | `a93d1a821b1de86083355b8a6b41eed006b4685f` |
-| Geschützte R12-Übergabe | `227b75346fecf446374574b91877926888674f54`, durch Christian technisch abgenommen |
-| PREP-Metadaten-/Werkzeugcommit | `5fdb7574cd6d3af09d19807da2e5add04f76372b` |
-| Runtime/Verträge | 184/184 aktuelle Komponentenblobs und alle Verträge unverändert |
-| Tatsächliche Produkt-/Loaderidentität | weiterhin 1.0.3 / 1.0-loader-333 |
-| Späterer DEV-Vorschlag | 1.0.4.dev1 / 1.0-loader-334, noch nicht umgesetzt |
-| Kandidat | echtes PREP-ZIP mit 188 Einträgen, zweimal byteidentisch gebaut, alle Payloads verifiziert |
-| DRA V1/V2 | vorhandene Referenzengines: Inventar/Plan/Staging/Backup/Austausch/Nachprüfung/Rückfall synthetisch bestanden, fremder Zielbereich unverändert |
-| Regression/CI | lokal und öffentlich Python3.12/3.13: 1237/1237 Python, 161/161 Preservation und vollständige Struktur/Verträge/Node/JS/Datenschutz grün |
-| Abhängigkeiten | Linux-x86_64-Wheels je Python3.12/3.13 aufgelöst/gehasht; tatsächliche VM109-Architektur/HA-Version/Imports noch nicht real geprüft |
-| Realtest | 33 nummerierte Bedienfälle und Installations-/Rückfallverfahren vorbereitet, alle Realzeilen NICHT GEPRÜFT |
-| Recovery | vollständiger neuer Operatortransfer mit Kandidat/Wheels/Referenzen/Quellen/LFS/alten Rollbacks lokal erstellt und geprüft; alte192 Artefakte erneut gehasht |
-| Grenzen | physisch externe Kopie und tatsächliche HA-/DRA-Wiederherstellung nicht erfolgt, keine VM kontaktiert, PROD VM101 unverändert |
+| Eingang/PREP | `9ef2890534e6a7c6f0b4c4941c438c24fdd2c8d5`, technisch abgenommen |
+| Geschützte R12-Referenzen | a93d1a821b1de86083355b8a6b41eed006b4685f / 227b75346fecf446374574b91877926888674f54 unverändert erhalten |
+| Geprüfter Buildcommit | `d93a4c1e77453d1340f0330cba9dbe18577abeef` |
+| DEV-Identität | **1.0.4.dev1 / 1.0-loader-334**, Cache `real01-dev1-loader334` |
+| Privater Kanalcheck | Empfohlenes deploy/dev am Remote850c3542, Version0.10.330/Loader333, keine geprüfte1.0.4-Namenskollision; privater Kanal nicht geändert |
+| Runtime/Verträge | 179/184 Blobs bytegleich, genau5 reversible Versions-/Loader-/Cache-/DEV-Textmetadaten; nach Umkehr184/184 gleich, alle Verträge unverändert |
+| Regression/CI | **1243/1243 Python,167/167 Preservation** lokal und öffentliche3.12/3.13, vollständig grün, alle vorherigen161 Identitäten erhalten |
+| Paket | Echtes versioniertes DEV-ZIP,188 Einträge, zweimal byteidentisch, alle184 Payloads geprüft |
+| DRA | Beide lokalen Referenzengines: Inventar/Marker/Plan/Staging/Backup/Austausch/Nachprüfung/Rückfall an synthetischen Zielen bestanden |
+| Versionsformat | AwesomeVersion25.8.0 erkennt gültigesDEV; DRA-Zahlenvergleich erfordert bewusste Prüfung bei späterer FINAL-Promotion |
+| Bestandsschutz | GBIF/GVP/Export, Provider, Default-/Options-/API-/Wissenschaftssemantik unverändert; keine fachliche Runtimeänderung |
+| Recovery | Vorher-/Nachher-Bundle/ZIP/LFS tatsächlich geprüft; bisher267 Artefakthashes verifiziert, neues vollständiges Operatorpaket lokal bereitgestellt |
+| Reale Grenzen | Keine HA-/DRA-Realabnahme, kein Linux-Importtest aufVM109, keine physisch externe Kopie; keine VM kontaktiert, PROD VM101 unangetastet |
 
-[PREP-Bericht](../real01/REAL01-PREP.md), [nummerierte Realtestmatrix](../real01/REALTESTMATRIX.md),
-[Installation/Rückfall](../real01/INSTALLATION-ROLLBACK.md), [Kandidat/Hashes](../real01/CANDIDATE.json),
-[DRA-Nachweise](../real01/DRA-COMPATIBILITY.json), [Recovery](../real01/RECOVERY.json).
-R12-Berichte und historische Nachweise bleiben unverändert erhalten. Nach reinem
-Dokumentationsabschluss tatsächlichen Remote-HEAD erneut verifizieren und unabhängigen
-versionierten Übergabenachweis erstellen. Geschützte Branches/main/Tags/Releases unverändert.
+[Buildbericht](../real01-build/BUILD-REPORT.md), [Kanalcheck](../real01-build/CHANNEL-CHECK.json),
+[Kandidat](../real01-build/CANDIDATE.json), [einzelne Ausnahmen](../real01-build/BUILD-PRESERVATION.json),
+[DRA-Nachweise](../real01-build/DRA-RESULTS.json), [CI](../real01-build/CI-RESULTS.json),
+[Recovery](../real01-build/RECOVERY.json). Vorige Berichte und Sicherungen bleiben erhalten.
+
+Nach reinem Dokumentationsabschluss Remote-HEAD erneut verifizieren und unabhängigen
+versionierten Übergabenachweis erstellen. Keine Änderung geschützter Branches/main/
+Tags/Releases, keine private Action, kein Merge/Release/HA/DWD-Kern.

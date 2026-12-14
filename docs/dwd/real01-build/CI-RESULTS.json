@@ -1,0 +1,619 @@
+{
+  "creator": "Christian Köhler",
+  "tested_code_commit": "d93a4c1e77453d1340f0330cba9dbe18577abeef",
+  "full_ci_green": true,
+  "runs": [
+    {
+      "id": 49234971783,
+      "name": "WeatherRouter Public DEV - Pruefung",
+      "head_sha": "d93a4c1e77453d1340f0330cba9dbe18577abeef",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49234971783",
+      "jobs": [
+        {
+          "id": 151467548788,
+          "name": "validate (3.12)",
+          "conclusion": "success",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49234971783/job/151467548788",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-14T07:24:52Z",
+              "completed_at": "2026-12-14T07:24:53Z"
+            },
+            {
+              "name": "Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-14T07:24:53Z",
+              "completed_at": "2026-12-14T07:24:55Z"
+            },
+            {
+              "name": "Python einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-14T07:24:55Z",
+              "completed_at": "2026-12-14T07:24:55Z"
+            },
+            {
+              "name": "Node.js einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-14T07:24:55Z",
+              "completed_at": "2026-12-14T07:24:56Z"
+            },
+            {
+              "name": "Install pinned Moon dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-14T07:24:56Z",
+              "completed_at": "2026-12-14T07:25:01Z"
+            },
+            {
+              "name": "Moon Engine and WebSocket tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-14T07:25:01Z",
+              "completed_at": "2026-12-14T07:25:03Z"
+            },
+            {
+              "name": "Oeffentlichen Dateibestand pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-14T07:25:03Z",
+              "completed_at": "2026-12-14T07:25:03Z"
+            },
+            {
+              "name": "Python-Tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8,
+              "started_at": "2026-12-14T07:25:03Z",
+              "completed_at": "2026-12-14T07:25:16Z"
+            },
+            {
+              "name": "WeatherRouter-Struktur pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-12-14T07:25:16Z",
+              "completed_at": "2026-12-14T07:25:16Z"
+            },
+            {
+              "name": "JavaScript-Syntax pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-12-14T07:25:16Z",
+              "completed_at": "2026-12-14T07:25:17Z"
+            },
+            {
+              "name": "Git-Export-Oberflaeche pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11,
+              "started_at": "2026-12-14T07:25:17Z",
+              "completed_at": "2026-12-14T07:25:17Z"
+            },
+            {
+              "name": "CI-Protokolle archivieren",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12,
+              "started_at": "2026-12-14T07:25:17Z",
+              "completed_at": "2026-12-14T07:25:18Z"
+            },
+            {
+              "name": "Post Node.js einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 22,
+              "started_at": "2026-12-14T07:25:18Z",
+              "completed_at": "2026-12-14T07:25:18Z"
+            },
+            {
+              "name": "Post Python einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 23,
+              "started_at": "2026-12-14T07:25:18Z",
+              "completed_at": "2026-12-14T07:25:18Z"
+            },
+            {
+              "name": "Post Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 24,
+              "started_at": "2026-12-14T07:25:18Z",
+              "completed_at": "2026-12-14T07:25:19Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 25,
+              "started_at": "2026-12-14T07:25:19Z",
+              "completed_at": "2026-12-14T07:25:19Z"
+            }
+          ]
+        },
+        {
+          "id": 151467549133,
+          "name": "validate (3.13)",
+          "conclusion": "success",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49234971783/job/151467549133",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-14T07:24:51Z",
+              "completed_at": "2026-12-14T07:24:52Z"
+            },
+            {
+              "name": "Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-14T07:24:52Z",
+              "completed_at": "2026-12-14T07:24:54Z"
+            },
+            {
+              "name": "Python einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-14T07:24:54Z",
+              "completed_at": "2026-12-14T07:24:54Z"
+            },
+            {
+              "name": "Node.js einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-14T07:24:54Z",
+              "completed_at": "2026-12-14T07:24:54Z"
+            },
+            {
+              "name": "Install pinned Moon dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-14T07:24:54Z",
+              "completed_at": "2026-12-14T07:25:01Z"
+            },
+            {
+              "name": "Moon Engine and WebSocket tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-14T07:25:01Z",
+              "completed_at": "2026-12-14T07:25:03Z"
+            },
+            {
+              "name": "Oeffentlichen Dateibestand pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-14T07:25:03Z",
+              "completed_at": "2026-12-14T07:25:03Z"
+            },
+            {
+              "name": "Python-Tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8,
+              "started_at": "2026-12-14T07:25:03Z",
+              "completed_at": "2026-12-14T07:25:15Z"
+            },
+            {
+              "name": "WeatherRouter-Struktur pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-12-14T07:25:15Z",
+              "completed_at": "2026-12-14T07:25:16Z"
+            },
+            {
+              "name": "JavaScript-Syntax pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10,
+              "started_at": "2026-12-14T07:25:16Z",
+              "completed_at": "2026-12-14T07:25:16Z"
+            },
+            {
+              "name": "Git-Export-Oberflaeche pruefen",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11,
+              "started_at": "2026-12-14T07:25:16Z",
+              "completed_at": "2026-12-14T07:25:16Z"
+            },
+            {
+              "name": "CI-Protokolle archivieren",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12,
+              "started_at": "2026-12-14T07:25:16Z",
+              "completed_at": "2026-12-14T07:25:17Z"
+            },
+            {
+              "name": "Post Node.js einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 22,
+              "started_at": "2026-12-14T07:25:17Z",
+              "completed_at": "2026-12-14T07:25:17Z"
+            },
+            {
+              "name": "Post Python einrichten",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 23,
+              "started_at": "2026-12-14T07:25:17Z",
+              "completed_at": "2026-12-14T07:25:17Z"
+            },
+            {
+              "name": "Post Quellcode laden",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 24,
+              "started_at": "2026-12-14T07:25:17Z",
+              "completed_at": "2026-12-14T07:25:18Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 25,
+              "started_at": "2026-12-14T07:25:18Z",
+              "completed_at": "2026-12-14T07:25:18Z"
+            }
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 16726108469,
+          "name": "weather-router-public-ci-3.13",
+          "digest": "sha256:06bcf7cafb5a668183a2db434009a19f99cbc17aac75e9d1a93536ffbf47bec2",
+          "size_in_bytes": 25553,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-BUILD-d93a4c1/49234971783-weather-router-public-ci-3.13.zip",
+          "problem_ids": [],
+          "run": 1243,
+          "failure_summary": [],
+          "structure_log": "WeatherRouter provider structure: OK",
+          "node_export_log": "PASS: archive isolation (5), actual routing UI number, unknown-number protection (7 groups)"
+        },
+        {
+          "id": 16725414398,
+          "name": "weather-router-public-ci-3.12",
+          "digest": "sha256:f93cd59b87e34921616852e8b239849781b8a2737ae2f73bb190b53adbac231b",
+          "size_in_bytes": 25554,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-BUILD-d93a4c1/49234971783-weather-router-public-ci-3.12.zip",
+          "problem_ids": [],
+          "run": 1243,
+          "failure_summary": [],
+          "structure_log": "WeatherRouter provider structure: OK",
+          "node_export_log": "PASS: archive isolation (5), actual routing UI number, unknown-number protection (7 groups)"
+        }
+      ]
+    },
+    {
+      "id": 49234971777,
+      "name": "DWD Baseline Stage 2A - Preservation and investigation",
+      "head_sha": "d93a4c1e77453d1340f0330cba9dbe18577abeef",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49234971777",
+      "jobs": [
+        {
+          "id": 151467548534,
+          "name": "preservation (3.13)",
+          "conclusion": "success",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49234971777/job/151467548534",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-14T07:24:51Z",
+              "completed_at": "2026-12-14T07:24:52Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-14T07:24:52Z",
+              "completed_at": "2026-12-14T07:24:55Z"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-14T07:24:55Z",
+              "completed_at": "2026-12-14T07:24:55Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-14T07:24:55Z",
+              "completed_at": "2026-12-14T07:24:55Z"
+            },
+            {
+              "name": "Run python -m pip install astronomy-engine==2.1.19 timezonefinder==8.2.0 voluptuous==0.16.0 tzdata",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-14T07:24:55Z",
+              "completed_at": "2026-12-14T07:25:02Z"
+            },
+            {
+              "name": "Frozen source and executable preservation (not the full regression)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-14T07:25:02Z",
+              "completed_at": "2026-12-14T07:25:16Z"
+            },
+            {
+              "name": "Preserve the full regression outcome without suppressing failures",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-14T07:25:16Z",
+              "completed_at": "2026-12-14T07:25:28Z"
+            },
+            {
+              "name": "Reproduce read-only semantic counterprobes (no repair approval)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8,
+              "started_at": "2026-12-14T07:25:28Z",
+              "completed_at": "2026-12-14T07:25:28Z"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-12-14T07:25:28Z",
+              "completed_at": "2026-12-14T07:25:29Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 16,
+              "started_at": "2026-12-14T07:25:29Z",
+              "completed_at": "2026-12-14T07:25:30Z"
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 17,
+              "started_at": "2026-12-14T07:25:30Z",
+              "completed_at": "2026-12-14T07:25:30Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 18,
+              "started_at": "2026-12-14T07:25:30Z",
+              "completed_at": "2026-12-14T07:25:30Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 19,
+              "started_at": "2026-12-14T07:25:30Z",
+              "completed_at": "2026-12-14T07:25:30Z"
+            }
+          ]
+        },
+        {
+          "id": 151467549026,
+          "name": "preservation (3.12)",
+          "conclusion": "success",
+          "html_url": "https://github.com/TheDaimos/weather-router-dev-pub/actions/runs/49234971777/job/151467549026",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-14T07:24:52Z",
+              "completed_at": "2026-12-14T07:24:52Z"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-14T07:24:52Z",
+              "completed_at": "2026-12-14T07:24:54Z"
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-14T07:24:54Z",
+              "completed_at": "2026-12-14T07:24:54Z"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-14T07:24:54Z",
+              "completed_at": "2026-12-14T07:24:55Z"
+            },
+            {
+              "name": "Run python -m pip install astronomy-engine==2.1.19 timezonefinder==8.2.0 voluptuous==0.16.0 tzdata",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-14T07:24:55Z",
+              "completed_at": "2026-12-14T07:25:00Z"
+            },
+            {
+              "name": "Frozen source and executable preservation (not the full regression)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-14T07:25:00Z",
+              "completed_at": "2026-12-14T07:25:13Z"
+            },
+            {
+              "name": "Preserve the full regression outcome without suppressing failures",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-14T07:25:13Z",
+              "completed_at": "2026-12-14T07:25:25Z"
+            },
+            {
+              "name": "Reproduce read-only semantic counterprobes (no repair approval)",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8,
+              "started_at": "2026-12-14T07:25:25Z",
+              "completed_at": "2026-12-14T07:25:25Z"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9,
+              "started_at": "2026-12-14T07:25:25Z",
+              "completed_at": "2026-12-14T07:25:26Z"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 16,
+              "started_at": "2026-12-14T07:25:26Z",
+              "completed_at": "2026-12-14T07:25:27Z"
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 17,
+              "started_at": "2026-12-14T07:25:27Z",
+              "completed_at": "2026-12-14T07:25:27Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 18,
+              "started_at": "2026-12-14T07:25:27Z",
+              "completed_at": "2026-12-14T07:25:27Z"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 19,
+              "started_at": "2026-12-14T07:25:27Z",
+              "completed_at": "2026-12-14T07:25:27Z"
+            }
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 16727081292,
+          "name": "dwd-baseline-stage2a-3.13",
+          "digest": "sha256:2f5fb60a421409892e24dd72bba318c9d461fd5508b649114ba4b0157f31a13a",
+          "size_in_bytes": 32867,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-BUILD-d93a4c1/49234971777-dwd-baseline-stage2a-3.13.zip",
+          "full_regression": {
+            "source_commit": "d93a4c1e77453d1340f0330cba9dbe18577abeef",
+            "python": "3.13.18",
+            "run": 1243,
+            "passed": 1243,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "full_regression_green": true
+          },
+          "problem_ids": [],
+          "new_problem_ids": [],
+          "preservation_group_counts": [
+            24,
+            11,
+            10,
+            18,
+            6,
+            15,
+            11,
+            10,
+            10,
+            24,
+            22,
+            6
+          ],
+          "preservation_total": 167
+        },
+        {
+          "id": 16726548910,
+          "name": "dwd-baseline-stage2a-3.12",
+          "digest": "sha256:465c91291d69d6bc147ae6243ffbbb3ca172c2e98c8a4bce0d324f536ce09e1d",
+          "size_in_bytes": 32866,
+          "local_path": "C:/Git/Recovery/WR-DWD-BASELINE-01/ci-BUILD-d93a4c1/49234971777-dwd-baseline-stage2a-3.12.zip",
+          "full_regression": {
+            "source_commit": "d93a4c1e77453d1340f0330cba9dbe18577abeef",
+            "python": "3.12.16",
+            "run": 1243,
+            "passed": 1243,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0,
+            "full_regression_green": true
+          },
+          "problem_ids": [],
+          "new_problem_ids": [],
+          "preservation_group_counts": [
+            24,
+            11,
+            10,
+            18,
+            6,
+            15,
+            11,
+            10,
+            10,
+            24,
+            22,
+            6
+          ],
+          "preservation_total": 167
+        }
+      ]
+    }
+  ]
+}
