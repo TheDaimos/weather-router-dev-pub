@@ -17,6 +17,15 @@ Auftrag: [CODEX-AUFTRAG-DWD.md](CODEX-AUFTRAG-DWD.md)
 
 ## Verlauf
 
+### 15.12.2026 – Architekturpräferenz des Betreibers (WR zuerst)
+
+Christian bestätigt: DWD-Entwicklung und Datenbeschaffung möglichst vollständig in WeatherRouter belassen, um bei DWD-Änderungen nur ein Produkt pflegen zu müssen. Die Entwicklung hat Vorrang; die endgültige WSP-Einbindung wird anhand des tatsächlichen Funktionsumfangs später entschieden.
+
+- Bevorzugt eine zentrale DWD-Implementierung in WR, einschließlich Parsern, Cache, Qualitätsprüfung, Gebietsauflösung und Provenienz. GR und ggf. WSP nutzen freigegebene Consumer-Fähigkeiten; keine parallele WSP-Datenbeschaffung als gegenwärtige Aufgabe.
+- WSP bleibt für lokale Sensorik und bisherige AIE ohne WR funktionsfähig. Eine spätere versionierte Kernkopie bleibt als reversible Alternative offen. Den Kern weiterhin modular und hostarm halten.
+- Bestehende Schutzregeln, Phasenfreigaben, Baseline-Blocker und Vertragsgates unverändert. Kein neuer Codeauftrag, keine Freigabe zur Baseline-Reparatur oder FINAL-Promotion durch diese Notiz. Die separate WR-1.0.4.x-Finalisierungspriorität bleibt bestehen.
+- Vollständige Projektplanung: [MASTER-HANDOFF-DWD.md, §9](https://github.com/TheDaimos/EcoWitt_WS90_WeatherStation_Pub/blob/review/v3.8-dwd-konzept/docs/dwd/MASTER-HANDOFF-DWD.md).
+
 ### 13.12.2026 – Vorprüfung 2a.2: bestehendes Testgate blockiert (Codex)
 
 - Eingang `e471ed871125757fa7935b11dc02dfd06962a80d` sauber vom Remote
